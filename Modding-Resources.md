@@ -23,6 +23,10 @@
 * [Mac UMM Install guide](https://github.com/ThyWoof/UMM-MAC-PathFinderKingMaker)
 * [KingmakerHarmony2Template](https://github.com/thehambeard/KingmakerHarmony2Template) - Modding framework that bundles KingmakerModMaker and helpers.cs from COTW/EA
 
+# Wrath Of The Righteous Tools
+* [Remote Console](https://github.com/OwlcatOpenSource/RemoteConsole/releases) - Official Wrath logging console.
+
+
 # Guides
 * [Unity Mod Manager Guides](https://wiki.nexusmods.com/index.php/Category:Unity_Mod_Manager)
 * [Harmony 2.0 Wiki](https://harmony.pardeike.net/articles/intro.html)
