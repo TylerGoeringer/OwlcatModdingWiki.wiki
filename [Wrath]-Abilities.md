@@ -88,9 +88,16 @@ Breaking it down:
 
 #### AbilityEffectMiss
 
-This is worth discussing on its own because it should not be used as a normal `AbilityApplyEffect`. When an ability is used the first `AbilityDeliverEffect` and `AbilityApplyEffect` are triggered using the first `AbilitySelectTarget`. If `AbilityEffectMiss` is the only `AbilityApplyEffect` component then it is selected as the first `AbilityApplyEffect`. The result is that if the attack succeeds, `AbilityEffectMiss` is triggered. If the attack fails, `AbilityEffectMiss` is still triggered because `AbilityExecutionProcessor` has special logic that triggers the first `AbilityEffectMiss` component when an attack misses. See `AbilityExecutionProcess#ApplyEffect(AbilityExecutionContext, AbilityDeliveryTarget, AbilityApplyEffect, AbilitySelectTarget)`.
+This should not be used as a normal `AbilityApplyEffect`. When an ability is used:
 
-To use `AbilityEffectMiss` properly your ability must:
+1. The first `AbilityDeliverEffect` is triggered using the first `AbilitySelectTarget`.
+2. The `AbilityExecutionContext` is checked for the results of the last attack.
+    * If there was no attack or it was a hit, the first `AbilityApplyEffect` component is triggered.
+    * If the last attack missed, the first `AbilityEffectMiss` component is triggered.
+
+As a result, if `AbilityEffectMiss` is the first or only `AbilityApplyEfect` component it will be triggered regardless of whether the last attack hits or misses. You can see this logic in `AbilityExecutionProcess#ApplyEffect(AbilityExecutionContext, AbilityDeliveryTarget, AbilityApplyEffect, AbilitySelectTarget)`.
+
+To use `AbilityEffectMiss` your ability must:
 
 1. Use an appropriate `AbilityDeliverEffect` component; it must set `AbilityDeliveryTarget#AttackRoll`. Appropriate types:
     * `AbilityDeliveredByWeapon`
