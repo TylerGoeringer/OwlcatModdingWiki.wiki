@@ -293,3 +293,29 @@ namespace MyFirstMod
     }
 }
 ```
+
+#### Wrath of the Righteous
+
+In Wrath `LibraryScriptableObject` no longer exists. Instead the main entry point is `BlueprintsCache#Init()`:
+
+```csharp
+/// <summary>
+/// We cannot modify blueprints until after the game has loaded them, we patch BlueprintsCache.Init
+/// to be able to make our modifications as soon as the blueprints have loaded.
+/// </summary>
+[HarmonyPatch(typeof(BlueprintsCache), "Init")]
+static class BlueprintsCache_Init_Patch
+{
+    static bool loaded = false;
+    static void Postfix()
+    {
+        if (loaded) return;
+        loaded = true;
+
+        var groetusFeature = ResourcesLibrary.TryGetBlueprint<BlueprintFeature>("c3e4d5681906d5246ab8b0637b98cbfe");
+        groetusFeature.ComponentsArray = groetusFeature.ComponentsArray
+            .Where(c => !(c is PrerequisiteFeature))
+            .ToArray();
+    }
+}
+```
