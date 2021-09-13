@@ -58,6 +58,7 @@ Set the contents to
   "Id": "MyFirstMod",
   "DisplayName": "My First Mod",
   "Author": "username",
+  "Version": "1.0.0",
   "ManagerVersion": "0.21.3",
   "Requirements": [],
   "AssemblyName": "MyFirstMod.dll",
