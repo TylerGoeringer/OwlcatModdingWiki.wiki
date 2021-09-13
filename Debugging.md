@@ -19,7 +19,7 @@ Environment.SetEnvironmentVariable("MONOMOD_DMD_DUMP", "");
 The game directory will be noted as [GameDir]. By Default it is C:\Program Files (x86)\Steam\steamapps\common\Pathfinder Kingmaker for kingmaker and C:\Program Files (x86)\Steam\steamapps\common\Pathfinder Second Adventure Demo for wrath of the righteous.
 * Go https://unity3d.com/get-unity/download/archive download and install the correct version of unity. 2018.4.10 for kingmaker and 2019.4.0 for wrath. 
 * Either install unity or unpack the installer with 7zip.
-* Navigate to `[UnityFolder]\Editor\Data\PlaybackEngines\windowsstandalonesupport\Variations\win64_development_mono\` and opy UnityPlayer.dll and WinPixEventRuntime.dll to [GameDir] and overwrite it.
+* Navigate to `[UnityFolder]\Editor\Data\PlaybackEngines\windowsstandalonesupport\Variations\win64_development_mono\` and copy UnityPlayer.dll and WinPixEventRuntime.dll to [GameDir] and overwrite it.
 * Use text editor open [GameDir]\Kingmaker_Data\boot.config and add:
 ```
 wait-for-managed-debugger=1
