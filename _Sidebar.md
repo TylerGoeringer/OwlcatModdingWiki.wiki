@@ -1,8 +1,6 @@
 <details>
 <summary>Getting Started</summary>
 
-***
-
 * [Beginner Guide](https://github.com/TylerGoeringer/OwlcatModdingWiki/wiki/Beginner-Guide)
 * [Debugging](https://github.com/TylerGoeringer/OwlcatModdingWiki/wiki/Debugging)
 * [Editing Blueprints](https://github.com/TylerGoeringer/OwlcatModdingWiki/wiki/Editing-Blueprints)
@@ -13,8 +11,6 @@
 
 <details>
 <summary>[Wrath] Game Structure</summary>
-
-***
 
 * [Abilities](https://github.com/TylerGoeringer/OwlcatModdingWiki/wiki/%5BWrath%5D-Abilities)
 
