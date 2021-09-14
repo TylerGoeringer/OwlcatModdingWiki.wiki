@@ -13,5 +13,6 @@
 <summary><b>[Wrath] Game Structure</b></summary>
 
 * [Abilities](https://github.com/TylerGoeringer/OwlcatModdingWiki/wiki/%5BWrath%5D-Abilities)
+* [Blueprints](https://github.com/TylerGoeringer/OwlcatModdingWiki/wiki/%5BWrath%5D-Blueprints)
 
 </details>
