@@ -1,5 +1,5 @@
 <details>
-<summary>Getting Started</summary>
+<summary><b>Getting Started</b></summary>
 
 * [Beginner Guide](https://github.com/TylerGoeringer/OwlcatModdingWiki/wiki/Beginner-Guide)
 * [Debugging](https://github.com/TylerGoeringer/OwlcatModdingWiki/wiki/Debugging)
@@ -10,7 +10,7 @@
 </details>
 
 <details>
-<summary>[Wrath] Game Structure</summary>
+<summary>[Wrath] <b>Game Structure</b></summary>
 
 * [Abilities](https://github.com/TylerGoeringer/OwlcatModdingWiki/wiki/%5BWrath%5D-Abilities)
 
