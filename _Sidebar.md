@@ -10,7 +10,7 @@
 </details>
 
 <details>
-<summary>[Wrath] <b>Game Structure</b></summary>
+<summary><b>[Wrath] Game Structure</b></summary>
 
 * [Abilities](https://github.com/TylerGoeringer/OwlcatModdingWiki/wiki/%5BWrath%5D-Abilities)
 
