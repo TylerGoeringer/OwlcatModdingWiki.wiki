@@ -78,3 +78,5 @@ public class CreateAssetBundles : MonoBehaviour
 8. Take note of each child that you have expanded to get to the Image. So in this instance it would be `HUDLayout/CombatLog_New/Background/Background_Image`. This is where that image component is located, you will need this path later during the coding portion.
 > You would use this same method for reusing any assets.  This could save you time and effort later on, such as reusing Owlcats scrollbars, their fonts from TextMeshPro, etc.
 
+### Coding
+> Here is the link to my GitHub(stub: will update when tutorial is completed.) that will contain the code for this tutorial. It is commented to try and explain what is going on and you should reference it from here.
