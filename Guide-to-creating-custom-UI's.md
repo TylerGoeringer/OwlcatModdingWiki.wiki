@@ -54,3 +54,7 @@ public class CreateAssetBundles : MonoBehaviour
 > You will notice that the layout is not correct, it may be scaled incorrectly, hanging off the edge of the canvas, etc.  This is normal.
 14. We want the top of the image to meet with the top of our window so pivot points need adjusting. Ensure background is selected, in the top left of the RectTransform inspector you will see a box with lines in it, and words that may say top center, center center, etc.  Click on that box, hold alt and shift to move the anchor, pivot, and position to the top center.
 15. To fix the scaling of the image, you can manually set it, or use the component content size fitter and select preferred height/width for a 100% scale.
+16. On WeaponWindow add component :: Rect Mask 2D, this will only allow you to see what is in this parent object. Any overflow of the sprites should be hidden now.
+17. Next we are going to add an image we created ourselves, along with some text. Add any png to the sprites folder and convert to sprite as above.
+18. To set up for the next steps, we are going to use a layout group to organize our image and text. Add the vertical layout group to foreground.
+19. Next we will add a button and text transform, right click foreground :: UI :: Button and foreground :: UI :: Text
