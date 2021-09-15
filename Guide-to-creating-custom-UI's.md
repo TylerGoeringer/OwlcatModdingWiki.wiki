@@ -31,9 +31,7 @@ public class CreateAssetBundles : MonoBehaviour
     }
 }
 ```
-7. Right Click Assets :: Create :: Folder :: Name it Sprites
-8. Right Click Assets :: Create :: Folder :: Name it Prefabs
-9. That concludes setting up the editor.
+7. That concludes setting up the editor.
 
 ### Creating the UI
 1. In the Hierarchy window right click on SampleScene :: Game Object :: UI :: Canvas :: Name it, for this tutorial it will be TutorialCanvas
@@ -43,8 +41,8 @@ public class CreateAssetBundles : MonoBehaviour
 > On the right side in the inspector you should see an object with only a RectTransform in it. Set the size to 500 x 500, this will be the size of the window. This object will the root of our new UI, we will have to attach this object to a parent object in the game during runtime. This will be explained in detail later. From here on out how the UI is designed is subjective to the desired result along with how the designer prefers to organize things.
 4. On WeaponWindow in the Hierarchy, create empty, name it Background.
 5. This will be the background for our window. 
-> It is desired in this project to have a background for our window. Having a background is not required. You can either use assets from the game during runtime or add your own.  If you have extracted the game files you can use them as place holders so it's easier to see the layout in Unity.
-6. I have extracted the the png, UI_HudBackgroundLog.png, from the game bundles (see elsewhere on extracting bundles). We will use this during our design phase, and import it during runtime. We do it this way to avoid distributing game assets when we release the mod to the public.
+> It is desired in this project to have a background for our window. Having a background is not required. You can either use assets from the game during runtime or add your own.
+6. I will be using a place holder image for the back ground to demonstrate how to reuse assets in game.
 7. In unity under Assets create a folder named Sprites.
 8. Drag and Drop your background image to the folder.
 9. In order to use the image it needs to be converted to a sprite.
@@ -63,7 +61,7 @@ public class CreateAssetBundles : MonoBehaviour
 21. From here on out I am not going to go into layout design in Unity anymore, refer to the huge amount of tutorials out there. You should have a workable UI by this point.
 22. Make a folder for prefabs in the Assets folder as you did with scripts, and sprites.
 23. In the Hierarchy, click on the name TutorialCanvas and drag it to the prefab folder. You have just made your first prefab. Do note if you want to make changes to the prefab right click on TutorialCanvas and unpack prefab completely.
-24. Now we will pack the prefab and our custom sprite in to an AssetBundle. Click on the prefab file, and in the bottom right hand side of the screen you should see a little box "Asset Labels". Click on the drop down next to AssetBundle, select new, and type in your label.  This tutorial is using TutorialCanvas.  Do the same with the custom sprite from earlier. Do not do it with the official asset, we will get that during runtime. You will notice that the tag you just made for the prefab is already listed in drop down for the sprite.  Pick that tag to ensure they are both in the same bundle.
+24. Now we will pack the prefab in to an AssetBundle. Click on the prefab file, and in the bottom right hand side of the screen you should see a little box "Asset Labels". Click on the drop down next to AssetBundle, select new, and type in your label.  This tutorial is using TutorialCanvas.  
 25. Click Assets :: Build AssetBundles.  You should now see a folder label as such in your Assets folder.
 26. We are done with Unity.
 
