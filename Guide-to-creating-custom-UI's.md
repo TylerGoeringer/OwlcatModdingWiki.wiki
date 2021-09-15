@@ -34,6 +34,7 @@ public class CreateAssetBundles : MonoBehaviour
 7. Right Click Assets :: Create :: Folder :: Name it Sprites
 8. Right Click Assets :: Create :: Folder :: Name it Prefabs
 9. That concludes setting up the editor.
+
 ### Creating the UI
 1. In the Hierarchy window right click on SampleScene :: Game Object :: UI :: Canvas :: Name it, for this tutorial it will be TutorialCanvas
 > This will create a new canvas that we will be working on. This canvas is sacrificial as it wont be needed in the game but is needed in the editor to view the layout of the UI. 
@@ -65,5 +66,15 @@ public class CreateAssetBundles : MonoBehaviour
 24. Now we will pack the prefab and our custom sprite in to an AssetBundle. Click on the prefab file, and in the bottom right hand side of the screen you should see a little box "Asset Labels". Click on the drop down next to AssetBundle, select new, and type in your label.  This tutorial is using TutorialCanvas.  Do the same with the custom sprite from earlier. Do not do it with the official asset, we will get that during runtime. You will notice that the tag you just made for the prefab is already listed in drop down for the sprite.  Pick that tag to ensure they are both in the same bundle.
 25. Click Assets :: Build AssetBundles.  You should now see a folder label as such in your Assets folder.
 26. We are done with Unity.
-### Visual Studio
+
+### Reusing In Game Assets (using [Data Viewer](https://www.nexusmods.com/pathfinderwrathoftherighteous/mods/9))
+1. We are going to reuse the combat log background as our own background.
+2. In Data Viewer click on the static canvas button.
+3. At the very top of the list you will see a blue entry that says component_0, expand that.
+4. This lists the different static canvases(RectTransforms) in the game, expand where it says HUDLayout.
+5. You should notice that CombatLog_New is right on top, keep expanding each level till you get to background_image.
+6. On Background_Image, scroll down till you get to where it says gameObject : GameObject and expand that.
+7. These are the components for the background_image transform. There should be three RectTransform, CanvasRenderer, and Image.  Image is what we are after.
+8. Take note of each child that you have expanded to get to the Image. So in this instance it would be `HUDLayout/CombatLog_New/Background/Background_Image`. This is where that image component is located, you will need this path later during the coding portion.
+> You would use this same method for reusing any assets.  This could save you time and effort later on, such as reusing Owlcats scrollbars, their fonts from TextMeshPro, etc.
 
