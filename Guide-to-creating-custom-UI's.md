@@ -41,4 +41,11 @@ public class CreateAssetBundles : MonoBehaviour
 3. Right click TutorialCanvas :: Create Empty :: Name It, for this tutorial WeaponWindow
 > On the right side in the inspector you should see an object with only a RectTransform in it. Set the size to 500 x 500, this will be the size of the window. This object will the root of our new UI, we will have to attach this object to a parent object in the game during runtime. This will be explained in detail later. From here on out how the UI is designed is subjective to the desired result along with how the designer prefers to organize things.
 4. On WeaponWindow in the Hierarchy, create empty, name it Background.
-> It is desired in this project to have a background for our window. To ensure that it fits with the theme of the game we are going to pick an asset that is already in the game. Use DataViewer or ObjectExplorer to find the name(s) of the asset you would want to use.
+5. This will be the background for our window. 
+> It is desired in this project to have a background for our window. Having a background is not required. To ensure that it fits with the theme of the game we are going to pick an asset that is already in the game. Use Data Viewer or Object Explorer to find the name(s) of the asset you would want to use.
+6. It has been decided that the background will be the same as the combat log background. It will be demonstrated how to find the name of the background image via Data Viewer. The process is similar for Object Explorer
+7. Once you are in game, load a save or start a new game. 
+>Since we are going to use an asset from the combat log it needs to be loaded first. Be aware that WotR sometimes does not load UI elements till needed, such as parts of the encyclopedia.  If you try to pull from that object and it is not loaded it will obviously fail. 
+8. From the Data Viewer in the Unity Mod Manager window (ctrl+10 by default) click on the button Static Canvas. At the very top of the list you will see the component in blue letters below Object in purple letters, expand component. 
+>The component you expanded is the **root** transform for static canvases. These include all the hud elements, service windows(inventory, encyclopedia, etc), dialogues, etc.  We are interested in HUDLayout.
+9. Expand HUDLayout :: 
