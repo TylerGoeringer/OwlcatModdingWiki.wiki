@@ -44,4 +44,13 @@ public class CreateAssetBundles : MonoBehaviour
 5. This will be the background for our window. 
 > It is desired in this project to have a background for our window. Having a background is not required. You can either use assets from the game during runtime or add your own.  If you have extracted the game files you can use them as place holders so it's easier to see the layout in Unity.
 6. I have extracted the the png, UI_HudBackgroundLog.png, from the game bundles (see elsewhere on extracting bundles). We will use this during our design phase, and import it during runtime. We do it this way to avoid distributing game assets when we release the mod to the public.
-7. 
+7. In unity under Assets create a folder named Sprites.
+8. Drag and Drop your background image to the folder.
+9. In order to use the image it needs to be converted to a sprite.
+10. Click the image and on the right it should show the properties in the inspector window.
+11. Under texture type dropdown, select sprite (2d and UI), click Apply
+12. Ensure that Background is selected in the Hierarchy view. Click Add Component :: Image, creating a new image component
+13. Drag the sprite to the Image component in the inspector.  There will be a field that says source image. Leave the color as White.
+> You will notice that the layout is not correct, it may be scaled incorrectly, hanging off the edge of the canvas, etc.  This is normal.
+14. We want the top of the image to meet with the top of our window so pivot points need adjusting. Ensure background is selected, in the top left of the RectTransform inspector you will see a box with lines in it, and words that may say top center, center center, etc.  Click on that box, hold alt and shift to move the anchor, pivot, and position to the top center.
+15. To fix the scaling of the image, you can manually set it, or use the component content size fitter and select preferred height/width for a 100% scale.
