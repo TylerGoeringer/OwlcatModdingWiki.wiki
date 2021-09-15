@@ -62,4 +62,8 @@ public class CreateAssetBundles : MonoBehaviour
 21. From here on out I am not going to go into layout design in Unity anymore, refer to the huge amount of tutorials out there. You should have a workable UI by this point.
 22. Make a folder for prefabs in the Assets folder as you did with scripts, and sprites.
 23. In the Hierarchy, click on the name TutorialCanvas and drag it to the prefab folder. You have just made your first prefab. Do note if you want to make changes to the prefab right click on TutorialCanvas and unpack prefab completely.
-24. Now we will pack the prefab and our custom sprite in to an AssetBundle. 
+24. Now we will pack the prefab and our custom sprite in to an AssetBundle. Click on the prefab file, and in the bottom right hand side of the screen you should see a little box "Asset Labels". Click on the drop down next to AssetBundle, select new, and type in your label.  This tutorial is using TutorialCanvas.  Do the same with the custom sprite from earlier. Do not do it with the official asset, we will get that during runtime. You will notice that the tag you just made for the prefab is already listed in drop down for the sprite.  Pick that tag to ensure they are both in the same bundle.
+25. Click Assets :: Build AssetBundles.  You should now see a folder label as such in your Assets folder.
+26. We are done with Unity.
+### Visual Studio
+
