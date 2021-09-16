@@ -6,6 +6,6 @@ Welcome to the new Owlcat Games Modding wiki! Forked from https://github.com/spa
 
 * [Debugging](https://github.com/TylerGoeringer/OwlcatModdingWiki/wiki/Debugging) - Guide to debugging mods
 
-* [Modifying UI Tutorial](https://github.com/TylerGoeringer/OwlcatModdingWiki/wiki/Guide-to-creating-custom-UI's)
+* [Modifying UI Tutorial](https://github.com/TylerGoeringer/OwlcatModdingWiki/wiki/Guide-to-creating-custom-UI's) - Guide to add/modify the UI
 
 * [Modding Resources](https://github.com/TylerGoeringer/OwlcatModdingWiki/wiki/Modding-Resources) - Links to other helpful resources
