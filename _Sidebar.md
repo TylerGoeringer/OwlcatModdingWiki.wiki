@@ -1,4 +1,4 @@
-<details>
+<details open>
 <summary><b>Getting Started</b></summary>
 
 * [Beginner Guide](https://github.com/TylerGoeringer/OwlcatModdingWiki/wiki/Beginner-Guide)
