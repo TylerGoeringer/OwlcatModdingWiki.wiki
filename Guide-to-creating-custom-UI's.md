@@ -64,6 +64,7 @@ public class CreateAssetBundles : MonoBehaviour
 24. Now we will pack the prefab in to an AssetBundle. Click on the prefab file, and in the bottom right hand side of the screen you should see a little box "Asset Labels". Click on the drop down next to AssetBundle, select new, and type in your label.  This tutorial is using TutorialCanvas.  
 25. Click Assets :: Build AssetBundles.  You should now see a folder label as such in your Assets folder.
 26. We are done with Unity.
+27. Ensure that you copy AssetBundles, AssetBundles.manifest, tutorialcanvas, tutorialcanvase.manifest to your mod folder.
 
 ### Reusing In Game Assets (using [Data Viewer](https://www.nexusmods.com/pathfinderwrathoftherighteous/mods/9))
 1. We are going to reuse the combat log background as our own background.
@@ -77,4 +78,4 @@ public class CreateAssetBundles : MonoBehaviour
 > You would use this same method for reusing any assets.  This could save you time and effort later on, such as reusing Owlcats scrollbars, their fonts from TextMeshPro, etc.
 
 ### Coding
-> Here is the link to my GitHub(stub: will update when tutorial is completed.) that will contain the code for this tutorial. It is commented to try and explain what is going on and you should reference it from here.
+> Here is the [link to my GitHub](https://github.com/thehambeard/TutorialCanvas) that will contain the code for this tutorial. It is commented to try and explain what is going on and you should reference it from here.
