@@ -48,14 +48,21 @@ static class BlueprintsCache_Init_Patch
 
 Once you have set up the above, modifications made to blueprints will persist for the session, so if you do not want to replace original blueprints, you should copy before editing them.
 
-Blueprints can be grabbed by using something like
+To fetch an existing blueprint in Kingmaker:
 ```C#
 public static T Get<T>(this LibraryScriptableObject library, String assetId) where T : BlueprintScriptableObject
-        {
-            //return (T)ResourcesLibrary.BlueprintsByAssetId[assetId]; //Kingmaker
-            return (T)ResourcesLibrary.TryGetBlueprint(assetId); // Wrath of the Righteous
-        }
+{
+  return (T)library.BlueprintsByAssetId[assetId];
+}
 ```
+And in WotR:
+```C#
+public static T Get<T>(string assetId) where T : SimpleBlueprint
+{
+  return (T)ResourcesLibrary.TryGetBlueprint(BlueprintGuid.parse(assetId));
+}
+```
+
 After grabbing the blueprint asset, you can further edit it/duplicate/etc..
 
 # Editing Units
