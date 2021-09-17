@@ -1,48 +1,48 @@
 **IMPORTANT FOREWORD:** Once units (and other things) are loaded into an area, most (all?) of their properties and fields are locked in. If you want to test changes to a Unit's blueprint or otherwise, you will need to go through an area load beforehand.
 
-**Helpful Advice:** It is much easier to access protected members of a WoR or Kingmaker class via publicizing the C# assembly - check out the page [here](https://github.com/TylerGoeringer/OwlcatModdingWiki/wiki/Publicise-Assemblies) for more details. If you do not do this, you will need to access many fields via reflection.
+**Helpful Advice:** It is much easier to access protected members of a WotR or Kingmaker class via publicizing the C# assembly - check out the page [here](https://github.com/TylerGoeringer/OwlcatModdingWiki/wiki/Publicise-Assemblies) for more details. If you do not do this, you will need to access many fields via reflection.
 
 # General
 
-Generally, in order to edit blueprints in the game, the typical process is to use a postfix harmony patch after the point at which the game loads the blueprint library. However, note that in Pathfinder: WoR, the process is slightly difference, due to blueprints being loaded and unloaded dynamically, which can allow the garbage collector to eat our changes.
+To edit blueprints in the game, install a postfix harmony patch after the game loads the blueprint library. This is slightly different in WotR and Kingmaker.
 
-Pathfinder WoR Example:
+Kingmaker:
 ```C#
-[HarmonyPatch(typeof(ResourcesLibrary), "InitializeLibrary")]
-static class ResourcesLibrary_InitializeLibrary_Patch
+/// <summary>
+/// We cannot modify blueprints until after the game has loaded them, we patch 
+/// LibraryScriptableObject.LoadDictionary to be able to make our modifications as
+/// soon as the blueprints have loaded.
+/// </summary>
+[HarmonyPatch(typeof(LibraryScriptableObject), "LoadDictionary")]
+static class LibraryScriptableObject_LoadDictionary_Patch
 {
-	static bool Initialized;
-	static bool Prefix()
-	{
-		if (Initialized)
-		{
-			// When wrath first loads into the main menu InitializeLibrary is called by Kingmaker.GameStarter.
-			// When loading into maps, Kingmaker.Runner.Start will call InitializeLibrary which will
-			// clear the ResourcesLibrary.s_LoadedBlueprints cache which causes loaded blueprints to be garbage collected.
-			// Return false here to prevent ResourcesLibrary.InitializeLibrary from being called twice 
-			// to prevent blueprints from being garbage collected.
-			return false;
-		} 
-                else
-		{
-			return true;
-		}
-	}
-	static void Postfix()
-	{
-                if(Initialized) return;
-		Initialized = true;
-		try
-		{
-			Main.logger.Log("Library patching initiated");
-			DoSomethingHere.FixTest();
-		}
-		catch (Exception ex)
-		{
-			Main.logger.Log("Error while patching library");
-			Main.logger.Log(ex.ToString());
-		}
-	}
+  static bool loaded = false;
+  static void Postfix()
+  {
+    if (loaded) return;
+    loaded = true;
+
+    // Call your code to edit blueprints here
+  }
+}
+```
+WotR:
+```C#
+/// <summary>
+/// We cannot modify blueprints until after the game has loaded them, we patch BlueprintsCache.Init
+/// to be able to make our modifications as soon as the blueprints have loaded.
+/// </summary>
+[HarmonyPatch(typeof(BlueprintsCache), "Init")]
+static class BlueprintsCache_Init_Patch
+{
+  static bool loaded = false;
+  static void Postfix()
+  {
+    if (loaded) return;
+    loaded = true;
+
+    // Call your code to edit blueprints here
+  }
 }
 ```
 
