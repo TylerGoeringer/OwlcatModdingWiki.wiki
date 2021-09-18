@@ -132,6 +132,88 @@ There is one other attribute that restricts component usage:
 ```
 By default a blueprint only supports a single instance of a component type. Components annotated with `AllowMultipleComponents` can be added as many times as needed.
 
+### Example: Using Components
+
+Take a look at the components for the [Spell Penetration](https://pathfinderwrathoftherighteous.wiki.fextralife.com/Spell+Penetration) feat:
+```jsonc
+"Components": [
+  {
+    "$type": "Kingmaker.Designers.Mechanics.Facts.SpellPenetrationBonus, Assembly-CSharp",
+    "Value": {
+      "$type": "Kingmaker.UnitLogic.Mechanics.ContextValue, Assembly-CSharp",
+      "Value": 2
+    },
+    "Descriptor": "UntypedStackable"
+  },
+  {
+    "$type": "Kingmaker.Designers.Mechanics.Recommendations.RecommendationRequiresSpellbook, Assembly-CSharp"
+  },
+  {
+    "$type": "Kingmaker.Blueprints.Classes.Prerequisites.PrerequisiteStatValue, Assembly-CSharp",
+    "Stat": "Intelligence",
+    "Value": 3
+  },
+  {
+    "$type": "Kingmaker.Designers.Mechanics.Facts.FeatureTagsComponent, Assembly-CSharp",
+    "FeatureTags": "Magic"
+  }
+]
+```
+1. SpellPenetrationBonus
+    * When a character has the `SpellPenetration` feature this fact is applied. In this case, there is a special fact class which implemented the logic for bonuses to spell penetration.
+    * The value of the bonus is +2 as defined by the `ContextValue`.
+    * The `UntypedStackable` descriptor determines stacking behavior for the bonus; it will stack with any other spell penetration bonuses that character has.
+2. RecommendationRequiresSpellbook
+    * Since most feats are available for every character regardless of how useful they are, several recommendation components exist that determine whether a feat should be recommended for a character.
+    * When a character without a spellbook is leveling up this feat will be at the end of the list with a thumbs down.
+3. PrerequisiteStatValue
+    * A character cannot take this feat unless they have at least 3 Intelligence.
+    * This is odd to see; pathfinder does not have any requirements for the Spell Penetration feat. This is likely to make it an illegal feat for animal companions.
+4. FeatureTagsComponent
+    * Feature tags are used in tooltips and in search bars.
+    * If you search for "Magic" when selecting a feat during level up, Spell Penetration will show up.
+
+### Type ID
+
+For the most part, the `TypeId` annotation on a component class is not relevant:
+```C#
+[AllowedOn(typeof(BlueprintBuff), false)]
+[TypeId("373361accb91426f9fd87ac84ae34ba0")]
+public class AddSpellSchool : BlueprintComponent
+```
+However, if you are modding exclusively using the JSON based blueprint format in [Owlcat's WrathModificationTemplate](https://github.com/OwlcatOpenSource/WrathModificationTemplate) this type is necessary to represent an object.
+
+Here is Spell Penetration's components in that format:
+```jsonc
+"Components": [
+  {
+    "$type": "7a506f785235d39409ef96dd26903afb, SpellPenetrationBonus",
+    "Value": {
+      "$type": "<Unknown GUID>,  ContextValue",
+      "Value": 2
+    },
+    "Descriptor": "UntypedStackable"
+  },
+  {
+    "$type": "3eff78016821c464391135dd266415f8, RecommendationRequiresSpellbook"
+  },
+  {
+    "$type": "04406431439974e489cc8fdea779cf46, PrerequisiteStatValue",
+    "Stat": "Intelligence",
+    "Value": 3
+  },
+  {
+    "$type": "6d43a0c88e994d04bd2859978dec9337, FeatureTagsComponent",
+    "FeatureTags": "Magic"
+  }
+]
+```
+Currently this would not work because the type GUID for `ContextValue` is unknown. While every `BlueprintComponent` has an explicit `TypeId` annotation, most other classes do not. As a result, those classes cannot currently be represented in JSON.
+
+You should be able to query the type GUID of any unknown class at runtime, see [Type.GUID](https://docs.microsoft.com/en-us/dotnet/api/system.type.guid?view=net-5.0). Unfortunately this does not seem to work consistently and any GUIDs discovered this way are not guaranteed to be stable. An update to the game or a build for a different platform may require a different GUID.
+
+Because of this it is not recommended to rely exclusively on the JSON blueprint and patch formats for modding.
+
 ## ElementsArray
 
 TODO: Fill in
