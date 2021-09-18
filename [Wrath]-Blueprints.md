@@ -1,4 +1,4 @@
-**Last Updated For Game Version: 1.0.2**
+**Last Updated For Game Version: 1.0.4**
 
 Almost anything you want to change in the game will involve _blueprints_. Blueprints are roughly what you'd expect: plans that describe how an in-game entity can be created and should behave. Entity is a loose term here: it could be a class, feat, spell, ability, item, dialog tree, area, etc.
 
@@ -56,11 +56,81 @@ Blueprint references are used frequently to group blueprints such as spells in a
 
 # BlueprintScriptableObject
 
+* **Code**: `Kingmaker.Blueprints`
+
 While there are other child classes of `SimpleBlueprint`, `BlueprintScriptableObject` is the most widely used. This class contains a property called `ComponentsArray` which contains most of the rules that define a blueprint's behavior.
 
-## ComponentsArray
+## ComponentsArray / BlueprintComponent
 
-TODO: Fill in
+* **Code**: `Kingmaker.Blueprints.BlueprintComponent`
+
+Specific blueprint sub-classes have some custom behavior and fields, but most basic game mechanics and interactions are defined through the use of blueprint components. As a simple example, here is the code for the `AddSpellSchool` component:
+
+```C#
+[AllowedOn(typeof(BlueprintBuff), false)]
+[TypeId("373361accb91426f9fd87ac84ae34ba0")]
+public class AddSpellSchool : BlueprintComponent
+{
+  public override void ApplyValidation(ValidationContext context)
+  {
+    base.ApplyValidation(context);
+    if (this.School == SpellSchool.None)
+    {
+      context.AddError("School is not specified", Array.Empty<object>());
+    }
+  }
+
+  public SpellSchool School;
+}
+```
+Based on the name the use of this component is clear: it defines the spell school associated with that blueprint. Notice that the only thing inside of this component is `ApplyValidation()` and the `School` property. Neither is generic, and `BlueprintScriptableObject` only has a container with references to `BlueprintComponent`. How then, is this component actually used?
+
+The answer lies in `Kingmaker.Blueprints.BlueprintExtenstions`:
+```C#
+public static void CallComponents<T>(this BlueprintScriptableObject blueprint, Action<T> action) { }
+
+public static T GetComponent<T>(this BlueprintScriptableObject blueprint) { }
+
+public static IEnumerable<T> GetComponents<T>(this BlueprintScriptableObject blueprint) { }
+```
+`BlueprintComponent` doesn't define common functions implemented in child classes; instead it is as a container for a wide variety of component behavior that can be easily queried by the game to implement a blueprint. In the case of `AddSchoolComponent`, it is called in `Kingmaker.UnitLogic.Mechanics.MechanicsContext`:
+```C#
+if (this.SpellSchool == SpellSchool.None)
+{
+  AddSpellSchool component3 = this.AssociatedBlueprint.GetComponent<AddSpellSchool>();
+  this.SpellSchool = ((component3 != null) ? component3.School : SpellSchool.None);
+}
+```
+`MechanicsContext` deserves its own discussion, but in short it is a container for contextual information related to a game event such as a character casting a spell.
+
+Because components are used this way, it's not always obvious how a component achieves an effect. To understand it you need to look at specific fields and functions provided by a component and see where they are referenced. Not all components will be completely unique in the way they're used; intermediate component classes or interfaces define common behavior and usage.
+
+For example, `Kingmaker.UnitLogic.Abilities.Components.Base.IAbilityTargetRestriction`:
+```C#
+public interface IAbilityTargetRestriction
+{
+  bool IsAbilityRestrictionPassed(AbilityData ability);
+
+  string GetAbilityRestrictionUIText();
+}
+```
+Several components implement this interface which determines whether a given target is valid for an ability. If you were to look for usages of `IsAbilityRestrictionPassed()` in an implementation of this interface, nothing would show up in dnSpy. Instead you need to look for usages of the interface method.
+
+### Usage Restrictions
+
+Notice the first attribute on `AddSpellSchool`:
+```C#
+[AllowedOn(typeof(BlueprintBuff)), false)]
+```
+This has no effect on the code but it indicates which blueprints can make use of a given component type. If you add a component to an unlisted blueprint type it may work, but often it will never even be referenced. Unless you really need to, it's advisable to only use components inside of explicitly supported blueprint types.
+
+If a component has no `AllowedOn` attribute it should work on any blueprint. Make sure you check the component's parent classes for attributes as well.
+
+There is one other attribute that restricts component usage:
+```C#
+[AllowMultipleComponents]
+```
+By default a blueprint only supports a single instance of a component type. Components annotated with `AllowMultipleComponents` can be added as many times as needed.
 
 ## ElementsArray
 
