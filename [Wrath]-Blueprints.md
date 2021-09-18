@@ -216,4 +216,8 @@ Because of this it is not recommended to rely exclusively on the JSON blueprint 
 
 ## ElementsArray
 
-TODO: Fill in
+ElementsArray is typically populated during de-serialization. This means that any components added programmatically will not populate it. As a result, any new blueprints you add that rely on its contents should explicitly populate them.
+
+Currently its usage is fairly limited and it's not entirely clear when it should be populated. References suggest it may be important when using the Selective Spell metamagic and for AoE abilities.
+
+If you have more examples and experience, please update this wiki section! In particular it would help to share an understanding of when it is necessary to populate ElementsArray or if there is a code path that automatically populates it.
