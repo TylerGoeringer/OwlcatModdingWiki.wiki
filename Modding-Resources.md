@@ -25,7 +25,7 @@
 
 # Wrath Of The Righteous Tools
 * [Remote Console](https://github.com/OwlcatOpenSource/RemoteConsole/releases) - Official Wrath logging console.
-
+* [ContextRankConfig Calculator](https://docs.google.com/spreadsheets/d/11nQdJ7DFzS73gwR9xk3gsKbyGgtDM51yNoMv7nNYnPw/edit?usp=sharing) - Calculator to confirm the value returned by a ContextRankConfig.
 
 # Guides
 * [Unity Mod Manager Guides](https://wiki.nexusmods.com/index.php/Category:Unity_Mod_Manager)
