@@ -17,7 +17,7 @@ Although the Ability class is the implementation, it mostly serves a proxy betwe
 
 Ability effects are a class of `BlueprintComponent` that attach mechanical effects to an ability. As a simple example, here are the components used for Two-Handed Fighter Devastation Blow:
 
-```
+```json
 "Components": [
  {
    "$type": "Kingmaker.UnitLogic.Abilities.Components.AbilityCustomMeleeAttack, Assembly-CSharp",
@@ -42,7 +42,7 @@ When the ability is activated, the `AbilityCustomMeleeAttack` is triggered.
 
 The major difference between using ability effects and actions is the way the context behaves. Ability effects will modify the `AbilityExecutionContext` which is then referenced by other ability effects in the same ability. For example, an ability which triggers a melee weapon attack that deals damage on a miss the blueprint components might look like this:
 
-```
+```jsonc
 {
   "$type": "Kingmaker.UnitLogic.Abilities.Components.AbilityExecuteActionOnCast, Assembly-CSharp",
   "Actions": {
@@ -72,7 +72,7 @@ The major difference between using ability effects and actions is the way the co
     "Actions": [
       {
         "$type": "Kingmaker.UnitLogic.Mechanics.Action.ContextActionDealDamage, Assembly-CSharp",
-         ...
+        // etc.
       }
     ]
   }
