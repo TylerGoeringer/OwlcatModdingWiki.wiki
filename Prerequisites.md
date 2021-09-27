@@ -36,3 +36,9 @@ enum GroupType
     * **Example**: `WarpriestSpontaneousPositive` (Channel Positive Energy) sets this to `true` for the `ChannelPositiveAllowed` preqrequisite. This ensures that a Warpriest channeling negative energy does not receive it; instead the progression includes `WarpriestSpontaneousNegative`.
 * **HideInUI**: If `true`, tooltips will not show any text related to this prerequisite.
     * **Example**: Most prerequisites that use _ForcedTrue_ also set _HideInUI_ to `true`. These are often overrides that don't make sense in the UI since they are either obviously true (e.g. you already have levels Aeon), or are things that you can't select as an option to satisfy the prerequisite (e.g. you can't select levels in Aeon to unlock levels in Aeon).
+
+#### PrerequisiteSelectionPossible
+
+This is a special type of prerequisite that is only supported on `BlueprintFeatureSelection`. When a feature selection contains this component it requires the character is eligible for at least one of the features contained within.
+
+**Example**: Kineticist's `ExpandedDefense` requires the character to be eligible for one of the defense talents. This is necessary because `ExpandedDefense` is available as a wild talent even if you already have the defense talent for each of your elements.
