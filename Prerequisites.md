@@ -1,7 +1,5 @@
 **Last Updated For Game Version: 1.0.6**
 
-# Prerequisites
-
 * **Code**: `Kingmaker.Blueprints.Classes.Prerequisites`
 * **Supported Blueprints**:
     * `BlueprintArchetype`
