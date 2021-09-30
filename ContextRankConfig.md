@@ -93,7 +93,12 @@ Depending on the formula you must specify the fields `m_StepLevel` and/or `m_Sta
 One special case is `ContextRankProgression.Custom`. This requires the field `m_CustomProgression` to be populated with an array of `ContextRankConfig.CustomProgressionItem`. Each item is just a pair consisting of a value and a result. As a quick example (but not actual code):
 
 ```C#
-m_CustomProgression = { [Value: 3, Result: 5], [Value: 4, Result: 6], [Value: 6, Result: 8], [Value: 10, Result: 20] }
+m_CustomProgression = {
+  [Value: 3, Result: 5],
+  [Value: 4, Result: 6],
+  [Value: 6, Result: 8],
+  [Value: 10, Result: 20]
+}
 ```
 
 The initial value is compared to each item's value **in order**; the result from the first item with a value greater than or equal to the initial value is used. If the initial value is larger than all of the items, the result from the last item is used.
