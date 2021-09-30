@@ -16,6 +16,7 @@
 * [Abilities](https://github.com/TylerGoeringer/OwlcatModdingWiki/wiki/%5BWrath%5D-Abilities)
 * [Blueprints](https://github.com/TylerGoeringer/OwlcatModdingWiki/wiki/%5BWrath%5D-Blueprints)
 * Blueprint Components
+    * [ContextRankConfig](https://github.com/TylerGoeringer/OwlcatModdingWiki/wiki/ContextRankConfig)
     * [Prerequisites](https://github.com/TylerGoeringer/OwlcatModdingWiki/wiki/Prerequisites)
 
 </details>
