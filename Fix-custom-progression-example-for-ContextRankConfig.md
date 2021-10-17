@@ -105,10 +105,12 @@ The initial value is compared to each item's value **in order**; the result from
 
 If the custom progression above were used with `ContextRankBaseValueType.CharacterLevel` the config would return:
 
-* Levels 1-3: 5
-* Levels 4-5: 6
-* Levels 6-9: 8
-* Levels 10+: 20
+```
+Levels 1-3:  5
+Level    4:  6
+Levels 5-6:  8
+Levels  7+: 20
+```
 
 ### AbilityRankType
 
