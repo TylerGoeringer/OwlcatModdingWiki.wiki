@@ -1,3 +1,7 @@
+# Modding Toolkits
+* [ModKit](https://github.com/cabarius/ToyBox/tree/master/ModKit) - A game agnostic toolkit for building Mod UI for unity mod manager based mods. Based on [ModMaker](https://github.com/cabarius/WrathModMaker).
+* [BlueprintCore](https://github.com/WittleWolfie/WW-Blueprint-Core) - Fluent API library for modifying Pathfinder: Wrath of the Righteous and validating blueprint configurations.
+
 # Decompilers
 * [IlSpy](https://github.com/icsharpcode/ILSpy)
 * [DnSpy](https://github.com/dnSpy/dnSpy)
