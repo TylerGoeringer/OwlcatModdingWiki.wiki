@@ -55,9 +55,10 @@ The major difference between using ability effects and actions is the way the co
 
 ```json
 {
-  "$type": "AbilityExecuteActionOnCast",
-  "Actions": {
-    "Actions": [ { "$type": "ContextActionMeleeAttack" } ]
+  {
+    "$type": "AbilityExecuteActionOnCast",
+    "Actions": {
+      "Actions": [ { "$type": "ContextActionMeleeAttack" } ]
     }
   },
   { "$type": "AbilityDeliveredByWeapon" },
