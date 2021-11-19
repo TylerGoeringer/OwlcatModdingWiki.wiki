@@ -9,7 +9,7 @@ An ability represents actions a character can take. This includes spells, combat
 
 Most character actions are implemented as an Ability. These are usually triggered by selecting them on a unit's action bar.
 
-Although the Ability class is the implementation, it mostly serves a proxy between the action bar and `Kingmaker.UnitLogic.Abilities.AbilityData`. Using an ability results in a call to `AbilityData#Cast(AbilityExecutionContext)`.
+Although the Ability class is the implementation, it mostly serves a proxy between the action bar and `Kingmaker.UnitLogic.Abilities.AbilityData`. When an ability is used in game `AbilityData#Cast(AbilityExecutionContext)` is called to execute the ability.
 
 ## Ability Effects
 
