@@ -37,6 +37,7 @@ When the ability is activated, the `AbilityCustomMeleeAttack` is triggered.
     * These may _also_ trigger effects of their own, e.g. `AbilityDeliverAttackWithWeapon`
     * To identify how it interacts with Apply Effect and Miss Effect, you'll need to look at its implementation of `Deliver()`:
         * If it sets `AttackRoll` on the returned `AbilityDeliveryTarget, the Apply Effect only applies on a hit and the Miss Effect only applies on a miss.
+![AbilityDeliveredByWeapon setting AttackRoll](https://raw.githubusercontent.com/TylerGoeringer/OwlcatModdingWiki/main/Media/WrathStructure/Abilities/deliver_effect_attack_roll.PNG)
         * Otherwise the Apply Effect is always applied and the Miss Effect is never applied. However, some of these components, e.g. `AbilityDeliverChain`, will not return targets that were missed. This means the Apply Effect is only applied to hit targets and Miss Effect is never applied.
     * Breakdown of some basic Deliver Effects:
 
