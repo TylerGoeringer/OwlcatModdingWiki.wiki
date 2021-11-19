@@ -30,16 +30,21 @@ When the ability is activated, the `AbilityCustomMeleeAttack` is triggered.
 
 ### Types
 
-**Important: There are 3 major types of ability effects and only the first of each will trigger when an ability is activated. `AbilityEffectMiss` is an exception to this rule, discussed below.**
+**Important: There are 3 major types of ability effects and only the first of each will trigger when an ability is activated. The Miss Effect, `AbilityEffectMiss` is an exception to this rule, discussed below.**
 
 1. Deliver Effects: `Kingmaker.UnitLogic.Abilities.Components.Base.AbilityDeliverEffect`
-    * There are two main categories: custom or base.
-        * Custom Deliver Effects: `Kingmaker.UnitLogic.Abilities.Components.Base.AbilityCustomLogic`
-            * May make attack rolls if applicable and trigger effects without requiring an Apply Effect.
-        * Base Deliver Effects
-            * Usually make an attack roll against each target.
-            * Usually has no effect on its own: success triggers the Apply Effect and failure triggers the Miss Effect, if present.
-    * Use these when you want the Apply Effect to be delivered through a weapon, project, or touch attack. There are also some special ones to use such as `AbilityDeliverChain` and `AbilityDeliverClashingRocks`.
+    * These determine which targets are affected by the Apply Effect or Miss Effect.
+    * These may _also_ trigger effects of their own, e.g. `AbilityDeliverAttackWithWeapon`
+    * To identify how it interacts with Apply Effect and Miss Effect, you'll need to look at its implementation of `Deliver()`:
+        * If it sets `AttackRoll` on the returned `AbilityDeliveryTarget, the Apply Effect only applies on a hit and the Miss Effect only applies on a miss.
+        * Otherwise the Apply Effect is always applied and the Miss Effect is never applied. However, some of these components, e.g. `AbilityDeliverChain`, will not return targets that were missed. This means the Apply Effect is only applied to hit targets and Miss Effect is never applied.
+    * Notable Deliver Effects:
+        * `AbilityDeliverAttackWithWeapon`: Makes a weapon attack and does not populate `AttackRoll`, so the Apply Effect is always triggered.
+        * `AbilityDeliverChain`: Launches a chain projectile, returning only targets hit by the projectile but without `AttackRoll` populated, so the Apply Effect is always triggered.
+        * `AbilityDeliveredByWeapon`: This populates `AttackRoll` with the result of the last weapon attack, so the Apply Effect and Miss Effect trigger normally.
+            * Use this after triggering a weapon attack with another component (example below) to use Apply Effect and Miss Effect components.
+        * `AbilityDeliverProjectile`: This launches a projectile and populates `AttackRoll`, so Apply Effect and Miss Effect trigger normally.
+        * `AbilityDeliverTouch`: Makes a touch attack roll and populates `AttackRoll`, so Apply Effect and Miss Effect trigger normally.
 2. Apply Effect: `Kingmaker.UnitLogic.Abilities.Components.Base.AbilityApplyEffect`
     * Used to apply an effect to the targets.
     * `AbilityEffectRunAction` is a notable Apply Effect which can be used for triggering multiple effects.
@@ -70,29 +75,29 @@ The major difference between using ability effects and actions is the way the co
 Breaking it down:
 
 1. `AbilityExecuteActionOnCast` is a non-ability effect component that triggers a melee attack using `ContextActionMeleeAttack`.
-2. `AbilityDeliveredByWeapon` is the first `AbilityDeliverEffect`. This is a special effect which will take the result of the last weapon attack and store it in `AbilityExecutionContext` which is used to determine whether to apply the first `AbilityApplyEffect` or the first `AbilityEffectMiss`.
-3. `AbilityEffectRunAction` is the first `AbilityApplyEffect` and will be triggered if the melee attack hits the target. Any actions that should trigger only on a hit go here.
-3. `AbilityEffectMiss` is a special type of `AbilityApplyEffect` and will be triggered if the melee attack misses the target.
+2. `AbilityDeliveredByWeapon` is the first Deliver Effect. This is a special effect which takes the result of the last weapon attack and stores it in `AbilityExecutionContext` to determine whether the Apply Effect or Miss Effect triggers.
+3. `AbilityEffectRunAction` is the first Apply Effect and will be triggered if the melee attack hits the target. Any actions that should trigger only on a hit go here.
+3. `AbilityEffectMiss` is a special type of Apply Effect and will be triggered if the melee attack misses the target.
 
-#### AbilityEffectMiss
+#### Effect Miss / AbilityEffectMiss
 
-This should not be used as a normal `AbilityApplyEffect`. When an ability is used:
+This should not be used as a normal Apply Effect. When an ability is used:
 
-1. The first `AbilityDeliverEffect` is triggered using the first `AbilitySelectTarget`.
+1. The first Deliver Effect is triggered using the first Select Target.
 2. The `AbilityExecutionContext` is checked for the results of the last attack.
-    * If there was no attack or it was a hit, the first `AbilityApplyEffect` component is triggered.
-    * If the last attack missed, the first `AbilityEffectMiss` component is triggered.
+    * If there was no attack or it was a hit, the first Apply Effect is triggered.
+    * If the last attack missed, the first Effect Miss component is triggered.
 
-As a result, if `AbilityEffectMiss` is the first or only `AbilityApplyEfect` component it will be triggered regardless of whether the last attack hits or misses. You can see this logic in `AbilityExecutionProcess#ApplyEffect(AbilityExecutionContext, AbilityDeliveryTarget, AbilityApplyEffect, AbilitySelectTarget)`.
+As a result, if `AbilityEffectMiss` is the first or only Apply Effect component it will be triggered regardless of whether the last attack hits or misses. You can see this logic in `AbilityExecutionProcess#ApplyEffect(AbilityExecutionContext, AbilityDeliveryTarget, AbilityApplyEffect, AbilitySelectTarget)`.
 
 To use `AbilityEffectMiss` your ability must:
 
-1. Use an appropriate `AbilityDeliverEffect` component; it must set `AbilityDeliveryTarget#AttackRoll`. Appropriate types:
+1. Use an appropriate Deliver Effect; it must populate `AbilityDeliveryTarget#AttackRoll`. Appropriate types:
     * `AbilityDeliveredByWeapon`
     * `AbilityDeliverClashingRocks`
     * `AbilityDeliverProjectile`
     * `AbilityDeliverTouch`
-2. Include `AbilityEffectMiss` in the components array _after_ another `AbilityApplyEffect`. If it is the first effect, it will be applied every time regardless of the attack outcome.
+2. Include `AbilityEffectMiss` in the components array _after_ another Apply Effect. If it is the first effect, it will be applied every time regardless of the attack outcome.
 
 #### Other Types
 
