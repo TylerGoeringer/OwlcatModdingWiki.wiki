@@ -17,14 +17,9 @@ Although the Ability class is the implementation, it mostly serves a proxy betwe
 
 Ability effects are a class of `BlueprintComponent` that attach mechanical effects to an ability. As a simple example, here are the components used for Two-Handed Fighter Devastation Blow:
 
-```json
-"Components": [
- {
-   "$type": "AbilityCustomMeleeAttack",
-   "m_Type": "DevastatingBlow"
-  }
-]
-```
+| Component                  | Field    | Value           |
+| -------------------------- | -------- | --------------- |
+| `AbilityCustomMeleeAttack` | `m_Type` | DevastatingBlow |
 
 When the ability is activated, the `AbilityCustomMeleeAttack` is triggered.
 
@@ -58,25 +53,13 @@ When the ability is activated, the `AbilityCustomMeleeAttack` is triggered.
 
 The major difference between using ability effects and actions is the way the context behaves. Ability effects will modify the `AbilityExecutionContext` which is referenced by other ability effects in the same ability. For example, an ability which triggers a melee weapon attack that deals damage on a miss the blueprint components might look like this:
 
-```json
-{
-  {
-    "$type": "AbilityExecuteActionOnCast",
-    "Actions": {
-      "Actions": [ { "$type": "ContextActionMeleeAttack" } ]
-    }
-  },
-  { "$type": "AbilityDeliveredByWeapon" },
-  { "$type": "AbilityEffectRunAction", "Actions": { "Actions": [] } },
-  {
-    "$type": "AbilityEffectMiss",
-    "UseTargetSelector": true,
-    "MissAction": {
-      "Actions": [ { "$type": "ContextActionDealDamage" } ]
-    }
-  }
-}
-```
+| Component                    | Field                | Value                    |
+| ---------------------------- | -------------------- | ------------------------ |
+| `AbilityExecuteActionOnCast` | `Actions.Actions`    | ContextActionMeleeAttack |
+| `AbilityDeliveredByWeapon`   |                      |                          |
+| `AbilityEffectRunAction`     | `Actions.Actions`    |                          |
+| `AbilityEffectMiss`          | `UseTargetSelector`  | true                     |
+|                              | `MissAction.Actions` | ContextActionDealDamage  |
 
 Breaking it down:
 
@@ -87,10 +70,11 @@ Breaking it down:
     * This propagates the results of the attack in step 1
 3. `AbilityEffectRunAction` is the Apply Effect
     * Applies to targets hit by the last weapon attack. Any actions that apply only on a hit go here.
+    * In this example it is used as a dummy Apply Effect so that Miss Effect works
 3. `AbilityEffectMiss` is a special type of Apply Effect
     * Applies to missed targets
 
-#### Effect Miss / AbilityEffectMiss
+#### Miss Effect / AbilityEffectMiss
 
 This should not be used as a normal Apply Effect. Here is a breakdown of the steps executed in `AbilityExecutionProcess#ProcessRoutine()` when an ability is used:
 
@@ -104,7 +88,7 @@ This should not be used as a normal Apply Effect. Here is a breakdown of the ste
 
 The reason Miss Effect needs special handling is because `AbilityEffectMiss` inherits from `AbilityApplyEffect`. This means in Step 1, if your Miss Effect is the first Apply Effect component it is used as the Apply Effect and is applied on hit and miss.
 
-To use an Effect Miss:
+To use a Miss Effect:
 
 1. Use an appropriate Deliver Effect; it must populate `AbilityDeliveryTarget#AttackRoll`. See Deliver Effect under [Types](#Types).
 2. Include `AbilityEffectMiss` in the components array _after another Apply Effect_
