@@ -135,26 +135,24 @@ By default a blueprint only supports a single instance of a component type. Comp
 ### Example: Using Components
 
 Take a look at the components for the [Spell Penetration](https://pathfinderwrathoftherighteous.wiki.fextralife.com/Spell+Penetration) feat:
-```jsonc
+```json
 "Components": [
   {
-    "$type": "Kingmaker.Designers.Mechanics.Facts.SpellPenetrationBonus, Assembly-CSharp",
+    "$type": "SpellPenetrationBonus",
     "Value": {
-      "$type": "Kingmaker.UnitLogic.Mechanics.ContextValue, Assembly-CSharp",
+      "$type": "ContextValue",
       "Value": 2
     },
     "Descriptor": "UntypedStackable"
   },
+  { "$type": "RecommendationRequiresSpellbook" },
   {
-    "$type": "Kingmaker.Designers.Mechanics.Recommendations.RecommendationRequiresSpellbook, Assembly-CSharp"
-  },
-  {
-    "$type": "Kingmaker.Blueprints.Classes.Prerequisites.PrerequisiteStatValue, Assembly-CSharp",
+    "$type": "PrerequisiteStatValue",
     "Stat": "Intelligence",
     "Value": 3
   },
   {
-    "$type": "Kingmaker.Designers.Mechanics.Facts.FeatureTagsComponent, Assembly-CSharp",
+    "$type": "FeatureTagsComponent",
     "FeatureTags": "Magic"
   }
 ]
