@@ -1,4 +1,4 @@
-**Last Updated For Game Version: 1.0.2**
+**Last Updated For Game Version: 1.1.1**
 
 An ability represents actions a character can take. This includes spells, combat maneuvers, and class abilities. This does not include basic character behavior like movement or basic weapon attacks. Every ability is either an `Ability` or `ActivatableAbility`.
 
