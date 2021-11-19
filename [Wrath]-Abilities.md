@@ -20,7 +20,7 @@ Ability effects are a class of `BlueprintComponent` that attach mechanical effec
 ```json
 "Components": [
  {
-   "$type": "Kingmaker.UnitLogic.Abilities.Components.AbilityCustomMeleeAttack, Assembly-CSharp",
+   "$type": "AbilityCustomMeleeAttack",
    "m_Type": "DevastatingBlow"
   }
 ]
@@ -32,49 +32,37 @@ When the ability is activated, the `AbilityCustomMeleeAttack` is triggered.
 
 **Important: There are 3 major types of ability effects and only the first of each will trigger when an ability is activated. `AbilityEffectMiss` is an exception to this rule, discussed below.**
 
-1. `Kingmaker.UnitLogic.Abilities.Components.Base.AbilityDeliverEffect`
-    * Supports most attack effects, e.g. `AbilityDeliverAttackWithWeapon`
-2. `Kingmaker.UnitLogic.Abilities.Components.Base.AbilityApplyEffect`
-    * Enables things like applying buffs or state changes, e.g. `AbilityApplyFact`
-    * Includes `AbilityEffectRunAction` which is useful for executing multiple actions than enabled through Ability Effects only
-3. `Kingmaker.UnitLogic.Abilities.Components.Base.AbilitySelectTarget`
-    * Enables targeting for AoE abilities, e.g. `AbilityAffectLineOnGrid`
+1. Deliver Effects: `Kingmaker.UnitLogic.Abilities.Components.Base.AbilityDeliverEffect`
+    * There are two main categories: custom or base.
+        * Custom Deliver Effects: `Kingmaker.UnitLogic.Abilities.Components.Base.AbilityCustomLogic`
+            * May make attack rolls if applicable and trigger effects without requiring an Apply Effect.
+        * Base Deliver Effects
+            * Usually make an attack roll against each target.
+            * Usually has no effect on its own: success triggers the Apply Effect and failure triggers the Miss Effect, if present.
+    * Use these when you want the Apply Effect to be delivered through a weapon, project, or touch attack. There are also some special ones to use such as `AbilityDeliverChain` and `AbilityDeliverClashingRocks`.
+2. Apply Effect: `Kingmaker.UnitLogic.Abilities.Components.Base.AbilityApplyEffect`
+    * Used to apply an effect to the targets.
+    * `AbilityEffectRunAction` is a notable Apply Effect which can be used for triggering multiple effects.
+3. Select Target: `Kingmaker.UnitLogic.Abilities.Components.Base.AbilitySelectTarget`
+    * Enables area of effect targeting, e.g. `AbilityAffectLineOnGrid`
 
-The major difference between using ability effects and actions is the way the context behaves. Ability effects will modify the `AbilityExecutionContext` which is then referenced by other ability effects in the same ability. For example, an ability which triggers a melee weapon attack that deals damage on a miss the blueprint components might look like this:
+The major difference between using ability effects and actions is the way the context behaves. Ability effects will modify the `AbilityExecutionContext` which is referenced by other ability effects in the same ability. For example, an ability which triggers a melee weapon attack that deals damage on a miss the blueprint components might look like this:
 
-```jsonc
+```json
 {
-  "$type": "Kingmaker.UnitLogic.Abilities.Components.AbilityExecuteActionOnCast, Assembly-CSharp",
+  "$type": "AbilityExecuteActionOnCast",
   "Actions": {
-    "$type": "Kingmaker.ElementsSystem.ActionList, Assembly-CSharp",
-    "Actions": [
-      {
-        "$type": "Kingmaker.UnitLogic.Mechanics.Actions.ContextActionMeleeAttack, Assembly-CSharp"
-      }
-    ]
-  }
-},
-{
-  "$type": "Kingmaker.UnitLogic.Abilities.Components.AbilityDeliveredByWeapon, Assembly-CSharp"
-},
-{
-  "$type": "Kingmaker.UnitLogic.Abilities.Components.AbilityEffectRunAction, Assembly-CSharp",
-  "Actions": {
-    "$type": "Kingmaker.ElementsSystem.ActionList, Assembly-CSharp",
-    "Actions": []
-  }
-},
-{
-  "$type": "Kingmaker.UnitLogic.Abilities.Components.AbilityEffectMiss, Assembly-CSharp",
-  "UseTargetSelector": true,
-  "MissAction": {
-    "$type": "Kingmaker.ElementsSystem.ActionList, Assembly-CSharp",
-    "Actions": [
-      {
-        "$type": "Kingmaker.UnitLogic.Mechanics.Action.ContextActionDealDamage, Assembly-CSharp",
-        // etc.
-      }
-    ]
+    "Actions": [ { "$type": "ContextActionMeleeAttack" } ]
+    }
+  },
+  { "$type": "AbilityDeliveredByWeapon" },
+  { "$type": "AbilityEffectRunAction", "Actions": { "Actions": [] } },
+  {
+    "$type": "AbilityEffectMiss",
+    "UseTargetSelector": true,
+    "MissAction": {
+      "Actions": [ { "$type": "ContextActionDealDamage" } ]
+    }
   }
 }
 ```
