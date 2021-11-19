@@ -135,28 +135,17 @@ By default a blueprint only supports a single instance of a component type. Comp
 ### Example: Using Components
 
 Take a look at the components for the [Spell Penetration](https://pathfinderwrathoftherighteous.wiki.fextralife.com/Spell+Penetration) feat:
-```json
-"Components": [
-  {
-    "$type": "SpellPenetrationBonus",
-    "Value": {
-      "$type": "ContextValue",
-      "Value": 2
-    },
-    "Descriptor": "UntypedStackable"
-  },
-  { "$type": "RecommendationRequiresSpellbook" },
-  {
-    "$type": "PrerequisiteStatValue",
-    "Stat": "Intelligence",
-    "Value": 3
-  },
-  {
-    "$type": "FeatureTagsComponent",
-    "FeatureTags": "Magic"
-  }
-]
-```
+
+
+| Component                         | Field         | Value             |
+| --------------------------------- | ------------- | ----------------- |
+| `SpellPenetrationBonus`           | `Value`       | ContextValue of 2 |
+|                                   | `Descriptor`  | UntypedStackable  |
+| `RecommendationRequiresSpellbook` |               |                   |
+| `PrerequisiteStatValue`           | `Stat`        | Intelligence      |
+|                                   | `Value`       | 3                 |
+| `FeatureTagsComponent`            | `FeatureTags` | Magic             |
+
 1. SpellPenetrationBonus
     * When a character has the `SpellPenetration` feature this fact is applied. In this case, there is a special fact class which implemented the logic for bonuses to spell penetration.
     * The value of the bonus is +2 as defined by the `ContextValue`.
