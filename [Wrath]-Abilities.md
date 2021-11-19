@@ -28,7 +28,7 @@ Ability effects are a class of `BlueprintComponent` that attach mechanical effec
 
 When the ability is activated, the `AbilityCustomMeleeAttack` is triggered.
 
-### Types
+### Types (#Types)
 
 **Important: There are 3 major types of ability effects and only the first of each will trigger when an ability is activated. The Miss Effect, `AbilityEffectMiss` is an exception to this rule, discussed below.**
 
@@ -80,30 +80,34 @@ The major difference between using ability effects and actions is the way the co
 
 Breaking it down:
 
-1. `AbilityExecuteActionOnCast` is a non-ability effect component that triggers a melee attack using `ContextActionMeleeAttack`.
-2. `AbilityDeliveredByWeapon` is the first Deliver Effect. This is a special effect which takes the result of the last weapon attack and stores it in `AbilityExecutionContext` to determine whether the Apply Effect or Miss Effect triggers.
-3. `AbilityEffectRunAction` is the first Apply Effect and will be triggered if the melee attack hits the target. Any actions that should trigger only on a hit go here.
-3. `AbilityEffectMiss` is a special type of Apply Effect and will be triggered if the melee attack misses the target.
+1. `AbilityExecuteActionOnCast` initiates a melee attack using `ContextActionMeleeAttack`
+    * This is not an ability effect component
+2. `AbilityDeliveredByWeapon` is the first Deliver Effect
+    * A special Deliver Effect which takes the result of the last weapon attack and stores it in `AbilityExecutionContext`
+    * This propagates the results of the attack in step 1
+3. `AbilityEffectRunAction` is the Apply Effect
+    * Applies to targets hit by the last weapon attack. Any actions that apply only on a hit go here.
+3. `AbilityEffectMiss` is a special type of Apply Effect
+    * Applies to missed targets
 
 #### Effect Miss / AbilityEffectMiss
 
-This should not be used as a normal Apply Effect. When an ability is used:
+This should not be used as a normal Apply Effect. Here is a breakdown of the steps executed in `AbilityExecutionProcess#ProcessRoutine()` when an ability is used:
 
-1. The first Deliver Effect is triggered using the first Select Target.
-2. The `AbilityExecutionContext` is checked for the results of the last attack.
-    * If there was no attack or it was a hit, the first Apply Effect is triggered.
-    * If the last attack missed, the first Effect Miss component is triggered.
+1. The first Deliver Effect, Select Target, and Apply Effect are collected
+![Selecting the Deliver Effect, Select Target, and Apply Effect](https://raw.githubusercontent.com/TylerGoeringer/OwlcatModdingWiki/main/Media/WrathStructure/Abilities/gather_effects.PNG)
+2. `ApplyEffect()` is called for each target returned by the Deliver Effect
+![Applying effects to Deliver Effect targets](https://raw.githubusercontent.com/TylerGoeringer/OwlcatModdingWiki/main/Media/WrathStructure/Abilities/tick_delivery.PNG)
+3. For each target, determine whether to use the Apply Effect or Miss Effect
+    * The internal call to `ApplyEffect()` (not shown) applies the Apply Effect using Select Target, if present
+![Determine whether to use Apply Effect or Miss Effect](https://raw.githubusercontent.com/TylerGoeringer/OwlcatModdingWiki/main/Media/WrathStructure/Abilities/apply_and_miss.PNG)
 
-As a result, if `AbilityEffectMiss` is the first or only Apply Effect component it will be triggered regardless of whether the last attack hits or misses. You can see this logic in `AbilityExecutionProcess#ApplyEffect(AbilityExecutionContext, AbilityDeliveryTarget, AbilityApplyEffect, AbilitySelectTarget)`.
+The reason Miss Effect needs special handling is because `AbilityEffectMiss` inherits from `AbilityApplyEffect`. This means in Step 1, if your Miss Effect is the first Apply Effect component it is used as the Apply Effect and is applied on hit and miss.
 
-To use `AbilityEffectMiss` your ability must:
+To use an Effect Miss:
 
-1. Use an appropriate Deliver Effect; it must populate `AbilityDeliveryTarget#AttackRoll`. Appropriate types:
-    * `AbilityDeliveredByWeapon`
-    * `AbilityDeliverClashingRocks`
-    * `AbilityDeliverProjectile`
-    * `AbilityDeliverTouch`
-2. Include `AbilityEffectMiss` in the components array _after_ another Apply Effect. If it is the first effect, it will be applied every time regardless of the attack outcome.
+1. Use an appropriate Deliver Effect; it must populate `AbilityDeliveryTarget#AttackRoll`. See Deliver Effect under [Types](#Types).
+2. Include `AbilityEffectMiss` in the components array _after another Apply Effect_
 
 #### Other Types
 
