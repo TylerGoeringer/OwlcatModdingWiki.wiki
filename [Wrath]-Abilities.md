@@ -38,13 +38,17 @@ When the ability is activated, the `AbilityCustomMeleeAttack` is triggered.
     * To identify how it interacts with Apply Effect and Miss Effect, you'll need to look at its implementation of `Deliver()`:
         * If it sets `AttackRoll` on the returned `AbilityDeliveryTarget, the Apply Effect only applies on a hit and the Miss Effect only applies on a miss.
         * Otherwise the Apply Effect is always applied and the Miss Effect is never applied. However, some of these components, e.g. `AbilityDeliverChain`, will not return targets that were missed. This means the Apply Effect is only applied to hit targets and Miss Effect is never applied.
-    * Notable Deliver Effects:
-        * `AbilityDeliverAttackWithWeapon`: Makes a weapon attack and does not populate `AttackRoll`, so the Apply Effect is always triggered.
-        * `AbilityDeliverChain`: Launches a chain projectile, returning only targets hit by the projectile but without `AttackRoll` populated, so the Apply Effect is always triggered.
-        * `AbilityDeliveredByWeapon`: This populates `AttackRoll` with the result of the last weapon attack, so the Apply Effect and Miss Effect trigger normally.
-            * Use this after triggering a weapon attack with another component (example below) to use Apply Effect and Miss Effect components.
-        * `AbilityDeliverProjectile`: This launches a projectile and populates `AttackRoll`, so Apply Effect and Miss Effect trigger normally.
-        * `AbilityDeliverTouch`: Makes a touch attack roll and populates `AttackRoll`, so Apply Effect and Miss Effect trigger normally.
+    * Breakdown of some basic Deliver Effects:
+
+| Name                             | Effect                                | Apply Effect                  | Miss Effect    |
+| -------------------------------- | --------------------------------------| :---------------------------: | :------------: |
+| `AbilityDeliverAttackWithWeapon` | Attacks with main weapon              | All targets                   | No effect      |
+| `AbilityDeliverChain`            | Launches a chain projectile           | Targets hit by the projectile | No effect      |
+| `AbilityDeliverDelay`            | Waits before applying the effect      | All targets                   | Does not apply |
+| `AbilityDeliveredByWeapon`       | Uses the last weapon attack roll made | Hit targets                   | Missed targets |
+| `AbilityDeliverProjectile`       | Launches a projectile                 | Hit targets                   | Missed targets |
+| `AbilityDeliverTouch`            | Makes a touch attack                  | Hit targets                   | Missed targets |
+
 2. Apply Effect: `Kingmaker.UnitLogic.Abilities.Components.Base.AbilityApplyEffect`
     * Used to apply an effect to the targets.
     * `AbilityEffectRunAction` is a notable Apply Effect which can be used for triggering multiple effects.
