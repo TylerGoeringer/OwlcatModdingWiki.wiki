@@ -36,7 +36,7 @@ namespace MyFirstMod
 
         static bool Load(UnityModManager.ModEntry modEntry)
         {
-            modEntry.OnToggle = OnToggle
+            modEntry.OnToggle = OnToggle;
             return true;
         }
 
@@ -115,7 +115,7 @@ and then right click the file, select properties, and then enable `Copy if newer
           static bool Load(UnityModManager.ModEntry modEntry)
           {
               Settings = Settings.Load<Settings>(modEntry);
-              modEntry.OnToggle = OnToggle
+              modEntry.OnToggle = OnToggle;
               modEntry.OnGUI = OnGUI;
               modEntry.OnSaveGUI = OnSaveGUI;
               return true;
@@ -178,7 +178,7 @@ namespace MyFirstMod
 
         static bool Load(UnityModManager.ModEntry modEntry)
         {
-            modEntry.OnToggle = OnToggle
+            modEntry.OnToggle = OnToggle;
             var harmony = new Harmony(modEntry.Info.Id);
             harmony.PatchAll(Assembly.GetExecutingAssembly());
             return true;
