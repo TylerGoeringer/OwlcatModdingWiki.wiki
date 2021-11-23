@@ -300,13 +300,16 @@ In Wrath `LibraryScriptableObject` no longer exists. Instead the main entry poin
 
 ```csharp
 /// <summary>
-/// We cannot modify blueprints until after the game has loaded them, we patch BlueprintsCache.Init
-/// to be able to make our modifications as soon as the blueprints have loaded.
+/// We cannot modify blueprints until after the game has loaded them. We patch BlueprintsCache.Init
+/// to initialize our modifications as soon as the game blueprints have loaded.
 /// </summary>
-[HarmonyPatch(typeof(BlueprintsCache), "Init")]
-static class BlueprintsCache_Init_Patch
+[HarmonyPatch(typeof(BlueprintsCache))]
+static class BlueprintsCache_Patches
 {
-    static bool loaded = false;
+    static bool Initialized = false;
+
+    [HarmonyPriority(Priority.First)]
+    [HarmonyPatch(nameof(BlueprintsCache.Init)), HarmonyPostfix]
     static void Postfix()
     {
         if (loaded) return;
