@@ -33,12 +33,12 @@ For Wrath:
 ## Project Creation
 
 * Download and install Microsoft Visual Studio Community with C#
-* Create a new project using the Class Library template ![CreateNewProject](https://raw.githubusercontent.com/WittleWolfie/OwlcatModdingWiki/main/Media/Beginner/CreateNewProject.png)
+* Create a new project using the Class Library template ![CreateNewProject](https://raw.githubusercontent.com/WittleWolfie/OwlcatModdingWiki/main/Media/Beginner/CreateNewProjectSDK.png)
   * If Class Library isn't available make sure the .NET tools are installed:
     * Select `Get Tools and Features...` in the tools menu
     * Install the .NET tools ![InstallDotNet](https://raw.githubusercontent.com/WittleWolfie/OwlcatModdingWiki/main/Media/Beginner/InstallDotNet.png)
   * You can use Class Library (.NET Framework) but it uses older deprecated syntax. If you use the Wrath Modification Template the automatically generated project uses the old style syntax. You can use it as is or create a new project to replace the generated project.
-* The .NET Framework version required will not show as an option so just select the default for now. ![ConfigureNewProject](https://raw.githubusercontent.com/WittleWolfie/OwlcatModdingWiki/main/Media/Beginner/ConfigureNewProject.png)
+* The .NET Framework version required will not show as an option so just select the default for now. ![ConfigureNewProject](https://raw.githubusercontent.com/WittleWolfie/OwlcatModdingWiki/main/Media/Beginner/ConfigureNewProjectSDK.png)
 * Your project should now look like this. ![DefaultProject](https://raw.githubusercontent.com/WittleWolfie/OwlcatModdingWiki/main/Media/Beginner/DefaultProject.png)
 * Double click on MyFirstMod to edit the project file
   * Replace
