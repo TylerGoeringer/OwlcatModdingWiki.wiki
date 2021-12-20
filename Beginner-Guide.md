@@ -10,9 +10,11 @@ Modding Workflow:
 
 **Note** Any 2.* version of Harmony works. If you already have UMM installed you can use the Harmony DLL it comes with. Otherwise you can [download it directly](https://github.com/pardeike/Harmony/releases).
 
+As an alternative to UMM for Wrath you can also use Owlcat's [Wrath Modification Template](https://github.com/OwlcatOpenSource/WrathModificationTemplate). This page assumes you are using UMM though the information may also be applicable to the template.
+
 Internally game mechanics are represented using [blueprints](https://github.com/WittleWolfie/OwlcatModdingWiki/wiki/%5BWrath%5D-Blueprints). Understanding how they work is key to modifying mechanics such as classes, spells, dialogues, items, and more. Note that the section on blueprints is written for Wrath, but the general structure applies to Kingmaker as well.
 
-![DnSpy](https://raw.githubusercontent.com/TylerGoeringer/OwlcatModdingWiki/main/Media/Beginner/DnSpy.png)
+![DnSpy](https://raw.githubusercontent.com/WittleWolfie/OwlcatModdingWiki/main/Media/Beginner/DnSpy.png)
 
 ### Viewing Blueprints
 
@@ -31,14 +33,29 @@ For Wrath:
 ## Project Creation
 
 * Download and install Microsoft Visual Studio Community with C#
-* Create a new project and select Class Library (.NET Framework)![CreateNewProject](https://raw.githubusercontent.com/TylerGoeringer/OwlcatModdingWiki/main/Media/Beginner/CreateNewProject.png)
-  * If Class Library (.NET Framework) isn't available, the .NET desktop development workload most likely has not been installed. Select `Get Tools and Features...`  under the tools menu, and then install the  .NET desktop development workload.![InstallDotNet](https://raw.githubusercontent.com/TylerGoeringer/OwlcatModdingWiki/main/Media/Beginner/InstallDotNet.png)
-* Select .NET Framework 4.6 ![ConfigureNewProject](https://raw.githubusercontent.com/TylerGoeringer/OwlcatModdingWiki/main/Media/Beginner/ConfigureNewProject.png)
-* Your project should now look like this. ![DefaultProject](https://raw.githubusercontent.com/TylerGoeringer/OwlcatModdingWiki/main/Media/Beginner/DefaultProject.png)
-* Rename Class1.cs to Main.cs.
-* Right click the project in the solution explorer, select properties, navigate to the build pane. By default, the project is in the debug configuration. Set the debug output path to `bin\Debug\MyFirstMod\`, then change the active configuration to release and then set the release output path to `bin\Release\MyFirstMod\`. ![ProjectSettings](https://raw.githubusercontent.com/TylerGoeringer/OwlcatModdingWiki/main/Media/Beginner/ProjectSettings.png)
-* Right click References and select add References. Then select browse, navigate to the game folder and add the displayed references. ![ReferenceManager](https://raw.githubusercontent.com/TylerGoeringer/OwlcatModdingWiki/main/Media/Beginner/ReferenceManager.png)
-* The project should now look like this. Select all the project references, right click properties, and set Copy Local to False. ![ReferenceCopyLocal](https://raw.githubusercontent.com/TylerGoeringer/OwlcatModdingWiki/main/Media/Beginner/ReferenceCopyLocal.png)
+* Create a new project using the Class Library template ![CreateNewProject](https://raw.githubusercontent.com/WittleWolfie/OwlcatModdingWiki/main/Media/Beginner/CreateNewProject.png)
+  * If Class Library isn't available make sure the .NET tools are installed:
+    * Select `Get Tools and Features...` in the tools menu
+    * Install the .NET tools ![InstallDotNet](https://raw.githubusercontent.com/WittleWolfie/OwlcatModdingWiki/main/Media/Beginner/InstallDotNet.png)
+  * You can use Class Library (.NET Framework) but it uses older deprecated syntax. If you use the Wrath Modification Template the automatically generated project uses the old style syntax. You can use it as is or create a new project to replace the generated project.
+* The .NET Framework version required will not show as an option so just select the default for now. ![ConfigureNewProject](https://raw.githubusercontent.com/WittleWolfie/OwlcatModdingWiki/main/Media/Beginner/ConfigureNewProject.png)
+* Your project should now look like this. ![DefaultProject](https://raw.githubusercontent.com/WittleWolfie/OwlcatModdingWiki/main/Media/Beginner/DefaultProject.png)
+* Double click on MyFirstMod to edit the project file
+  * Replace
+    ```xml
+    <TargetFramework>netstandard2.0</TargetFramework>
+    ```
+    with
+    ```xml
+    <LangVersion>latest</LangVersion>
+    <!-- Set to net46 for Kingmaker -->
+    <TargetFramework>net472</TargetFramework>
+    ```
+  * This configures the .NET Framework version correctly and enables the latest C# language features
+* Rename Class1.cs to Main.cs
+* Right click the project in the solution explorer, select properties, navigate to the build pane. By default, the project is in the debug configuration. Set the debug output path to `bin\Debug\MyFirstMod\`, then change the active configuration to release and then set the release output path to `bin\Release\MyFirstMod\`. ![ProjectSettings](https://raw.githubusercontent.com/WittleWolfie/OwlcatModdingWiki/main/Media/Beginner/ProjectSettings.png)
+* Right click References and select add References. Then select browse, navigate to the game folder and add the displayed references. ![ReferenceManager](https://raw.githubusercontent.com/WittleWolfie/OwlcatModdingWiki/main/Media/Beginner/ReferenceManager.png)
+* The project should now look like this. Select all the project references, right click properties, and set Copy Local to False. ![ReferenceCopyLocal](https://raw.githubusercontent.com/WittleWolfie/OwlcatModdingWiki/main/Media/Beginner/ReferenceCopyLocal.png)
 * We now set the contents of Main.cs with our code to initialize the mod after Unity Mod Manager loads it.
 ```csharp
 using UnityEngine;
@@ -67,7 +84,7 @@ namespace MyFirstMod
 }
 ```
 
-* We then create our information file, which lets Unity Mod Manager know how to load and manage our mod. Right click the project, select `Add` and then `New Item` and create a text file named `Info.json`![InfoFile](https://raw.githubusercontent.com/TylerGoeringer/OwlcatModdingWiki/main/Media/Beginner/InfoFile.png)
+* We then create our information file, which lets Unity Mod Manager know how to load and manage our mod. Right click the project, select `Add` and then `New Item` and create a text file named `Info.json`![InfoFile](https://raw.githubusercontent.com/WittleWolfie/OwlcatModdingWiki/main/Media/Beginner/InfoFile.png)
 
 Set the contents to 
 
@@ -84,13 +101,13 @@ Set the contents to
 }
 ```
 
-and then right click the file, select properties, and then enable `Copy if newer` ![ResourcesCopy](https://raw.githubusercontent.com/TylerGoeringer/OwlcatModdingWiki/main/Media/Beginner/ResourcesCopy.png)
+and then right click the file, select properties, and then enable `Copy if newer` ![ResourcesCopy](https://raw.githubusercontent.com/WittleWolfie/OwlcatModdingWiki/main/Media/Beginner/ResourcesCopy.png)
 
 * Build with mod with `ctrl+b` or select `Build MyFirstMod` under the build menu. This will create a .dll file in your project's bin directory. `MyFirstMod\bin\Debug\MyFirstMod.dll` when build in debug configuration and `MyFirstMod\bin\Release\MyFirstMod.dll` when built in release configuration. Copy the files to `C:\Program Files (x86)\Steam\steamapps\common\Pathfinder Kingmaker\Mods\MyFirstMod` to install.
 
 * The mod should now show up in the Unity Mod Manager screen at start up.
 
-  ![IngameScreen](https://raw.githubusercontent.com/TylerGoeringer/OwlcatModdingWiki/main/Media/Beginner/IngameScreen.png)
+  ![IngameScreen](https://raw.githubusercontent.com/WittleWolfie/OwlcatModdingWiki/main/Media/Beginner/IngameScreen.png)
 
 ## GUI and Settings
 
@@ -241,23 +258,23 @@ namespace MyFirstMod
 
 Blueprints are the main way that mechanical data is stored. They are containers that contain data for features such as character classes, races, items, abilities, dialogs, NPCs, AI and many more. As an example of modifying blueprints, we will enable Goblins as a playable race.
 
-The first step is to find out where playable races are stored. One way is to search the json blueprints for references to a race until we find something promising.  ![GroetusBlueprintRoot](https://raw.githubusercontent.com/TylerGoeringer/OwlcatModdingWiki/main/Media/Beginner/GroetusBlueprintRoot.png)
+The first step is to find out where playable races are stored. One way is to search the json blueprints for references to a race until we find something promising.  ![GroetusBlueprintRoot](https://raw.githubusercontent.com/WittleWolfie/OwlcatModdingWiki/main/Media/Beginner/GroetusBlueprintRoot.png)
 
 
 
 As an example of modifying blueprints, we will allow Groetus to be selected as a deity for divine casters other then Harrim. The first step is to find the Groetus blueprint in the json blueprint dump. Any reasonable text editor will do, but we'll use vscode for the example. vscode can search filenames with  `ctrl+p` and file contents with `ctrl+shift+f`. Search Groetus should bring up the file `GroetusFeature.c3e4d5681906d5246ab8b0637b98cbfe.json`.
 
-![GroetusBlueprintSearch](https://raw.githubusercontent.com/TylerGoeringer/OwlcatModdingWiki/main/Media/Beginner/GroetusBlueprintSearch.png)
+![GroetusBlueprintSearch](https://raw.githubusercontent.com/WittleWolfie/OwlcatModdingWiki/main/Media/Beginner/GroetusBlueprintSearch.png)
 
 After inspecting the GroetusFeature blueprint, we can see the reason why Groetus is not selectable by other characters is because the blueprint has a `PrerequisiteFeature` requirement that the character have the `HarrimFeatureGroetus` blueprint. If we search the file contents for `9408d7c7953cbd84b80c7c7451252196` (the `HarrimFeatureGroetus` assetGuid) we can see that it isn't referenced by any other blueprints except for the `Groeutus` blueprint
 
-![GroetusBlueprintFeature](https://raw.githubusercontent.com/TylerGoeringer/OwlcatModdingWiki/main/Media/Beginner/GroetusBlueprintFeature.png)
+![GroetusBlueprintFeature](https://raw.githubusercontent.com/WittleWolfie/OwlcatModdingWiki/main/Media/Beginner/GroetusBlueprintFeature.png)
 
 
 
 We need to modify the GroetusFeature's `Components` list to remove the prerequisite. As GroetusFeature is a kind of BlueprintFeature,  If we take a look at `BlueprintFeature` in DnSpy we can see that it does not contain a field named `Components`. We can click on the parent class `BlueprintFeatureBase`, and after doing that a few times, we finally find out that `Components` is a field of the`BlueprintScriptableObject` class.
 
-![GroetusDnSpy](https://raw.githubusercontent.com/TylerGoeringer/OwlcatModdingWiki/main/Media/Beginner/GroetusDnSpy.png)
+![GroetusDnSpy](https://raw.githubusercontent.com/WittleWolfie/OwlcatModdingWiki/main/Media/Beginner/GroetusDnSpy.png)
 
 Now that we know what we need to do, we can start modifying the blueprints
 
