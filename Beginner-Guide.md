@@ -1,14 +1,32 @@
-## About Modding
+# About Modding
 
-Modding Kingmaker is primary done by creating .dll libraries written in the C# programming language. It is recommended that you familiarize yourself with the basics of C# before beginning. Some tutorials are [here](https://docs.microsoft.com/en-us/dotnet/csharp/tutorials/) and [here](https://www.tutorialspoint.com/csharp/index.htm).
+Modding Kingmaker and Wrath uses .dll libraries written in the C# programming language. If you are unfamiliar with programming or C# take a look at some tutorials: (https://docs.microsoft.com/en-us/dotnet/csharp/tutorials/) [Recommended](https://csharp.net-tutorials.com/) and [Official Microsoft](https://docs.microsoft.com/en-us/dotnet/csharp/fundamentals/tutorials/how-to-display-command-line-arguments).
 
-The general workflow for modding is to inspect the game code using decompilers such as [dotPeak](https://www.jetbrains.com/decompiler/), [ILSpy](https://github.com/icsharpcode/ILSpy) or [dnSpy](https://github.com/dnSpy/dnSpy) to find the code you wish to modify, create a C# library that hooks into the game, and makes the desired changes. Unity Mod Manager is used to load libraries into the game at start up, and [Harmony](https://harmony.pardeike.net/) is used to modify the behaviour of methods.
+Modding Workflow:
+1. Inspect the game code with a decompiler such as [dotPeak](https://www.jetbrains.com/decompiler/), [ILSpy](https://github.com/icsharpcode/ILSpy) or [dnSpy](https://github.com/dnSpy/dnSpy)
+2. Create a C# library that modifies the game code with your desired changes
+    * [Unity Mod Manager (UMM)](https://www.nexusmods.com/site/mods/21) loads your library
+    * [Harmony](https://harmony.pardeike.net/) can modify the game code behavior directly
 
-**Note on Harmony Version:** Any 2.* version of Harmony works. If you already have [Unity Mod Manager](https://www.nexusmods.com/site/mods/21) installed you can use that version of the Harmony DLL. If you prefer a more recent version you can [download it directly](https://github.com/pardeike/Harmony/releases).
+**Note** Any 2.* version of Harmony works. If you already have UMM installed you can use the Harmony DLL it comes with. Otherwise you can [download it directly](https://github.com/pardeike/Harmony/releases).
 
-The game uses a blueprint system to store data about game mechanics. Most mechanics, such as classes, abilities, dialogue, kingdom events, units, items, etc use the blueprint system. Blueprints use a type of entity component system, where the blueprints are containers that hold components which contain data about different features. As blueprints are stored in a proprietary unity file format, the main ways of viewing the data are with the [blueprint dump](https://github.com/spacehamster/KingmakerDataminer/releases/tag/blueprints) or the [data viewer](https://www.nexusmods.com/pathfinderkingmaker/mods/106).
+Internally game mechanics are represented using [blueprints](https://github.com/WittleWolfie/OwlcatModdingWiki/wiki/%5BWrath%5D-Blueprints). Understanding how they work is key to modifying mechanics such as classes, spells, dialogues, items, and more. Note that the section on blueprints is written for Wrath, but the general structure applies to Kingmaker as well.
 
 ![DnSpy](https://raw.githubusercontent.com/TylerGoeringer/OwlcatModdingWiki/main/Media/Beginner/DnSpy.png)
+
+### Viewing Blueprints
+
+For Kingmaker:
+* [Blueprint Dump](https://github.com/spacehamster/KingmakerDataminer/releases/tag/blueprints)
+* [Data Viewer](https://www.nexusmods.com/pathfinderkingmaker/mods/106) allows searching blueprints in game
+
+For Wrath:
+* [BubblePrints](https://github.com/factubsio/BubblePrints) is recommended for out-of-game viewing. It provides fast and easy searching of blueprints and is regularly updated with new functionality.
+* [Data Viewer](https://www.nexusmods.com/pathfinderwrathoftherighteous/mods/9) is recommended for in-game viewing. This is particularly useful when validating your mod.
+* Blueprints are provided in the `blueprints.zip` file in the game directory
+* A blueprint dump is pinned in `#mod-dev-technical` on [Discord](https://discord.gg/zHbMuYT6)
+
+# Tutorial
 
 ## Project Creation
 
