@@ -7,7 +7,7 @@
 * [Modifying the UI](https://github.com/TylerGoeringer/OwlcatModdingWiki/wiki/Guide-to-creating-custom-UI's)
 * [Exporting Scenes](https://github.com/TylerGoeringer/OwlcatModdingWiki/wiki/Exporting-Scenes)
 * [Modding Resources](https://github.com/TylerGoeringer/OwlcatModdingWiki/wiki/Modding-Resources)
-* [Publicize Assemblies](https://github.com/TylerGoeringer/OwlcatModdingWiki/wiki/Publicise-Assemblies)
+* [Publicize Assemblies](https://github.com/TylerGoeringer/OwlcatModdingWiki/wiki/Publicize-Assemblies)
 </details>
 
 <details>
