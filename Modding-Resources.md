@@ -11,7 +11,7 @@
 * Unity Mod Manager [Nexus](https://www.nexusmods.com/site/mods/21) [Github](https://github.com/newman55/unity-mod-manager) - Unity mod loader and manager
 * [Harmony](https://github.com/pardeike/Harmony) - Runtime C# patching library. Note: Comes bundled with UMM & Wrath of the Righteous.
 * [Assembly Publicizer](https://github.com/CabbageCrow/AssemblyPublicizer) - A commandline based tool to remove private and internal access modifiers
-* [Publicise](https://github.com/AzeTheGreat/Publicise) - A msbuild task based  tool to remove private and internal access modifiers
+* [Publicize Task](https://www.nuget.org/packages/AssemblyPublicizer/) - An msbuild task to remove private and internal access modifiers
 * [ContextRankConfig Calculator](https://docs.google.com/spreadsheets/d/11nQdJ7DFzS73gwR9xk3gsKbyGgtDM51yNoMv7nNYnPw/edit?usp=sharing) - A spreadsheet to quickly see the output of a given ContextRankConfig.
 
 # Asset Extractors
