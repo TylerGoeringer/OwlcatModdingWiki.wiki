@@ -9,7 +9,7 @@ Publicizing an assembly allows access to private types and members without refle
       <Assemblies Include="$(WrathPath)\Wrath_Data\Managed\Assembly-CSharp.dll" />
     </ItemGroup>
 
-    <PublicizeTask InputAssemblies="@(Assemblies)" OutputPath="$(SolutionDir)lib/" />
+    <PublicizeTask InputAssemblies="@(Assemblies)" OutputDir="$(SolutionDir)lib/" />
   </Target>
 ```
   * If you don't have the `KingmakerPath` and `WrathPath` environment variables configured you can just use the direct path to the game directory, e.g. `C:\Program Files (x86)\Steam\steamapps\common\Pathfinder Second Adventure`
