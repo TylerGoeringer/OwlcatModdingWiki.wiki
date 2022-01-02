@@ -15,7 +15,7 @@ Although the Ability class is the implementation, it mostly serves a proxy betwe
 
 * **Code**: `Kingmaker.UnitLogic.Abilities.Components`
 
-Ability effects are a class of `BlueprintComponent` that attach mechanical effects to an ability. As a simple example, here are the components used for Two-Handed Fighter Devastation Blow:
+Ability effects are a class of `BlueprintComponent` that attach mechanical effects to an ability. As a simple example, here are the components used for Two-Handed Fighter Devastating Blow:
 
 | Component                  | Field    | Value           |
 | -------------------------- | -------- | --------------- |
