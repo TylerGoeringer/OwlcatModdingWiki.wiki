@@ -103,7 +103,9 @@ Set the contents to
 
 and then right click the file, select properties, and then enable `Copy if newer` ![ResourcesCopy](https://raw.githubusercontent.com/WittleWolfie/OwlcatModdingWiki/main/Media/Beginner/ResourcesCopy.png)
 
-* Build with mod with `ctrl+b` or select `Build MyFirstMod` under the build menu. This will create a .dll file in your project's bin directory. `MyFirstMod\bin\Debug\MyFirstMod.dll` when build in debug configuration and `MyFirstMod\bin\Release\MyFirstMod.dll` when built in release configuration. Copy the files to `C:\Program Files (x86)\Steam\steamapps\common\Pathfinder Kingmaker\Mods\MyFirstMod` to install.
+* Build with mod with `ctrl+b` or select `Build MyFirstMod` under the build menu. This will create a .dll file in your project's bin directory. `MyFirstMod\bin\Debug\MyFirstMod.dll` when build in debug configuration and `MyFirstMod\bin\Release\MyFirstMod.dll` when built in release configuration.
+
+* Copy the files (MyFirstMod.dll and Info.json) to `C:\Program Files (x86)\Steam\steamapps\common\Pathfinder Kingmaker\Mods\MyFirstMod` to install.
 
 * The mod should now show up in the Unity Mod Manager screen at start up.
 
