@@ -22,5 +22,9 @@ Publicizing an assembly allows access to private types and members without refle
       <Private>False</Private>
   </Reference>
 ```
+* Clean your project
+  * In Visual Studio: `Build > Clean Solution`
+
+Whenever you need to update the game assembly just Clean your project. You should do this whenever a game update is released.
 
 **Note**: Reference only the publicized assembly or the original assembly. Referencing both results in numerous errors.
