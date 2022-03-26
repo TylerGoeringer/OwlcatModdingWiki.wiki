@@ -54,7 +54,7 @@ For Wrath:
   * This configures the .NET Framework version correctly and enables the latest C# language features
 * Rename Class1.cs to Main.cs
 * Right click the project in the solution explorer, select properties, navigate to the build pane. By default, the project is in the debug configuration. Set the debug output path to `bin\Debug\MyFirstMod\`, then change the active configuration to release and then set the release output path to `bin\Release\MyFirstMod\`. ![ProjectSettings](https://raw.githubusercontent.com/WittleWolfie/OwlcatModdingWiki/main/Media/Beginner/ProjectSettings.png)
-* Right click References and select add References. Then select browse, navigate to the game folder and add the displayed references. ![ReferenceManager](https://raw.githubusercontent.com/WittleWolfie/OwlcatModdingWiki/main/Media/Beginner/ReferenceManager.png)
+* Right click Dependencies and select add References. Then select browse, navigate to the game folder and add the displayed references. ![ReferenceManager](https://raw.githubusercontent.com/WittleWolfie/OwlcatModdingWiki/main/Media/Beginner/ReferenceManager.png)
 * The project should now look like this. Select all the project references, right click properties, and set Copy Local to False. ![ReferenceCopyLocal](https://raw.githubusercontent.com/WittleWolfie/OwlcatModdingWiki/main/Media/Beginner/ReferenceCopyLocal.png)
 * We now set the contents of Main.cs with our code to initialize the mod after Unity Mod Manager loads it.
 ```csharp
