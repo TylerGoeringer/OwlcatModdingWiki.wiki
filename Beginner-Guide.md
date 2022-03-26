@@ -32,7 +32,7 @@ For Wrath:
 
 ## Project Creation
 
-* Download and install Microsoft Visual Studio Community with C#
+* Download and install Microsoft Visual Studio Community with C# - This tutorial uses 2019 so if you are not confident to translate the tutorial instructions to a newer version, please stick with 2019 - [Download it here](https://visualstudio.microsoft.com/thank-you-downloading-visual-studio/?sku=community&rel=16&utm_medium=microsoft&utm_source=docs.microsoft.com&utm_campaign=download+from+relnotes&utm_content=vs2019ga+button)
 * Create a new project using the Class Library template ![CreateNewProject](https://raw.githubusercontent.com/WittleWolfie/OwlcatModdingWiki/main/Media/Beginner/CreateNewProjectSDK.png)
   * If Class Library isn't available make sure the .NET tools are installed:
     * Select `Get Tools and Features...` in the tools menu
