@@ -1,13 +1,15 @@
 Welcome to the new Owlcat Games Modding wiki! Forked from **https://github.com/spacehamster/OwlcatModdingWiki**
 
-* [**Beginner Mod Tutorial**](https://github.com/TylerGoeringer/OwlcatModdingWiki/wiki/Beginner-Guide) - Guide to creating a basic first project.
+* [**Beginner Mod Tutorial**](https://github.com/WittleWolfie/OwlcatModdingWiki/wiki/Beginner-Guide) - Guide to creating a basic first project.
 
-* [**Exporting Scenes**](https://github.com/TylerGoeringer/OwlcatModdingWiki/wiki/Exporting-Scenes) - Guide to exporting and working with scenes and their contents.
+* [**Extracting Assets (Icons, Textures, Etc.)**](https://github.com/WittleWolfie/OwlcatModdingWiki/wiki/Extracting-Assets-(Icons,-Textures,-Etc.)) - Guide to extracting game assets.
 
-* [**Debugging**](https://github.com/TylerGoeringer/OwlcatModdingWiki/wiki/Debugging) - Guide to debugging mods
+* [**Exporting Scenes**](https://github.com/TylerGoeringer/WittleWolfie/wiki/Exporting-Scenes) - Guide to exporting and working with scenes and their contents.
 
-* [**Modifying UI Tutorial**](https://github.com/TylerGoeringer/OwlcatModdingWiki/wiki/Guide-to-creating-custom-UI's) - Guide on how to add/modify the UI
+* [**Debugging**](https://github.com/WittleWolfie/OwlcatModdingWiki/wiki/Debugging) - Guide to debugging mods
 
-* [**Modding Resources**](https://github.com/TylerGoeringer/OwlcatModdingWiki/wiki/Modding-Resources) - Links to other helpful resources
+* [**Modifying UI Tutorial**](https://github.com/WittleWolfie/OwlcatModdingWiki/wiki/Guide-to-creating-custom-UI's) - Guide on how to add/modify the UI
+
+* [**Modding Resources**](https://github.com/WittleWolfie/OwlcatModdingWiki/wiki/Modding-Resources) - Links to other helpful resources
 
 For a more detailed dive into the game internals look through the **[Wrath] Game Structure** section in the sidebar.
