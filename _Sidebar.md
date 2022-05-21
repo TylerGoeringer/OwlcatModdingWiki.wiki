@@ -5,6 +5,7 @@
 * [Debugging](https://github.com/TylerGoeringer/OwlcatModdingWiki/wiki/Debugging)
 * [Editing Blueprints](https://github.com/TylerGoeringer/OwlcatModdingWiki/wiki/Editing-Blueprints)
 * [Modifying the UI](https://github.com/TylerGoeringer/OwlcatModdingWiki/wiki/Guide-to-creating-custom-UI's)
+* [Extracting Assets (Icons, Textures, Etc.)](https://github.com/WittleWolfie/OwlcatModdingWiki/wiki/Extracting-Assets-(Icons,-Textures,-Etc.))
 * [Exporting Scenes](https://github.com/TylerGoeringer/OwlcatModdingWiki/wiki/Exporting-Scenes)
 * [Modding Resources](https://github.com/TylerGoeringer/OwlcatModdingWiki/wiki/Modding-Resources)
 * [Publicize Assemblies](https://github.com/TylerGoeringer/OwlcatModdingWiki/wiki/Publicize-Assemblies)
