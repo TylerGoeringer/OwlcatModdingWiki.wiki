@@ -30,6 +30,7 @@
 * [KingmakerHarmony2Template](https://github.com/thehambeard/KingmakerHarmony2Template) - Modding framework that bundles KingmakerModMaker and helpers.cs from COTW/EA
 
 # Wrath Of The Righteous Tools
+* [MewsiferConsole](https://github.com/Pathfinder-WOTR-Modding-Community/MewsiferConsole) - Community built replacement for Remote Console with improved performance and expanded functionality
 * [Remote Console](https://github.com/OwlcatOpenSource/RemoteConsole/releases) - Official Wrath logging console.
 * [ContextRankConfig Calculator](https://docs.google.com/spreadsheets/d/11nQdJ7DFzS73gwR9xk3gsKbyGgtDM51yNoMv7nNYnPw/edit?usp=sharing) - Calculator to confirm the value returned by a ContextRankConfig.
 
