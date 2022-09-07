@@ -30,7 +30,9 @@ For Wrath:
 
 # Tutorial
 
-This tutorial covers the basic setup for modding with minimal dependencies. If you're comfortable using a modding library [BlueprintCore](https://github.com/WittleWolfie/WW-Blueprint-Core) has more in-depth tutorials and simplified project setup. See [Getting Started](https://wittlewolfie.github.io/WW-Blueprint-Core/articles/intro.html) for details. If you decide to use BlueprintCore you can skip this tutorial.
+This tutorial covers the basic setup for modding with minimal dependencies but doesn't explain much about how to actually make changes in the game.
+
+If you want a more in-depth tutorial and you're okay using a modding library, [BlueprintCore](https://github.com/WittleWolfie/WW-Blueprint-Core) has better tutorials and simpler project setup. If you decide to use BPCore you can skip this tutorial and start with [Getting Started](https://wittlewolfie.github.io/WW-Blueprint-Core/articles/intro.html) instead.
 
 ## Project Creation
 
