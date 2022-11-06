@@ -351,7 +351,7 @@ In Wrath `LibraryScriptableObject` no longer exists. Instead the main entry poin
 [HarmonyPatch(typeof(BlueprintsCache))]
 static class BlueprintsCache_Patches
 {
-    static bool Initialized = false;
+    static bool loaded = false;
 
     [HarmonyPriority(Priority.First)]
     [HarmonyPatch(nameof(BlueprintsCache.Init)), HarmonyPostfix]
