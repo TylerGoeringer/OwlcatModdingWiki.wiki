@@ -1,6 +1,10 @@
 # About Modding
 
-Modding Kingmaker and Wrath uses .dll libraries written in the C# programming language. If you are unfamiliar with programming or C# take a look at some tutorials: (https://docs.microsoft.com/en-us/dotnet/csharp/tutorials/) [Recommended](https://csharp.net-tutorials.com/) and [Official Microsoft](https://docs.microsoft.com/en-us/dotnet/csharp/fundamentals/tutorials/how-to-display-command-line-arguments).
+Modding Kingmaker and Wrath uses .dll libraries written in the C# programming language.
+
+**If you are unfamiliar with programming or C# take a look at some tutorials: [Recommended](https://csharp.net-tutorials.com/) and [Official Microsoft](https://docs.microsoft.com/en-us/dotnet/csharp/fundamentals/tutorials/).**
+
+As an alternative to UMM for Wrath you can also use Owlcat's [Wrath Modification Template](https://github.com/OwlcatOpenSource/WrathModificationTemplate). **This allows you to accomplish some changes by editing text files, but most mods still require programming.** This page assumes you are using UMM though the information may also be applicable to the template.
 
 Modding Workflow:
 1. Inspect the game code with a decompiler such as [dotPeak](https://www.jetbrains.com/decompiler/), [ILSpy](https://github.com/icsharpcode/ILSpy) or [dnSpy](https://github.com/dnSpy/dnSpy)
@@ -9,8 +13,6 @@ Modding Workflow:
     * [Harmony](https://harmony.pardeike.net/) can modify the game code behavior directly
 
 **Note** Any 2.* version of Harmony works. If you already have UMM installed you can use the Harmony DLL it comes with. Otherwise you can [download it directly](https://github.com/pardeike/Harmony/releases).
-
-As an alternative to UMM for Wrath you can also use Owlcat's [Wrath Modification Template](https://github.com/OwlcatOpenSource/WrathModificationTemplate). This page assumes you are using UMM though the information may also be applicable to the template.
 
 Internally game mechanics are represented using [blueprints](https://github.com/WittleWolfie/OwlcatModdingWiki/wiki/%5BWrath%5D-Blueprints). Understanding how they work is key to modifying mechanics such as classes, spells, dialogues, items, and more. Note that the section on blueprints is written for Wrath, but the general structure applies to Kingmaker as well.
 
