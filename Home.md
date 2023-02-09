@@ -1,15 +1,50 @@
-Welcome to the new Owlcat Games Modding wiki! Forked from **https://github.com/spacehamster/OwlcatModdingWiki**
+# Getting Started
 
-* [**Beginner Mod Tutorial**](https://github.com/WittleWolfie/OwlcatModdingWiki/wiki/Beginner-Guide) - Guide to creating a basic first project.
+## Tutorials
 
-* [**Extracting Assets (Icons, Textures, Etc.)**](https://github.com/WittleWolfie/OwlcatModdingWiki/wiki/Extracting-Assets-(Icons,-Textures,-Etc.)) - Guide to extracting game assets.
+### Pathfinder: Kingmaker
 
-* [**Exporting Scenes**](https://github.com/TylerGoeringer/WittleWolfie/wiki/Exporting-Scenes) - Guide to exporting and working with scenes and their contents.
+Start with the [**Beginner Mod Tutorial**](https://github.com/WittleWolfie/OwlcatModdingWiki/wiki/Beginner-Guide). You'll need to write some C# code; if you're unfamiliar the tutorial links to some guides to learn C#.
 
-* [**Debugging**](https://github.com/WittleWolfie/OwlcatModdingWiki/wiki/Debugging) - Guide to debugging mods
+### Pathfinder: Wrath of the Righteous
 
-* [**Modifying UI Tutorial**](https://github.com/WittleWolfie/OwlcatModdingWiki/wiki/Guide-to-creating-custom-UI's) - Guide on how to add/modify the UI
+You have a few choices:
 
-* [**Modding Resources**](https://github.com/WittleWolfie/OwlcatModdingWiki/wiki/Modding-Resources) - Links to other helpful resources
+1. (Recommended) [**Getting Started with BlueprintCore**](https://wittlewolfie.github.io/WW-Blueprint-Core/articles/intro.html)
+    * A library designed to simplify modding in Wrath, including a template project setup and detailed, step-by-step tutorial for adding feats
+    * If you are only intending to do changes to the UI this may not be as helpful, but any changes to game mechanics, quests, companions, etc. is easier with this
 
-For a more detailed dive into the game internals look through the **[Wrath] Game Structure** section in the sidebar.
+2. [**Beginner Mod Tutorial**](https://github.com/WittleWolfie/OwlcatModdingWiki/wiki/Beginner-Guide)
+    * The same tutorial used for Kingmaker also covers the basics for Wrath
+    * Functionally this is the same as option #1, just without the library of utils and step-by-step tutorial
+
+3. [**Wrath Modification Template**](https://github.com/OwlcatOpenSource/WrathModificationTemplate)
+    * The major benefit is that it allows you to do _some_ mechanical changes to the game with just text editing (JSON)
+    * Owlcat support for this has been flaky (it was broken for ~2 months with the release of Enhanced Edition)
+    * Most mods do not use this so there are fewer examples and less expertise
+    * If you choose to go this route, consider also using Kurufinve's Wrath Modification Tutorial for more guidance
+
+4. (Recommended) [**Kurufinve's Wrath Modification Tutorial**](https://drive.google.com/drive/folders/1d85UeNxTWnSdH4PHb2f9lXi8alBvLC2k?usp=sharing)
+    * This tutorial covers creating mods using the Wrath Modification Template without Unity. If you do not want to create a Unity account or write C#, this is the best option.
+    * Kurufinve explains in more detail what is and is not possible with the Wrath Modification Template, and generally provides more guidance than Owlcat's documentation, so if even if you use Unity this tutorial is recommended.
+
+## I finished the tutorial
+
+1. Read through other pages of the wiki, especially [Modding Resources](https://github.com/WittleWolfie/OwlcatModdingWiki/wiki/Modding-Resources)
+    * For Wrath take a look at the **[Wrath] Game Structure** section in the sidebar
+2. Join [Discord](https://discord.com/invite/owlcat) and ask for help in the `mod-dev-technical` channel
+3. Take a look at existing mods to see how they implement changes
+    * Many mods start by copying an existing mod's code
+
+### Example Mods
+
+* Kingmaker
+    * [Call of the Wild](https://github.com/Holic75/KingmakerRebalance)
+* Wrath
+    * [Tabletop Tweaks - Base](https://github.com/Vek17/TabletopTweaks-Base)
+    * [Character Options Plus](https://github.com/WittleWolfie/CharacterOptionsPlus)
+    * [BubbleBuffs](https://github.com/factubsio/BubbleBuffs)
+    * And a lot more (feel free to add here)
+* Wrath Modification Template
+    * [Homebrew Archetypes](https://www.nexusmods.com/pathfinderwrathoftherighteous/mods/279?tab=description)
+        * There is no code, the mod is implemented entirely in the JSON files in the download
