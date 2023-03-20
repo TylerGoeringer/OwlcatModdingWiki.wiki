@@ -1,45 +1,16 @@
 # How to use this page
 
-## **_STILL HEAVILY WORK IN PROGRESS_**
+**_STILL HEAVILY WORK IN PROGRESS_**
 
 If you've been linked to this page, you probably have a save that won't load because it's missing a Blueprint. Copy the GUID from your log (Player.log or GameLogFull.txt), and use your browsers search feature (Usually CTRL + F) to find the matching GUID on this page. The section shows the mod that contains the Blueprint you are missing.  
 
 **Not all mods are included on this list**
 
-## Database - No link, just testing right now
+### Database - No link, just testing right now
 
-<details> <summary>Mod versions used</summary>
+## [Pheonix's More Cantrips](https://github.com/pheonix99/MoreCantrips) - 1.0.2
+<details open>
 
-| Mod Name | Version |
-| --- | --- |
-| [MoreCantrips](https://github.com/pheonix99/MoreCantrips) | 1.0.2 |
-| [MadisonMetagaming](https://github.com/madisoncfallin/MadisonsMetagaming) | 1.0.4 |
-| [PathOfBLING](https://github.com/Balkoth-dev/WOTR_PATH_OF_BLING) | 1.0.5 |
-| [ChampionFeats](https://github.com/lynnpye/Champion-Feats) | 1.0.15 |
-| [CharacterOptionsPlus](https://github.com/WittleWolfie/CharacterOptionsPlus) | 1.2.8 |
-| [ExpandedContent](https://github.com/ka-dyn/ExpandedContent) | 0.5.3 |
-| [LevelableAivu](https://github.com/pheonix99/LevelableAivu) | 1.2.5 |
-| [PathOfRAGE](https://github.com/Balkoth-dev/WOTR_PATH_OF_RAGE) | 1.2.8 |
-| [TTTFlanking](https://github.com/Vek17/TabletopTweaks-Flanking) | 0.1.0 |
-| [TTTBase](https://github.com/Vek17/TabletopTweaks-Base) | 2.5.3 |
-| [TTTReworks](https://github.com/Vek17/TabletopTweaks-Reworks) | 1.2.4 |
-| [TomeOfTheFirebird](https://github.com/pheonix99/TomeOfTheFirebird) | 1.4.9 |
-| [AddedFeats](https://github.com/Telyl/AddedFeats) | 1.4.4 |
-| [IsekaiMod](https://github.com/JohN100x1/WOTR_IsekaiMod) | 4.1.1 |
-| [AlternateHumanTraits](https://github.com/microsoftenator2022/AlternateHumanTraits) | 1.0.3 |
-| [ToggleableThrowingWeapons](https://github.com/pheonix99/ToggleableThrowingWeapons) | 1.2.4 |
-| [SpellbookMerge](https://github.com/vikigenius/SpellbookMerge) | 1.7.0 |
-| [SparsSorcerousSundries](https://github.com/TheSparhawk/SparsSorcerousSundries) | 1.1.0 |
-| [MythicArcanist](https://github.com/Llisandur/MythicArcanist) | 1.3.3 |
-| [MorvarchsPlaystyleExpansions](https://github.com/MorvarchPrincess/MorvarchsPlaystyleExpansions) | 1.0.1 |
-| [MartialExcellence](https://github.com/Envibel/MartialExcellence) | 1.0.5.1 |
-| [MicroscopicContentExpansion](https://github.com/alterasc/MicroscopicContentExpansion) | 1.8.0 |
-| [MysticalMayhem](https://github.com/kreaddy/MysticalMayhem/tree/master/MysticalMayhem) | 0.1.7 |
-
-
-</details>
-
-### MoreCantrips
 | GUID | GUID | GUID |
 | --- | --- | --- |
 | `A230B2701FE34ED1B50DABDE6E878466` | `6D85B4E4E8D7418BBC6E4676E863CB5C` | `1a40fc88aeac9da4aa2fbdbb88335f5d` |
@@ -49,22 +20,42 @@ If you've been linked to this page, you probably have a save that won't load bec
 | `9B405733B7B842C0A06CE14DC08030D2` | `2FD3A8231D554CFAB08A88865DC1A97D` | `ab395d2335d3f384e99dddee8562978f` |
 | `EA38928D3CF342CAB80A335D2AE44D72` | `8e7cfa5f213a90549aadd18f8f6f4664` | `e093b08cd4cafe946962b339faf2310a` |
 | `58DD4D975D904D1DA0F2DCD51BF5BECF` | `287e0c88af08f3e4ba4aca52566f33a7` | `F1863B76AE55418C9EABA6C232BED44C` |
-### MadisonMetagaming
+
+</details>
+
+## [Madison's Metagaming](https://github.com/madisoncfallin/MadisonsMetagaming) - 1.0.4
+<details open>
+
 | GUID | GUID | GUID |
 | --- | --- | --- |
 | `856bcd3337454453967a4cffa2d4eb49` | `67e7bb3956614e82bc0e6425e8723b4f` | `29f8c7801a6b4ff8b057decf99a5c52d` |
-### PathOfBLING
+
+</details>
+
+## [Path of BLING](https://github.com/Balkoth-dev/WOTR_PATH_OF_BLING) - 1.0.5
+<details open>
+
 | GUID | GUID | GUID |
 | --- | --- | --- |
 | `b43a3ebc27ba4d93beaff746eba6b2d0` | `9a9ced35fa754287bc87ba97e29812c5` | `f1a7295513084fb0b0b9d7ec007d3811` |
 | `5a4bbe62a84048a6a4368571a50562f9` |
-### ChampionFeats
+
+</details>
+
+## [Champion Feats Anew](https://github.com/lynnpye/Champion-Feats) - 1.0.15
+<details open>
+
 | GUID | GUID | GUID |
 | --- | --- | --- |
 | `ab678c3f346e44cf8ad5c157324e8c28` | `d0f2447e6aa34dce8f7f17a5baeff9dc` | `c60fe5921c114c899bdc5a7e76344412` |
 | `ea14baff008f4bf1b49226581ca67de9` | `d9538dece3714d71803a18ede627638b` | `b666f5b3ee664b0f9cb9e9c974858982` |
 | `042a76ffd6e14b86876516da19fdbe6d` | `D09E14DCC14748708E79AE101363676D` | `A21CE248AC0F485189A470A0BD87E0AF` |
-### CharacterOptionsPlus
+
+</details>
+
+## [Character Options+](https://github.com/WittleWolfie/CharacterOptionsPlus) - 1.2.8
+<details open>
+
 | GUID | GUID | GUID |
 | --- | --- | --- |
 | `b704d577abe54873b9228f56c2319b54` | `e24693cb6e0b4bbdaf5b05de85f5ff88` | `23d3d21793cc4ae6a034860c89561253` |
@@ -219,7 +210,12 @@ If you've been linked to this page, you probably have a save that won't load bec
 | `a81e728e31f54e809db0689142d6b310` | `89ededba50964f40bbe3c9bd1695e5f8` | `3553884fd2f34caf9ed468fc147e6315` |
 | `1305e71038364fbaa18dc1c71eb8ff8d` | `2e3968fb92924b53a3b31e183699f64d` | `76096c623f484f678e0a51ff57f9f79b` |
 | `8de1e3888a79409e922f822d13b7fff6` | `aa816f8518324ba282b888aa147c941a` |
-### ExpandedContent
+
+</details>
+
+## [Expanded Content](https://github.com/ka-dyn/ExpandedContent) - 0.5.3
+<details open>
+
 | GUID | GUID | GUID |
 | --- | --- | --- |
 | `93EB21737EBA4A569974791BF587315C` | `C5C537C777DB48B7BBE861414DB4D366` | `3F2B1251C8B3427D95712A8A091EF517` |
@@ -710,7 +706,12 @@ If you've been linked to this page, you probably have a save that won't load bec
 | `57190398297b442a8fe034631ef57f8c` | `6adf810fceea4fb2a9d5dafc64747c6a` | `9a569d6dcd7e44579288a30ae943f29d` |
 | `7b1bdf20605e44b296d03aa9c71970dd` | `283d26ac0e7b41208e804206ffce1cbe` | `fdc5c1f501fa4a0eab9f99cda8fbcaec` |
 | `a40e8880a7c7418c8a0f1afd763e90dc` |
-### LevelableAivu
+
+</details>
+
+## [Levelable Aivu](https://github.com/pheonix99/LevelableAivu) - 1.2.5
+<details open>
+
 | GUID | GUID | GUID |
 | --- | --- | --- |
 | `6d9dbeb28289467381d4bd3afe4f9c46` | `8d74bff44fd140a79a4a643d216bfbf1` | `5eb86bc7396d45ebaa018319d7437c55` |
@@ -718,7 +719,12 @@ If you've been linked to this page, you probably have a save that won't load bec
 | `c320e470600546b0bd074f98a9d4b891` | `40c16f14dbed4cb2950608c7ba5de612` | `c0ae648600bb416b81e0b3e705f264c6` |
 | `72e605ac012e43cf9c753c69235c2d99` | `b3fba1eec6e94d118b5cf94d1290df9c` | `3fcbce70bc95444fb5149be661e003a7` |
 | `5972da2ee7724377b85fc91363c4b6c8` | `d21b3d90feb2450d87f162d4f57decd8` |
-### PathOfRAGE
+
+</details>
+
+## [Path of RAGE](https://github.com/Balkoth-dev/WOTR_PATH_OF_RAGE) - 1.2.8
+<details open>
+
 | GUID | GUID | GUID |
 | --- | --- | --- |
 | `1df9edd3e5f4485793e57a40e1d567f2` | `6c8f47ae288f44d5bfa621d2c91b7594` | `a1aef9afc9b44bf19688535a56c59e40` |
@@ -739,7 +745,12 @@ If you've been linked to this page, you probably have a save that won't load bec
 | `bc2c2f64ada54c78a250f8b72c48ae57` | `0c9c6e7290a9412fade8d97291a005e3` | `fb938b3d9deb46b3b3a44de61cd2d574` |
 | `d7a3af1bdffd4d31998271bffd04822f` | `3c30cf94f6de45a9a79943970fa7a2f5` | `08f90eccfeed403a81a0f9e44a50870a` |
 | `92b4d9ebd91d4759b9a90423c9a587b5` | `aa8f461e04104b8099437b9806f6ee17` |
-### TTTFlanking
+
+</details>
+
+## [Tabletop Tweaks - Flanking](https://github.com/Vek17/TabletopTweaks-Flanking) - 0.1.0
+<details open>
+
 | GUID | GUID | GUID |
 | --- | --- | --- |
 | `4a9782176a8d4d28b89d8e9ba5457182` | `83b40327026e4d8ea2211d6e4e445a0b` | `818ea2db975440ca9002a9267ab04889` |
@@ -750,7 +761,12 @@ If you've been linked to this page, you probably have a save that won't load bec
 | `d02f71a6344644ffbd7a059fd6a3a722` | `5177dc6cae394c84b0b3f21be9341771` | `1a25d675fa7b4ea6babae5c21511cf96` |
 | `18d317817e904f92a8cb5a1f12a0851d` | `c855a0efd8674454b93cb2e2cf9d715f` | `585316af7d574d74b92c414576e92fb4` |
 | `74c8ea320c744e2bb7eba46831dcbab5` | `cbba57ebcf444c04816622f91ac99915` |
-### TTTBase
+
+</details>
+
+## [Tabletop Tweaks - Base](https://github.com/Vek17/TabletopTweaks-Base) - 2.5.3
+<details open>
+
 | GUID | GUID | GUID |
 | --- | --- | --- |
 | `2ded002a790f47278b20ad73b9c0adf0` | `c98a4d634fa24a9a8f328461b55cf981` | `c6b0c4208ec246b3a7cce66e75a0c3fb` |
@@ -1144,7 +1160,12 @@ If you've been linked to this page, you probably have a save that won't load bec
 | `e88c546dcae64307b3a63f3de2772b77` | `c198bdba5ad844efbaee61c698619af8` | `c060528aa6db4ca699704606bc50fc56` |
 | `68584548bcbc4c9dbcf37417f8e6a42a` | `d364f5e764134beabdf59a793a7c35f8` | `da03266450ce4387879f43ea98e34bf3` |
 | `70c84e6b8d4149ae866f18af03c46f6f` | `b8976e560bf5495cb370de671dec943b` |
-### TTTReworks
+
+</details>
+
+## [Tabletop Tweaks - Mythic Reworks](https://github.com/Vek17/TabletopTweaks-Reworks) - 1.2.4
+<details open>
+
 | GUID | GUID | GUID |
 | --- | --- | --- |
 | `a41d574360614cc5a69abd57df412c69` | `ba1b0e6d7bec4a4994ae0e61a1fda1bd` | `5ee9ddba3bdf4841b374f466795519c6` |
@@ -1228,7 +1249,12 @@ If you've been linked to this page, you probably have a save that won't load bec
 | `1c9daeb2379a4626a57e0aaf09b7dbd9` | `a44b7668e49b4bbe920cd845b7c2ccda` | `62ea0cdf007a4322b8f11212c95d91de` |
 | `760c2b4895bb42ceb44c35eab2ccba40` | `cac7e82521c6496b9fbdee9a4a1ccb45` | `14f38a30910b40a79c38b30380d6e27d` |
 | `2e67aa1c6a234062a654d1d6c9358a68` | `8511df95c9424781ac3b439ac0d2201c` | `4f49caa295b0487e90404a4c030d3dad` |
-### TomeOfTheFirebird
+
+</details>
+
+## [Tome of the Firebird](https://github.com/pheonix99/TomeOfTheFirebird) - 1.4.9
+<details open>
+
 | GUID | GUID | GUID |
 | --- | --- | --- |
 | `e1f10a61df964f84a634954c3b9d46ff` | `c1e7a208b5a544f58071af88a61ab842` | `7743a11f841449b4935224ac1de82edd` |
@@ -1323,7 +1349,12 @@ If you've been linked to this page, you probably have a save that won't load bec
 | `9821cbbddee1464abaa7002c4786294e` | `e66ad7bafe8443dbb9bcf2f762c13bea` | `b6d76a5dc8ec40468a2c7f09e2e7d146` |
 | `bbbd603f9da44838b8a85124aaa6ba40` | `e68a66c10ee64a7c82d1a6562c58263c` | `ba5d3cd129c34836ae1d88467323c6cd` |
 | `eac85f2c87c44918b961b1968a2b2507` | `d1a642a59cf3bb4235448ac0ae085dfd` | `1cf0d66a7e303bece134202e84b40155` |
-### AddedFeats
+
+</details>
+
+## [Added Feats](https://github.com/Telyl/AddedFeats) - 1.4.4
+<details open>
+
 | GUID | GUID | GUID |
 | --- | --- | --- |
 | `f15fc8d6b2cd495d8977bf99e6176d1d` | `7cd44ce135754cebb81bdc71d66415c0` | `6cd44ce135754cebb81bdc71d66415c0` |
@@ -1405,7 +1436,12 @@ If you've been linked to this page, you probably have a save that won't load bec
 | `8f297ce862334ef6a5780988ded5dc0b` | `b101cef26e2546ac945cbf9f1fcdb722` | `60b339a333e64fce0c9ce51403ef5ada` |
 | `60c339a333e34fce8c8ce51403ef5ada` | `16c88e20b82344b9b15fe69fc4c6a556` | `bca795233d184ff6ae9da14ace7ff516` |
 | `80a1a04eed2743f98ee0783625d155c6` | `ef3f2bfe6ab04259ae1e5a6aa14cb4a2` |
-### IsekaiMod
+
+</details>
+
+## [Isekai Mod](https://github.com/JohN100x1/WOTR_IsekaiMod) - 4.1.1
+<details open>
+
 | GUID | GUID | GUID |
 | --- | --- | --- |
 | `c059b7c689b24472a7eb83bb6672c442` | `0a3c12e51dd844beb67a39fd445d8660` | `a7c9d59b17de4fc4ae7480427448a2a6` |
@@ -1578,7 +1614,12 @@ If you've been linked to this page, you probably have a save that won't load bec
 | `4fa068ba60ae4b76ba8fa1d0a9001e82` | `a2f9ad9e06d14e8b875f090e4ac44522` | `90c3002e5a044c00ac0f9b5eab4869b2` |
 | `71fda586ce0f4fafb3d1d520fc3d0ee2` | `4120fe951db3405eadd615f5d9462ebc` | `ca451a526c4846c88ff0e0acc38153a9` |
 | `2c913a0e3ad845a0829806b46c78332d` | `5cc2118f754445578cc570a345a09552` | `5df7fd14c38d4a61ba60ac366b834beb` |
-### AlternateHumanTraits
+
+</details>
+
+## [Alternate Human Traits](https://github.com/microsoftenator2022/AlternateHumanTraits) - 1.0.3
+<details open>
+
 | GUID | GUID | GUID |
 | --- | --- | --- |
 | `dcdb71d16c624423a33b0129bfd46ef3` | `63fc06a0236f43e0babceaffc98511eb` | `91aacae6527c4d8fa436dea9ed34260a` |
@@ -1593,7 +1634,12 @@ If you've been linked to this page, you probably have a save that won't load bec
 | `f44a1b342bd14ed585ec99be7d509320` | `2759047be8b143e1819766a1e994f5b6` | `cb96b756bec5433f8b427501959e4eb6` |
 | `8cbaabb4d3264f3493ecb13ac0373782` | `6fcc8889f4984ec68fd2422fc59bc361` | `051d05e970df4929a6d39d61adac1fc8` |
 | `36e7997fcb494722aa5eee06caf86801` | `dfcc0aa98c3d4826a7e60911cf588b45` |
-### ToggleableThrowingWeapons
+
+</details>
+
+## [Toggleable Throwing Weapons](https://github.com/pheonix99/ToggleableThrowingWeapons) - 1.2.4
+<details open>
+
 | GUID | GUID | GUID |
 | --- | --- | --- |
 | `b2e3671b10d246bd8dbab00dbdd5534e` | `67e1c637a38b424ea230628a92fbdc66` | `c21f626cbcd9490497363250180c73b6` |
@@ -1641,19 +1687,34 @@ If you've been linked to this page, you probably have a save that won't load bec
 | `81c73f55fc6026b6b3055d74504ee7c2` | `399508c05d2ba58692ae5ba922819b96` | `0b31534d1e6b3116b3a847e8255146b0` |
 | `503216b049d18f2671084b5122e3022a` | `f1a9bea78945ef066335f05b3d15e039` | `4fa1462661714d6ff655ed3f8da38bb8` |
 | `4ddc18485aa979bf2722b1e18cb5b443` | `be78cb94f344078717c9ceeff03ae35e` | `0a11a576958b02812a7de97d1558f88e` |
-### SpellbookMerge
+
+</details>
+
+## [Spellbook Merge](https://github.com/vikigenius/SpellbookMerge) - 1.7.0
+<details open>
+
 | GUID | GUID | GUID |
 | --- | --- | --- |
 | `2b7027ee76cb4c58b2cff0475bc69fbb` | `83385d9f4d714e4e94618703be762a20` | `f3ff8515355e4738b128c3d01483f1ca` |
 | `c4ef6975167d4cf5acbfd66b60e63f9c` |
-### SparsSorcerousSundries
+
+</details>
+
+## [Spar's Sorcerous Sundries](https://github.com/TheSparhawk/SparsSorcerousSundries) - 1.1.0
+<details open>
+
 | GUID | GUID | GUID |
 | --- | --- | --- |
 | `E3D22BFA8C884A1E9C067AD3096DFCFC` | `F26372C50CED4C12BC3E15D313AD0B89` | `22951E72E54846249A44FF3AF70815CF` |
 | `11951E72E54846249A44FF3AF70815CF` | `B4A030F38E9641A7AE00D0FBA84CD423` | `D6A717601F42490381ACF266E04D3EE9` |
 | `BA0671E5A9BD4FAB85E571B3DE369936` | `13959FB2530A4256B9651FC238766CEF` | `5ca3486f9823411880b08f9c5dbdf7c3` |
 | `1f03b8b6c2c44c779aa2ef345deba9c1` | `a32b2e2b9db14a9b956a411353923fd3` | `f513a0d7eb0647d0a5baf57350f23ede` |
-### MythicArcanist
+
+</details>
+
+## [Mythic Arcanist](https://github.com/Llisandur/MythicArcanist) - 1.3.4
+<details open>
+
 | GUID | GUID | GUID |
 | --- | --- | --- |
 | `ec6fb9a091d04ee8b34eb75f83c505bc` | `5d31e34c184646dfbf407a77e8bb29eb` | `e4b53671056349fdad00fbf948c4cd68` |
@@ -1701,11 +1762,21 @@ If you've been linked to this page, you probably have a save that won't load bec
 | `6a0c0089e832477e9b4cfff248640b03` | `f6dee9ca12bb455383ee8e148f5f65c1` | `ba65f9773ef544eabfba44b64651b593` |
 | `f66d988c24e8419f92e60c7ff8b2b5a6` | `844e3cd42e484875aef017bb3de8e8c9` | `2747b6feab0848708868bcc2a12d4d66` |
 | `8bb508d744884bec9ca4588830f901af` | `2a154f8a1f0f4a4f9975fb715101fa6a` |
-### MorvarchsPlaystyleExpansions
+
+</details>
+
+## [Morvarch's Playstyle Expansions](https://github.com/MorvarchPrincess/MorvarchsPlaystyleExpansions) - 1.0.1
+<details open>
+
 | GUID | GUID | GUID |
 | --- | --- | --- |
 | `e47a36abebcc4d949888b795abd398f3` | `3643D3581387461FA0E514954AF42828` |
-### MartialExcellence
+
+</details>
+
+## [Martial Excellence](https://github.com/Envibel/MartialExcellence) - 1.0.5.1
+<details open>
+
 | GUID | GUID | GUID |
 | --- | --- | --- |
 | `9f13596e962b47b38209f2fc7887263e` | `c165955eb490490ca9e28f520f540915` | `ec6808e70ba94efa82124f9a2ac1a223` |
@@ -1768,7 +1839,12 @@ If you've been linked to this page, you probably have a save that won't load bec
 | `7dbb9832aba44a68b9c7edeab6761f8b` | `62f6a6e74f1549418f673db1707e9638` | `3bc4b19980534823886debea88402cc9` |
 | `8ee804958a0e45cb89835d2be6e59c9b` | `9dbc0261400d4f3f9387ad362c8f5612` | `5d693b15074648f19968dad9e8b7bef9` |
 | `ed758d0c9f604875a13ed76b87f61c75` |
-### MicroscopicContentExpansion
+
+</details>
+
+## [Microscopic Content Expansion](https://github.com/alterasc/MicroscopicContentExpansion) - 1.8.0
+<details open>
+
 | GUID | GUID | GUID |
 | --- | --- | --- |
 | `8939eff25a0a4b77ad1ab6be4c760a6c` | `ea81e28700dd4d87a5f33430fbb88f61` | `42fa044fa29b4cdaa80691bd4435c6bd` |
@@ -1853,7 +1929,12 @@ If you've been linked to this page, you probably have a save that won't load bec
 | `aac36b12c3d04a4c84f24c014a09b858` | `b230b6ae6c504d749674cc3cd04e686d` | `8f6b6ff512104203908214ab520ead9b` |
 | `7683e7d3ca5f444e8988697ca29524c2` | `67cb9defa3dd46ebbaca010aff6e3642` | `b13c9e4f99934964aaefc700c91ac018` |
 | `39fc1b2553454a679421d60ed6afab1b` | `187363ef059a428da021462eada0f20d` | `248252cf789d491c9b5c50f30e1a9111` |
-### MysticalMayhem
+
+</details>
+
+## [Mystical Mayhem](https://github.com/kreaddy/MysticalMayhem/tree/master/MysticalMayhem) - 0.1.7
+<details open>
+
 | GUID | GUID | GUID |
 | --- | --- | --- |
 | `297c08b0201f43c0bd20f4aa483cf97e` | `d0cd103b15494866b0444c1a961bc40f` | `8fb4b970c7584970aa42d47b69ec52c1` |
@@ -1888,3 +1969,6 @@ If you've been linked to this page, you probably have a save that won't load bec
 | `1002e8c73f1f4448933e49e12ab5c411` | `5d6d4789923c4cc48319e9f4c655473b` | `75496274dc96495c80f72e2bb8d3a980` |
 | `ca76bae3ffca43859e8aa91ecfd4e48c` | `f3e08b15946d47d4bee66ae0dfc1a9e0` | `39ac47b0e1b94fc3bb367dbfc549e70d` |
 | `374354c200f640649e1af7a6e9b8cb84` | `bfd71779acbc4aa0819e00d5386dfb4d` | `5398e070522a4e04a9f58412344bf11c` |
+
+</details>
+
