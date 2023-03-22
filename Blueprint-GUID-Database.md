@@ -8,6 +8,38 @@ If you've been linked to this page, you probably have a save that won't load bec
 
 ### Database - No link, just testing right now
 
+## Mod list on this page
+<details>
+
+| Mod Name | Version |
+| --- | --- |
+| [Pheonix's More Cantrips](https://github.com/pheonix99/MoreCantrips) | 1.0.2 |
+| [Madison's Metagaming](https://github.com/madisoncfallin/MadisonsMetagaming) | 1.0.4 |
+| [Path of BLING](https://github.com/Balkoth-dev/WOTR_PATH_OF_BLING) | 1.0.5 |
+| [Champion Feats Anew](https://github.com/lynnpye/Champion-Feats) | 1.0.15 |
+| [Character Options+](https://github.com/WittleWolfie/CharacterOptionsPlus) | 1.2.8 |
+| [Expanded Content](https://github.com/ka-dyn/ExpandedContent) | 0.5.3 |
+| [Levelable Aivu](https://github.com/pheonix99/LevelableAivu) | 1.2.5 |
+| [Path of RAGE](https://github.com/Balkoth-dev/WOTR_PATH_OF_RAGE) | 1.2.8 |
+| [Tabletop Tweaks - Flanking](https://github.com/Vek17/TabletopTweaks-Flanking) | 0.1.0 |
+| [Tabletop Tweaks - Base](https://github.com/Vek17/TabletopTweaks-Base) | 2.5.3 |
+| [Tabletop Tweaks - Mythic Reworks](https://github.com/Vek17/TabletopTweaks-Reworks) | 1.2.4 |
+| [Tome of the Firebird](https://github.com/pheonix99/TomeOfTheFirebird) | 1.4.9 |
+| [Added Feats](https://github.com/Telyl/AddedFeats) | 1.4.4 |
+| [Isekai Mod](https://github.com/JohN100x1/WOTR_IsekaiMod) | 4.1.1 |
+| [Alternate Human Traits](https://github.com/microsoftenator2022/AlternateHumanTraits) | 1.0.3 |
+| [Toggleable Throwing Weapons](https://github.com/pheonix99/ToggleableThrowingWeapons) | 1.2.4 |
+| [Spellbook Merge](https://github.com/vikigenius/SpellbookMerge) | 1.7.0 |
+| [Spar's Sorcerous Sundries](https://github.com/TheSparhawk/SparsSorcerousSundries) | 1.1.0 |
+| [Mythic Arcanist](https://github.com/Llisandur/MythicArcanist) | 1.3.4 |
+| [Morvarch's Playstyle Expansions](https://github.com/MorvarchPrincess/MorvarchsPlaystyleExpansions) | 1.0.1 |
+| [Martial Excellence](https://github.com/Envibel/MartialExcellence) | 1.0.5.1 |
+| [Microscopic Content Expansion](https://github.com/alterasc/MicroscopicContentExpansion) | 1.8.0 |
+| [Mystical Mayhem](https://github.com/kreaddy/MysticalMayhem/tree/master/MysticalMayhem) | 0.1.7 |
+
+
+</details>
+
 ## [Pheonix's More Cantrips](https://github.com/pheonix99/MoreCantrips) - 1.0.2
 <details open>
 
