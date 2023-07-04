@@ -1,9 +1,9 @@
 ## Intro
 This guide will go over the basics to creating a UI within Pathfinder: Wrath of the Righteous. This method can be used in Kingmaker as well though there are minor differences. It will detail on how to use Unity to layout the UI and how to reuse parts of the UI in game. A custom UI is usually a mixture of both.
 ## Basics of UI in Unity
-In Unity's UI everything revolves around `RectTransforms` and `Components`. Transforms generally have parent and children transforms. Transforms can be thought of as a canvas where you will draw your elements such as buttons, text, etc. Components are scripts that tell the transform how to act such as filling the transform with content, dictating layouts, etc. This tutorial will go over the basics on how to create a simple UI in WotR. More advanced tutorials on how Unity UIs function can be found elsewhere. Unity 2019.4.26f1 is required for this tutorial, along with a CSharp IDE like Visual Studio.
+In Unity's UI everything revolves around `RectTransforms` and `Components`. Transforms generally have parent and children transforms. Transforms can be thought of as a canvas where you will draw your elements such as buttons, text, etc. Components are scripts that tell the transform how to act such as filling the transform with content, dictating layouts, etc. This tutorial will go over the basics on how to create a simple UI in WotR. More advanced tutorials on how Unity UIs function can be found elsewhere. Unity 2020.3.33.f1 is required for this tutorial (2019.4.26f1 assets will still work it seems but is best to use what the engine is based on), along with a CSharp IDE like Visual Studio.
 ### Unity Editor
-1. Create a new unity project, ensure that it is set to 2019.4.26f1.
+1. Create a new unity project, ensure that it is set to 2020.3.33.f1.
 2. In the bottom right there is the Project window that shows the different folders.
 3. There should be a folder labeled Assets, right click :: Create :: Folder :: Name it Scripts
 4. Right click Scripts :: Create :: Folder :: Name it Editor
