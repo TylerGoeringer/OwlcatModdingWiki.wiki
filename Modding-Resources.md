@@ -16,6 +16,7 @@
 * [ContextRankConfig Calculator](https://docs.google.com/spreadsheets/d/11nQdJ7DFzS73gwR9xk3gsKbyGgtDM51yNoMv7nNYnPw/edit?usp=sharing) - A spreadsheet to quickly see the output of a given ContextRankConfig.
 
 # Asset Extractors
+* [Sprite Gallery](https://github.com/microsoftenator2022/Wotr-SpriteGallery) - Tool for browsing game icons used in Wrath of the Righteous.
 * [AssetStudio](https://github.com/Perfare/AssetStudio) - Tool for exploring, extracting and exporting assets and assetbundles.
 * [UtinyRipper](https://github.com/mafaca/UtinyRipper) - Tool for extracting assets from serialized files (CAB-\*, \*.assets, \*.sharedAssets, etc.) and assets bundles (\*.unity3d, \*.assetbundle, etc.) and conveting them into native Engine format.
 * [UtinyRipperExporter](https://github.com/spacehamster/UtinyRipperExporter) - A commandline interface for UtinyRipper that provides dummy shaders and stable scriptstub and shader guid exports.
