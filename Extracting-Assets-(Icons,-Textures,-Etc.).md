@@ -7,7 +7,7 @@ To extract them you'll need an [Asset Extractor](https://github.com/WittleWolfie
 The trick is finding the asset you're looking for. Here are some tips:
 
 * `blueprints-pack.bpp` can be ignored, this contains the game blueprints which you can view using [BubblePrints](https://github.com/factubsio/BubblePrints)
-* `blueprint.assets` contains ability icons
+* `blueprint.assets` contains ability icons which you can browse using [SpriteGallery](https://github.com/microsoftenator2022/Wotr-SpriteGallery)
 * `icons` contains item/inventory icons
     * Scrolls are in `blueprint.assets` but wands are here
 * `ui` contains ui components such as toolbar and button backgrounds
