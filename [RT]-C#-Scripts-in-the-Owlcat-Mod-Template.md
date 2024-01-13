@@ -1,6 +1,6 @@
 ## Rogue Trader Template - C# Scripts
 
-As with UMM mods, C# scripts in the Owlcat template can be used to run Harmony patches, define custom Blueprint, Component, Action types etc.
+As with UMM mods, C# scripts in the Owlcat template can be used to define and run Harmony patches, define custom Blueprint, Component, Action types etc.
 
 **TODO: Instructions to enable VS project file generation**
 
