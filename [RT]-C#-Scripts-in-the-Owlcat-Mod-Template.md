@@ -2,7 +2,10 @@
 
 As with UMM mods, C# scripts in the Owlcat template can be used to define and run Harmony patches, define custom Blueprint, Component, Action types etc.
 
-**TODO: Instructions to enable VS project file generation**
+To enable Visual Studio project support in the mod template, make sure you have the Visual Studio Editor package installed
+
+![image](https://github.com/WittleWolfie/OwlcatModdingWiki/assets/105488202/9940b1e8-6aec-46b3-8397-6feea76d9969)
+
 
 To create a C\# script, first create an Assembly Definition asset in your mod's Scripts folder
 
