@@ -6,6 +6,7 @@ To enable Visual Studio project support in the mod template, make sure you have 
 
 ![image](https://github.com/WittleWolfie/OwlcatModdingWiki/assets/105488202/9940b1e8-6aec-46b3-8397-6feea76d9969)
 
+### Assembly Definition
 
 To create a C\# script, first create an Assembly Definition asset in your mod's Scripts folder
 
