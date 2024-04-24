@@ -123,7 +123,7 @@ This wiki page contains a compilation of resources and tools shared in the [mod-
 
 ### Tutorial Canvas(hambeard)
 - **Description**: Tutorial on how to make UIs in WotR.
-- **Link**: [Unity UI Tutorial](https://github.com/thehambeard/TutorialCanvas)
+- **Link**: [Tutorial Canvas](https://github.com/thehambeard/TutorialCanvas)
 
 ### BubbleTeachesLesson (bubbles)
 - **Description**: Step-by-Step guide for creating a Wrath Owlcat Template mod.
