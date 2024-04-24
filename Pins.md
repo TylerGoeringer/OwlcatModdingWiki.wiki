@@ -1,0 +1,171 @@
+# Pins
+
+This wiki page contains a compilation of resources and tools shared in the [mod-dev-technical](https://discord.com/channels/645948717400064030/791053285657542666) channel of the [Owlcat Games Discord](https://discord.gg/owlcat). See [[Modding Resources]] for more resources.
+
+## Modding Starter Guide (Wolfie)
+- **Description**: Beginner's guide to modding.
+- **Link**: [Modding Starter Guide](https://github.com/WittleWolfie/OwlcatModdingWiki/wiki)
+
+## Modding Tools
+<Details>
+<summary>Open</summary>
+
+### UnityExplorerLoader (Microsoftenator)
+- **Description**: Compatible version of UnityExplorer with untested improvements for KM, Wrath and RT.
+- **Link**: [UnityExplorer Loader](https://github.com/microsoftenator2022/UnityExplorerLoader/releases/tag/v2-test)
+
+### SpriteGallery.Avalonia (Microsoftenator)
+- **Description**: A completed version of SpriteGallery with all features of the original.
+- **Link**: [SpriteGallery.Avalonia](https://github.com/microsoftenator2022/SpriteGallery.Avalonia/)
+
+### OwlcatNuGetTemplates (ADDB)
+- **Description**: NuGet templates for UnityModManager mods. Allows creating modding projects in one command. For KM, Wrath and RT
+- **Link**: [OwlcatNuGetTemplates](https://github.com/xADDBx/OwlcatNuGetTemplates)
+
+### WW-Blueprint-Core (Wolfie)
+- **Description**: Wrath Library to better work with Blueprints.
+- **Link**: [WW-Blueprint-Core v2.8.4](https://github.com/WittleWolfie/WW-Blueprint-Core/releases/tag/v2.8.4)
+
+### BubblePrints (bubbles)
+- **Description**: Tool to browse Blueprints for KM and Wrath
+- **Link**: [BubblePrints v0.29.0](https://github.com/factubsio/BubblePrints/releases/tag/v0.29.0)
+
+### Wrath2Debug (hambeard)
+- **Description**: Tool for debugging
+- **Link**: [Wrath2Debug v1.2](https://github.com/thehambeard/Wrath2Debug/releases/tag/v1.2)
+
+### BlueprintPurge (Fumihiko)
+- **Description**: Tool for removing blueprints/guids from save files. Wrath only I think...
+- **Link**: [BlueprintPurge v0.5.0](https://github.com/Truinto/BlueprintPurge/releases/tag/v0.5.0)
+
+### Kingmaker DataViewer (Spacehamster)
+- **Description**: Harmony2.0 beta compatible version of DataViewer.
+- **Link**: [DataViewer v0.9.3a-beta](https://github.com/thehambeard/KingMakerDataViewer/releases/tag/0.9.3a-beta)
+
+### dnSpy Debug Mono Runtime (Spacehamster)
+- **Description**: Debug mono runtime for dnSpy.
+- **Link (Kingmaker)**: [2018.4.10](https://github.com/spacehamster/dnSpy-Unity-mono/releases/tag/2018.4.10)
+- **Link (Wrath)**: [2019.4.0](https://github.com/spacehamster/dnSpy-Unity-mono/releases/tag/2019.4.0)
+
+### BubbleGauntlet-PRE (kadyn)
+- **Description**: BubbleGauntlet.
+- **Link**: [BubbleGauntlet-PRE](https://cdn.discordapp.com/attachments/791053285657542666/911792133294424084/BubbleGauntlet-PRE.zip?ex=662a5c58&is=66290ad8&hm=75f3ce823326fa9195a60b5362ff078983aa06432a33c44a43ac2812c8328a53&)
+
+### MewsifierConsole (Wolfie)
+- **Description**: ???
+- **Link**: [MewsifierConsole v1.1.1](https://github.com/Pathfinder-WOTR-Modding-Community/MewsiferConsole/releases/tag/v1.1.1)
+
+</Details>
+
+## Dumps
+<Details>
+<summary>Open</summary>
+
+### Kingmaker 2.1.7b dump (ADDB)
+- **Description**: Dump created with KingmakerDataminer.
+- **Link**: [dump](https://github.com/xADDBx/KingmakerDataminer/releases/download/v1.0.0/Blueprints2.1.7b.zip)
+
+### Kingmaker GUID Database (Spacehamster)
+- **Description**: Here is the current database of GUIDs found in mods, these are new GUIDs and in game ones.  It's unknown if the original blueprint is modified by the mod author.  If you have any troubles with a certain GUID this should help you narrow it down.
+- **Link**: [GUID Database](https://docs.google.com/spreadsheets/d/1_bWeob1-FGCyLCipk6mKMlsnxg9BIaRTgueXGO5FauA/edit?usp=sharing)
+
+### Kingmaker Blueprint JSON Dumps (Spacehamster)
+- **Description**: JSON dumps of blueprints for Kingmaker and Wrath.
+- **Links**: [Kingmaker Blueprints](https://github.com/spacehamster/KingmakerDataminer/releases/tag/blueprints), [Wrath Blueprints](https://github.com/spacehamster/WrathDataminer/releases)
+
+### Asset to Bundle Mapping File (bubbles)
+- **Description**: Asset to bundle mapping file.
+- **Link**: [Asset to Bundle Mapping File](https://gist.github.com/factubsio/5fcd53f9759ca2ee76941d170b522280)
+
+</details>
+
+## Resources and Tutorials
+<Details>
+<summary>Open</summary>
+
+### Unity and Wwise versions (ADDB)
+- Unity Version:
+  - Kingmaker: `2018.4.10f1`
+  - Wrath: `2020.3.48f1`
+  - RT: `2022.3.7f1`
+- Wwise Version:
+  - Kingmaker: `2016.2`
+  - Wrath: `2019.2`
+  - RT: `2022.1`
+
+### Official Documentation for Modding Rogue Trader
+- **Description**: Title
+- **Link**: [RT Modding Docs](https://steamcommunity.com/workshop/discussions/18446744073709551615/4027970580221500367/?appid=2186680)
+
+### Debugging with Unity Debugger (Narria)
+- **Description**: Instructions for debugging using Unity Debugger in Visual Studio.
+- **Link**: [Debugging Guide](https://github.com/WittleWolfie/OwlcatModdingWiki/wiki/Debugging)
+
+### Unity UI Layout Crash Course (Narria)
+- **Description**: Title
+- **Link**: [UI Crash Course](https://github.com/Bunny83/Unity-Articles/blob/master/IMGUI%20crash%20course.md)
+
+### Environment Variables Setup Guide
+<Details>
+<summary>Open</summary>
+
+- **Description**: Guide for setting environment variables on Windows. ![Image](https://cdn.discordapp.com/attachments/791053285657542666/914590935407542272/unknown-10.png?ex=662aa7af&is=6629562f&hm=531d5d86714a8fd3927e12a49358d9aca46e063f116959c6f3694e941267af9b&)
+- **Link**: [Environment Variables Setup Guide](https://docs.oracle.com/en/database/oracle/machine-learning/oml4r/1.5.1/oread/creating-and-modifying-environment-variables-on-windows.html)
+</Details>
+
+### C# Tutorials Series (Wolfie)
+- **Description**: General coding tutorials for beginners.
+- **Link**: [C# Tutorials Series](https://csharp.net-tutorials.com/)
+
+### Profiling with dotTrace (Narria)
+- **Description**: Just set it up to launch WoTR under unity profiling and it works great.  You don't even need to use the debug binary or anything.
+- **Link**: [dotTrace Profiler](https://www.jetbrains.com/profiler/)
+
+### Tutorial Canvas(hambeard)
+- **Description**: Tutorial on how to make UIs in WotR.
+- **Link**: [Unity UI Tutorial](https://github.com/thehambeard/TutorialCanvas)
+
+### BubbleTeachesLesson (bubbles)
+- **Description**: Step-by-Step guide for creating a Wrath Owlcat Template mod.
+- **Link**: [BubbleTeachesLesson0](https://github.com/factubsio/BubbleTeachesLesson0/blob/main/README.md)
+
+### Character Textures (Aberiu)
+<Details>
+<summary>Open</summary>
+If we are talking about character textures:
+
+D is diffuse  
+RGB - diffuse  
+A - opacity  
+
+M is mask  
+R - roughness  
+G - emissive  
+B - metalness  
+A - translucency (thickness map)  
+
+N - normals  
+RGB - normals  
+A - none  
+
+S - shadow mask  
+It used to contain only shadows, now it also has masks for painting stuff in unity (like class outfit colors)  
+R - color 1  
+G - color 2  
+B - shadow mask  
+A - none  
+
+Shadow is basically a black diffuse layer that we place between multiple regular diffuse layers.
+For example, if you put on some robe and an armor, on your character's skirt bodypart they will be both painted on the same mesh. To make the top layer (armor in this case) stand out better, we add a shadow between the two layers.
+Shadow only appears where you can see the bottom layer sticking out. Shadow is a mask, and it does 2 things: paints diffuse with black and fills roughness with white to remove any reflections in the shadow area.
+
+Thickness is for our fake SSS shader. Lets the light pass through the mesh and light up the texture a bit. Like the real skin.
+Leave it black for anything except skin. For skin you have to bake a thickness map (xnormal does that, for example).
+If you fill it with white, it will cause a weird subtle shine all over your texture.
+</Details>
+
+### WotR Race stuff (bubbles)
+- **Description**: Code related to race things?
+- **Link**: [Race Nonsense](https://gist.github.com/factubsio/5fcd53f9759ca2ee76941d170b522280)
+
+</Details>
