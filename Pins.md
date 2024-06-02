@@ -20,7 +20,7 @@ This wiki page contains a compilation of resources and tools shared in the [mod-
 
 ### BubblePrints (bubbles)
 - **Description**: Tool to browse Blueprints for KM and Wrath
-- **Link**: [Latest Community Version with RT suppport](https://cdn.discordapp.com/attachments/791053285657542666/1246638862516879390/BubblePrints.zip?ex=665d1e6a&is=665bccea&hm=43391209efe0ff13d4baf13eebd944b4238b957fca6447037864e01d5bb7a0db&)
+- **Link**: [Latest Community Version with RT suppport](https://cdn.discordapp.com/attachments/791053285657542666/1246641506949795922/BubblePrints.zip?ex=665d20e0&is=665bcf60&hm=d8b25a63e52a43b87790e51d4ad4b8b3facfe00ae93bb11e754835555e861379&)
 - **Link**: [BubblePrints v0.29.0](https://github.com/factubsio/BubblePrints/releases/tag/v0.29.0)
 
 ### UnityExplorerLoader (Microsoftenator)
