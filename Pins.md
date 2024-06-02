@@ -6,21 +6,13 @@ This wiki page contains a compilation of resources and tools shared in the [mod-
 - **Description**: Beginner's guide to modding.
 - **Link**: [Modding Starter Guide](https://github.com/WittleWolfie/OwlcatModdingWiki/wiki)
 
-## Modding Tools
-<Details>
-<summary>Open</summary>
-
-### UnityExplorerLoader (Microsoftenator)
-- **Description**: Compatible version of UnityExplorer with untested improvements for KM, Wrath and RT.
-- **Link**: [UnityExplorer Loader](https://github.com/microsoftenator2022/UnityExplorerLoader/releases/tag/v2-test)
-
-### SpriteGallery.Avalonia (Microsoftenator)
-- **Description**: A completed version of SpriteGallery with all features of the original.
-- **Link**: [SpriteGallery.Avalonia](https://github.com/microsoftenator2022/SpriteGallery.Avalonia/)
-
 ### OwlcatNuGetTemplates (ADDB)
 - **Description**: NuGet templates for UnityModManager mods. Allows creating modding projects in one command. For KM, Wrath and RT
 - **Link**: [OwlcatNuGetTemplates](https://github.com/xADDBx/OwlcatNuGetTemplates)
+
+## Modding Tools
+<Details>
+<summary>Open</summary>
 
 ### WW-Blueprint-Core (Wolfie)
 - **Description**: Wrath Library to better work with Blueprints.
@@ -30,6 +22,14 @@ This wiki page contains a compilation of resources and tools shared in the [mod-
 - **Description**: Tool to browse Blueprints for KM and Wrath
 - **Link**: [Latest Community Version with RT suppport](https://cdn.discordapp.com/attachments/791053285657542666/1246638862516879390/BubblePrints.zip?ex=665d1e6a&is=665bccea&hm=43391209efe0ff13d4baf13eebd944b4238b957fca6447037864e01d5bb7a0db&)
 - **Link**: [BubblePrints v0.29.0](https://github.com/factubsio/BubblePrints/releases/tag/v0.29.0)
+
+### UnityExplorerLoader (Microsoftenator)
+- **Description**: Compatible version of UnityExplorer with untested improvements for KM, Wrath and RT.
+- **Link**: [UnityExplorer Loader](https://github.com/microsoftenator2022/UnityExplorerLoader/releases/tag/v2-test)
+
+### SpriteGallery.Avalonia (Microsoftenator)
+- **Description**: A completed version of SpriteGallery with all features of the original.
+- **Link**: [SpriteGallery.Avalonia](https://github.com/microsoftenator2022/SpriteGallery.Avalonia/)
 
 ### Wrath2Debug (hambeard)
 - **Description**: Tool for debugging
@@ -57,28 +57,6 @@ This wiki page contains a compilation of resources and tools shared in the [mod-
 - **Link**: [MewsifierConsole v1.1.1](https://github.com/Pathfinder-WOTR-Modding-Community/MewsiferConsole/releases/tag/v1.1.1)
 
 </Details>
-
-## Dumps
-<Details>
-<summary>Open</summary>
-
-### Kingmaker 2.1.7b dump (ADDB)
-- **Description**: Dump created with KingmakerDataminer.
-- **Link**: [dump](https://github.com/xADDBx/KingmakerDataminer/releases/download/v1.0.0/Blueprints2.1.7b.zip)
-
-### Kingmaker GUID Database (Spacehamster)
-- **Description**: Here is the current database of GUIDs found in mods, these are new GUIDs and in game ones.  It's unknown if the original blueprint is modified by the mod author.  If you have any troubles with a certain GUID this should help you narrow it down.
-- **Link**: [GUID Database](https://docs.google.com/spreadsheets/d/1_bWeob1-FGCyLCipk6mKMlsnxg9BIaRTgueXGO5FauA/edit?usp=sharing)
-
-### Kingmaker Blueprint JSON Dumps (Spacehamster)
-- **Description**: JSON dumps of blueprints for Kingmaker and Wrath.
-- **Links**: [Kingmaker Blueprints](https://github.com/spacehamster/KingmakerDataminer/releases/tag/blueprints), [Wrath Blueprints](https://github.com/spacehamster/WrathDataminer/releases)
-
-### Asset to Bundle Mapping File (bubbles)
-- **Description**: Asset to bundle mapping file.
-- **Link**: [Asset to Bundle Mapping File](https://gist.github.com/factubsio/5fcd53f9759ca2ee76941d170b522280)
-
-</details>
 
 ## Resources and Tutorials
 <Details>
@@ -170,3 +148,25 @@ If you fill it with white, it will cause a weird subtle shine all over your text
 - **Link**: [Race Nonsense](https://gist.github.com/factubsio/5fcd53f9759ca2ee76941d170b522280)
 
 </Details>
+
+## Dumps
+<Details>
+<summary>Open</summary>
+
+### Kingmaker 2.1.7b dump (ADDB)
+- **Description**: Dump created with KingmakerDataminer.
+- **Link**: [dump](https://github.com/xADDBx/KingmakerDataminer/releases/download/v1.0.0/Blueprints2.1.7b.zip)
+
+### Kingmaker GUID Database (Spacehamster)
+- **Description**: Here is the current database of GUIDs found in mods, these are new GUIDs and in game ones.  It's unknown if the original blueprint is modified by the mod author.  If you have any troubles with a certain GUID this should help you narrow it down.
+- **Link**: [GUID Database](https://docs.google.com/spreadsheets/d/1_bWeob1-FGCyLCipk6mKMlsnxg9BIaRTgueXGO5FauA/edit?usp=sharing)
+
+### Kingmaker Blueprint JSON Dumps (Spacehamster)
+- **Description**: JSON dumps of blueprints for Kingmaker and Wrath.
+- **Links**: [Kingmaker Blueprints](https://github.com/spacehamster/KingmakerDataminer/releases/tag/blueprints), [Wrath Blueprints](https://github.com/spacehamster/WrathDataminer/releases)
+
+### Asset to Bundle Mapping File (bubbles)
+- **Description**: Asset to bundle mapping file.
+- **Link**: [Asset to Bundle Mapping File](https://gist.github.com/factubsio/5fcd53f9759ca2ee76941d170b522280)
+
+</details>
