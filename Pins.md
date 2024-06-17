@@ -6,8 +6,8 @@ This wiki page contains a compilation of resources and tools shared in the [mod-
 - **Description**: Beginner's guide to modding.
 - **Link**: [Modding Starter Guide](https://github.com/WittleWolfie/OwlcatModdingWiki/wiki)
 
-### OwlcatNuGetTemplates (ADDB)
-- **Description**: NuGet templates for UnityModManager mods. Allows creating modding projects in one command. For KM, Wrath and RT
+## OwlcatNuGetTemplates (ADDB)
+- **Description**: NuGet templates for UnityModManager mods. Allows creating modding projects in one command. For KM, Wrath and RT. 
 - **Link**: [OwlcatNuGetTemplates](https://github.com/xADDBx/OwlcatNuGetTemplates)
 
 ## Modding Tools
@@ -16,7 +16,7 @@ This wiki page contains a compilation of resources and tools shared in the [mod-
 
 ### WW-Blueprint-Core (Wolfie)
 - **Description**: Wrath Library to better work with Blueprints.
-- **Link**: [WW-Blueprint-Core v2.8.4](https://github.com/WittleWolfie/WW-Blueprint-Core/releases/tag/v2.8.4)
+- **Link**: [WW-Blueprint-Core v2.8.5](https://github.com/WittleWolfie/WW-Blueprint-Core/releases/tag/v2.8.5)
 
 ### BubblePrints (bubbles)
 - **Description**: Tool to browse Blueprints for KM and Wrath
@@ -71,6 +71,10 @@ This wiki page contains a compilation of resources and tools shared in the [mod-
   - Kingmaker: `2016.2`
   - Wrath: `2019.2`
   - RT: `2022.1`
+
+### Repository containing decompiled RogueTrader code (ADDB)
+- **Description**: Title
+- **Link**: [RT Decompiled Source Code](https://github.com/xADDBx/RogueTraderDecompiled)
 
 ### Official Documentation for Modding Rogue Trader
 - **Description**: Title
