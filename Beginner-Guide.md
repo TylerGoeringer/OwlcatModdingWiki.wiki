@@ -7,7 +7,7 @@ Modding Kingmaker and Wrath uses .dll libraries written in the C# programming la
 As an alternative to UMM for Wrath you can also use Owlcat's [Wrath Modification Template](https://github.com/OwlcatOpenSource/WrathModificationTemplate). **This allows you to accomplish some changes by editing text files, but most mods still require programming.** This page assumes you are using UMM though the information may also be applicable to the template.
 
 Modding Workflow:
-1. Inspect the game code with a decompiler such as [dotPeak](https://www.jetbrains.com/decompiler/), [ILSpy](https://github.com/icsharpcode/ILSpy) or [dnSpy](https://github.com/dnSpy/dnSpy)
+1. Inspect the game code with a decompiler such as [dotPeak](https://www.jetbrains.com/decompiler/), [ILSpy](https://github.com/icsharpcode/ILSpy) or [dnSpy](https://github.com/dnSpyEx/dnSpy/)
 2. Create a C# library that modifies the game code with your desired changes
     * [Unity Mod Manager (UMM)](https://www.nexusmods.com/site/mods/21) loads your library
     * [Harmony](https://harmony.pardeike.net/) can modify the game code behavior directly
