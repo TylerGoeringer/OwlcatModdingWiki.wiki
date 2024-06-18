@@ -4,7 +4,7 @@
 
 # Decompilers
 * [IlSpy](https://github.com/icsharpcode/ILSpy)
-* [DnSpy](https://github.com/dnSpy/dnSpy)
+* [DnSpy](https://github.com/dnSpyEx/dnSpy/)
 * [dotPeak](https://www.jetbrains.com/decompiler/)
 
 # General Tools
