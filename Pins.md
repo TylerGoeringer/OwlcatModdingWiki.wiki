@@ -31,9 +31,9 @@ This wiki page contains a compilation of resources and tools shared in the [mod-
 - **Description**: A completed version of SpriteGallery with all features of the original.
 - **Link**: [SpriteGallery.Avalonia](https://github.com/microsoftenator2022/SpriteGallery.Avalonia/)
 
-### Wrath2Debug (hambeard)
+### Unity2Debug (hambeard)
 - **Description**: Tool for debugging
-- **Link**: [Wrath2Debug v1.2](https://github.com/thehambeard/Wrath2Debug/releases/tag/v1.2)
+- **Link**: [Unity2Debug](https://github.com/thehambeard/Unity2Debug/releases)
 
 ### BlueprintPurge (Fumihiko)
 - **Description**: Tool for removing blueprints/guids from save files. Wrath only I think...
