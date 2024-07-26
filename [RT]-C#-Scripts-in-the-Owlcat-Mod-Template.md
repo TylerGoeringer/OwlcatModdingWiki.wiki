@@ -35,7 +35,9 @@ public class MyScript
 
 ### `TypeIds` and `GuidClassBinder` (Custom Blueprints, Components, etc.)
 
-**Note**: These instructions also work for UMM mods, if for some reason you want to make your UMM mod's components available to template mods.
+**Note**: The editor should generate this for you, but you can follow these instructions if it does not.
+
+These instructions also work for UMM mods, if for some reason you want to make your UMM mod's components available to template mods.
 
 If you want to reference types from your script assemblies in blueprints, they will need to be added to `GuidClassBinder`. To make your types visible to the binder, first add a `TypeIdAttribue` with a unique GUID to each class
 
