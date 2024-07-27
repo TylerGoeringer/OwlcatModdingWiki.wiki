@@ -149,6 +149,7 @@ If you fill it with white, it will cause a weird subtle shine all over your text
 ### WotR Character Atlas Layout (Aberiu)
 <Details>
 <summary>Open</summary>
+
 ![WotR Character Atlas Layout](https://github.com/xADDBx/FileSharing/blob/991e6b0063362d2fd6db3a6009c7e02f6423566a/PF2_character_atlas_layout_4k.png)
 </Details>
 
