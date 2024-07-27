@@ -19,9 +19,8 @@ This wiki page contains a compilation of resources and tools shared in the [mod-
 - **Link**: [WW-Blueprint-Core v2.8.5](https://github.com/WittleWolfie/WW-Blueprint-Core/releases/tag/v2.8.5)
 
 ### BubblePrints (bubbles)
-- **Description**: Tool to browse Blueprints for KM and Wrath
-- **Link**: [Latest Community Version with RT suppport](https://cdn.discordapp.com/attachments/791053285657542666/1246641506949795922/BubblePrints.zip?ex=665d20e0&is=665bcf60&hm=d8b25a63e52a43b87790e51d4ad4b8b3facfe00ae93bb11e754835555e861379&)
-- **Link**: [BubblePrints v0.29.0](https://github.com/factubsio/BubblePrints/releases/tag/v0.29.0)
+- **Description**: Tool to browse Blueprints for KM, Wrath and RT
+- **Link**: [BubblePrints Releases](https://github.com/factubsio/BubblePrints/releases)
 
 ### UnityExplorerLoader (Microsoftenator)
 - **Description**: Compatible version of UnityExplorer with untested improvements for KM, Wrath and RT.
@@ -147,10 +146,15 @@ Leave it black for anything except skin. For skin you have to bake a thickness m
 If you fill it with white, it will cause a weird subtle shine all over your texture.
 </Details>
 
+### WotR Character Atlas Layout (Aberiu)
+<Details>
+<summary>Open</summary>
+![WotR Character Atlas Layout](https://github.com/xADDBx/FileSharing/blob/991e6b0063362d2fd6db3a6009c7e02f6423566a/PF2_character_atlas_layout_4k.png)
+</Details>
+
 ### WotR Race stuff (bubbles)
 - **Description**: Code related to race things?
 - **Link**: [Race Nonsense](https://gist.github.com/factubsio/5fcd53f9759ca2ee76941d170b522280)
-
 </Details>
 
 ## Dumps
