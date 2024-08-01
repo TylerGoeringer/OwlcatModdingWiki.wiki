@@ -355,7 +355,6 @@ static class BlueprintsCache_Patches
 {
     static bool loaded = false;
 
-    [HarmonyPriority(Priority.First)]
     [HarmonyPatch(nameof(BlueprintsCache.Init)), HarmonyPostfix]
     static void Postfix()
     {
