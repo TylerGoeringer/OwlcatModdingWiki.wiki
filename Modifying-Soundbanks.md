@@ -1,5 +1,11 @@
 **__Copy and pasted instructions from elsewhere, seems to work for both KM and Wrath  - CascadingDragon__**
 
+**N.B.:** This _overwrites_ an existing vanilla soundbank. This approach is now considered outdated. Refer to [[Creating Custom Soundbanks]] to learn how to add a new, standalone soundbank.
+
+
+***
+
+
 ## Steps for modifying a soundbank
 
 All that said, the process is a rewarding one; if you’re still interested, read on. A huge amount of credit is owed to [u/Rational_Drunk on Reddit](https://www.reddit.com/r/Pathfinder_Kingmaker/comments/9u9ldw/tutorial_on_how_to_modify_sound_files_in/), but unfortunately a key link is broken in their instructions, which led me to work out the following method. Additional thanks to [BurlyWurly](https://www.nexusmods.com/pathfinderwrathoftherighteous/users/1949838?tab=user+files) for  collaborating on the writing of these instructions.
