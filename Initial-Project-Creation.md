@@ -7,7 +7,16 @@ In the `<ProjectName>\<ProjectName>\` folder you'll find Info.json, which has be
 If you plan on uploading your mod to Github and don't want the Wwise project folder also being uploaded, open the `.gitignore` file in the project's root folder in a text editor like Notepad++, scroll to the bottom, and uncomment the line `WrathWwiseTemplate/` (note the trailing slash). This will result in only uploading the C# source code. By default only select Wwise files and folders are set to be ignored by Git.
 
 ## Open the C# Project Solution
-Double click on `<ProjectName>.sln` in the base `<ProjectName>` folder to open the solution in Visual Studio. In the Solution Explorer panel on the right, click on the &#5125; icon to unfold the `ProjectName` section. Single click on `Main.cs` to open it. All of the mod's functionality is contained in this file. It tells Unity Mod Manager to load it, defines our custom Asks blueprint, and injects it into the game. If you look at the `static void AddAsksListBlueprint()` section, you'll see the Asks blueprint which comprises the majority of the file. If you previously examined one of the vanilla barks JBPs in a text editor then the structure will be very familiar to you.
+Double click on `<ProjectName>.sln` in the base `<ProjectName>` folder to open the solution in Visual Studio. In the Solution Explorer panel on the right, click on the &#5125; icon to unfold the `ProjectName` section. Single click on `Main.cs` to open it. All of the mod's functionality is contained in this file. It tells Unity Mod Manager to load it, defines our custom Asks blueprint, and injects it into the game. 
+
+If you look at the `static void AddAsksListBlueprint()` section, you'll see the Asks blueprint which comprises the majority of the file. If you previously examined one of the vanilla barks JBPs in a text editor then the structure will be very familiar to you. 
+
+Find the following line at the top of the Asks blueprint definition:
+```csharp
+LocalizationManager.CurrentPack.PutString("<ProjectName>", "<ProjectDescription>");
+```
+
+The `<ProjectDescription>` is the string that will be shown in the character creator to describe your voiceset, so make sure that it looks correct.
 
 Scroll right down to the bottom and find the line:
 
