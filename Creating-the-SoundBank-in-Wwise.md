@@ -59,6 +59,8 @@ One other change you may need to make is adding a custom `CameraZoom` gain curve
 
 You may need to adjust the curve based on the results of the in-game testing of your bank.
 
+If your audio has noticeable reverberation during in-game testing you may need to reduce the volume on the Auxiliary Audio Bus of one or both of the `Asks` or `Character_Creator_Sample` containers, depending on what part of the game the issue is occurring in. The starting values for both should be -27dB. Try lowering the relevant volume by 1 to 2 dB at a time until the reverberation is no longer discernible. The need for this seems to be variable depending on the nature of the source audio.
+
 ### Generating the SoundBank
 Now that your soundset is assembled, confirm that all of the required Events are present in the soundbank and that none of them show up as `[Missing]` in the Event Viewer in the bottom left. The Missing notification means nothing has been assigned to that Event's default action. Note that spell casting chants being Missing/unassigned is fine if you aren't adding chants.
 
