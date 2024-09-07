@@ -115,7 +115,7 @@ The subsequent chants are all the same, the only difference is their AkEvent nam
 Assuming you have populated the chant containers in Wwise, linked them to their Events, added the Events to the soundbank, and generated it, then save Main.cs and Build. Load up a save to check out your custom spell casting chants in action.
 
 ### Troubleshooting
-As usual, if you are having problems first confirm everything is set up as it should be. Sounds are attached to Events, Events are added to the soundbank, the soundbank is freshly generated, the Event names match the AkEvent names exactly. If the issues persist, please make a post in the #mod-dev-technical channel of the Owlcat Discord. You will definitely need to supply source code if using added AnimationBarks, so consider uploading your source to Github if you haven't already.
+As usual, if you are having problems first confirm everything is set up as it should be. Sounds are attached to Events, Events are added to the soundbank, the soundbank is freshly generated, the Event names match the AkEvent names exactly. If the issues persist, please make a post in the `#mod-dev-technical` channel of the Owlcat Discord. You will definitely need to supply source code if using added AnimationBarks, so consider uploading your source to Github if you haven't already.
 
 ## Other Options
 Casting chants should be the hardest example. The other types of AnimationBarks and the unused weather Barks should only require blueprint editing and matching Events in Wwise, no custom code. Have a look at the barks blueprints of animal companions and various monster units for some ideas.
