@@ -55,11 +55,13 @@ If you select the Voices_Root and switch to its Positioning tab, you'll see it h
 
 One other change you may need to make is adding a custom `CameraZoom` gain curve. Early testing revealed incorrect, seemingly inverse, behaviour with the Owlcat curve, which is located on the audio bus in the vanilla Init.bnk and thus inherited by any custom bank. If your in-game testing reveals similar behaviour, select the `<ProjectName>` container, switch to its RTPC tab, click the `>>` Create button, select `Make-up Gain`, then click the second `>>` button and choose `Game Parameters` &rarr; `CameraZoom`. Testing found a curve from 0dB at zoom 0 to -4dB at zoom 100 with an `Exponential (Base 3)` interpolation gave results most closely mimicking the vanilla soundset behaviour:
 
-![Custom CameraZoom Make-Up Gain Curve](../../OwlcatModdingWiki/blob/main/Media/Tutorial_Custom_Soundbank/Wwise_Custom_CameraZoom_Make-up_Gain_Curve.png?raw=true)
+![Pic: Custom CameraZoom Make-Up Gain Curve](../../OwlcatModdingWiki/blob/main/Media/Tutorial_Custom_Soundbank/Wwise_Custom_CameraZoom_Make-up_Gain_Curve.png?raw=true)
 
 You may need to adjust the curve based on the results of the in-game testing of your bank.
 
 If your audio has noticeable reverberation during in-game testing you may need to reduce the volume on the Auxiliary Audio Bus of one or both of the `Asks` or `Character_Creator_Sample` containers, depending on what part of the game the issue is occurring in. The starting values for both should be -27dB. Try lowering the relevant volume by 1 to 2 dB at a time until the reverberation is no longer discernible. The need for this seems to be variable depending on the nature of the source audio.
+
+![Pic: Aux Bus Volume Control](../../OwlcatModdingWiki/blob/main/Media/Tutorial_Custom_Soundbank/Wwise_Adjust_Aux_Bus_Volume.png?raw=true)
 
 ### Generating the SoundBank
 Now that your soundset is assembled, confirm that all of the required Events are present in the soundbank and that none of them show up as `[Missing]` in the Event Viewer in the bottom left. The Missing notification means nothing has been assigned to that Event's default action. Note that spell casting chants being Missing/unassigned is fine if you aren't adding chants.
