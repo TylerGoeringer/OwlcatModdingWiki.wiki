@@ -176,6 +176,6 @@ If you fill it with white, it will cause a weird subtle shine all over your text
 
 ### Asset to Bundle Mapping File (bubbles)
 - **Description**: Asset to bundle mapping file.
-- **Link**: [Asset to Bundle Mapping File](https://gist.github.com/factubsio/5fcd53f9759ca2ee76941d170b522280)
+- **Link**: [Asset to Bundle Mapping File](https://gist.github.com/xADDBx/f3a50304f42834f9509b07b1acaaeba0)
 
 </details>
