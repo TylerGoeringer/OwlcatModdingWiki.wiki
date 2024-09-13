@@ -155,7 +155,9 @@ If you fill it with white, it will cause a weird subtle shine all over your text
 
 ### WotR Race stuff (bubbles)
 - **Description**: Code related to race things?
-- **Link**: [Race Nonsense](https://gist.github.com/factubsio/5fcd53f9759ca2ee76941d170b522280)
+- **Link (Gist)**: [Race Nonsense](https://gist.github.com/factubsio/5fcd53f9759ca2ee76941d170b522280)
+- **Link (Project)**: [Project](https://github.com/xADDBx/FileSharing/blob/8e043545d0631a8a30369024c07c31d0ac80f08d/BubbleRaces.zip)
+- **Link (Setup Guide)** [Discord Message](https://discord.com/channels/645948717400064030/791053285657542666/1012712126621683784)
 </Details>
 
 ## Dumps
