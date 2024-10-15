@@ -1,7 +1,7 @@
 ## Build in Visual Studio
 Open the project solution in VS. Right click on the project in the Solution Explorer and choose Build. In the output window at the bottom of the screen you'll see the result. If everything worked as intended, you should see a `Build: 1 succeeded, 0 failed, 0 up-to-date, 0 skipped` message. 
 
-VS will automatically create a folder for your mod in the game's Mod folder (if it doesn't already exist) and copy the the mod's DLL, Info.json, your soundbank, and SoundbanksInfo.xml to that folder. It will also zip up your mod's content ready for distribution, which you can find in `<ProjectName>\<ProjectName>\bin\Debug`, although note that this will be deleted when you perform a Clean.
+VS will automatically create a folder for your mod in the game's Mod folder (if it doesn't already exist) and copy the the mod's DLL, Info.json, your soundbank/s, and SoundbanksInfo.xml to that folder. It will also zip up your mod's content ready for distribution, which you can find in `<ProjectName>\<ProjectName>\bin\Debug` or `Release`, depending on what you set the project to (drop-down at the top of VS).
 
 With the mod built and exported, it's time to test it in-game.
 
@@ -16,11 +16,13 @@ If your build fails for some reason, ensure the following:
 If the issues persist, please post your VS error log (and a link to your project repository, if you have one) in the `#mod-dev-technical` channel of the [official Owlcat Discord server](https://discord.com/invite/owlcat).
 
 ## Testing the Mod
-Run the game. You may want to open the Unity Mod Manager window at the main menu to confirm that your mod shows up in the list and that it is active. You have two options for an initial test. Either quickly start a new game, or load an existing game and hire a mercenary. Either way, you only need to skip through to the end of character creation to the Voice selection window. 
+Run the game. You may want to open the Unity Mod Manager window at the main menu to confirm that your mod shows up in the list and that it is active. You have two options for an initial test. Either quickly start a new game, or load an existing game and hire a mercenary. Either way, you only need to skip through to the end of character creation to the Voice selection window.
 
 Now the moment of truth. You should see your custom voice in the list below all the vanilla voices for whichever gender you assigned it to. Click on it to confirm you get sound playback. Click on it multiple times to confirm you're getting a randomised selection from your assigned samples. Click on some of the vanilla voices to compare the volume of their sounds to the volume of yours. Make a note if it needs to be adjusted either up or down later in Wwise. Also make sure that the music is being correctly ducked (i.e. its volume lowers) when your voice plays, and that there is no unwanted distortion or reverberation in your voice tracks. 
 
-To test the actual main content of your soundset, you'll need a character using it that you can move around the game world, cast spells, engage in combat, etc. Creating a mercenary in a save in the early part of the game in Kenabres is fine for this. The Market Square should provide plenty of combat as well as things like hidden objects to trigger the various sound Events. Toybox will allow you to teleport back and forth between the Market Square and the Defender's Heart to speed things up. Mercenaries are typically preferable to using the player character for testing since they are disposable in the event you need to make radical changes (such as changing your project's GUID/scrapping it entirely).
+To test the actual main content of your soundset, you'll need a character using it that you can move around the game world, cast spells, engage in combat, etc. Creating a mercenary in a save in the early part of the game in Kenabres is fine for this. The Market Square should provide plenty of combat as well as things like hidden objects to trigger the various sound Events. Toybox will allow you to teleport back and forth between the Market Square and the Defender's Heart to speed things up. Mercenaries are typically preferable to using the player character for testing since they are disposable in the event you need to make radical changes (such as changing your project's GUID/scrapping it entirely). 
+
+Alternatively, in KM you can use [Visual Adjustments](https://www.nexusmods.com/pathfinderkingmaker/mods/35) or in Wrath [Visual Adjustments 2](https://github.com/BarleyFlour/VisualAdjustments2/releases/latest) to manually assign the soundset to an existing character if you prefer.
 
 ### Testing Checklist and Troubleshooting
 * Ensure that your sounds don't have any unwanted distortion or reverberation
