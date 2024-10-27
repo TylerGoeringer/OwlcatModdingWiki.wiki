@@ -176,13 +176,17 @@ If you fill it with white, it will cause a weird subtle shine all over your text
 - **Description**: JSON dumps of blueprints for Kingmaker and Wrath.
 - **Links**: [Kingmaker Blueprints](https://github.com/spacehamster/KingmakerDataminer/releases/tag/blueprints), [Wrath Blueprints](https://github.com/spacehamster/WrathDataminer/releases)
 
-### Wrath Asset to Bundle Mapping File (Microsoftenator)
-- **Description**: Asset to bundle mapping file.
-- **Link**: [Asset to Bundle Mapping File](https://gist.github.com/xADDBx/f3a50304f42834f9509b07b1acaaeba0)
+### Wrath AssetId to Bundle Mapping File (Microsoftenator)
+- **Description**: AssetId to bundle mapping file.
+- **Link**: [AssetId to Bundle Mapping File](https://gist.github.com/xADDBx/f3a50304f42834f9509b07b1acaaeba0)
 
-### RogueTrader Asset to Bundle Mapping File (Microsoftenator)
-- **Description**: Asset to bundle mapping file.
-- **Link**: [Asset to Bundle Mapping File](https://gist.github.com/xADDBx/a278b4c47c6c427a033ca09ed1b4c455)
+### RogueTrader AssetId to Bundle Mapping File (Microsoftenator)
+- **Description**: AssetId to bundle mapping file.
+- **Link**: [AssetId to Bundle Mapping File](https://gist.github.com/xADDBx/a278b4c47c6c427a033ca09ed1b4c455)
+
+### RogueTrader CAB to Bundle Mapping File (Microsoftenator)
+- **Description**: CAB to bundle mapping file.
+- **Link**: [CAB to Bundle Mapping File](https://gist.github.com/xADDBx/62c9f4e9fcd311501fbcd10c3828e7ee)
 
 
 </details>
