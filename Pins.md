@@ -180,4 +180,9 @@ If you fill it with white, it will cause a weird subtle shine all over your text
 - **Description**: Asset to bundle mapping file.
 - **Link**: [Asset to Bundle Mapping File](https://gist.github.com/xADDBx/f3a50304f42834f9509b07b1acaaeba0)
 
+### RogueTrader Asset to Bundle Mapping File (Microsoftenator)
+- **Description**: Asset to bundle mapping file.
+- **Link**: [Asset to Bundle Mapping File](https://gist.github.com/xADDBx/a278b4c47c6c427a033ca09ed1b4c455)
+
+
 </details>
