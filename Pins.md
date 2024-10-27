@@ -176,7 +176,7 @@ If you fill it with white, it will cause a weird subtle shine all over your text
 - **Description**: JSON dumps of blueprints for Kingmaker and Wrath.
 - **Links**: [Kingmaker Blueprints](https://github.com/spacehamster/KingmakerDataminer/releases/tag/blueprints), [Wrath Blueprints](https://github.com/spacehamster/WrathDataminer/releases)
 
-### Asset to Bundle Mapping File (Microsoftenator)
+### Wrath Asset to Bundle Mapping File (Microsoftenator)
 - **Description**: Asset to bundle mapping file.
 - **Link**: [Asset to Bundle Mapping File](https://gist.github.com/xADDBx/f3a50304f42834f9509b07b1acaaeba0)
 
