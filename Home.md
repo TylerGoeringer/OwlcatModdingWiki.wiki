@@ -28,6 +28,27 @@ You have a few choices:
     * This tutorial covers creating mods using the Wrath Modification Template without Unity. If you do not want to create a Unity account or write C#, this is the best option.
     * Kurufinve explains in more detail what is and is not possible with the Wrath Modification Template, and generally provides more guidance than Owlcat's documentation, so if even if you use Unity this tutorial is recommended.
 
+### warhammer 40k: rogue trader
+
+the official guide being rather limited: https://steamcommunity.com/workshop/discussions/18446744073709551615/4027970580221500367/?appid=2186680 i will post my progress there, so this will just be an unordered compilation of discorevrings i make.
+
+1. localization: the file format is wrong, in reality, for an english localization:
+```json
+
+{
+    "strings": {
+        "an_id": {
+            "Text": ""
+        },
+        "another_id": {
+            "Text": ""
+        }
+    }
+}
+
+```
+then, you must open the corresponding item and edit the "m_DisplayName"/"m_Description"'s "m_Key" to correspond the id of the text
+
 ## I finished the tutorial
 
 1. Read through other pages of the wiki, especially [Modding Resources](https://github.com/WittleWolfie/OwlcatModdingWiki/wiki/Modding-Resources)
