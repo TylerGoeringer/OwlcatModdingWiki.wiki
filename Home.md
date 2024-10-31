@@ -50,6 +50,15 @@ the official guide being rather limited: https://steamcommunity.com/workshop/dis
 ```
 then, you must open the corresponding item and edit the "m_DisplayName"/"m_Description"'s "m_Key" to correspond the id of the text
 
+2. icon: you need to make an appropriate png file and move it to the content folder of your mod, change his texture type to sprite 2d, then right click on it, and select modification tools -> copy guid and file id.
+then paste it into the item file "m_icon", then edit the "fileid" to 21300000 (for some reasons) or the game will crash. it should be: 
+```json
+    "m_Icon": {
+      "guid": "an_id", 
+      "fileid": 21300000
+    },
+```
+
 ## I finished the tutorial
 
 1. Read through other pages of the wiki, especially [Modding Resources](https://github.com/WittleWolfie/OwlcatModdingWiki/wiki/Modding-Resources)
