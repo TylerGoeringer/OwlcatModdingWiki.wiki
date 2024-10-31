@@ -32,7 +32,7 @@ You have a few choices:
 
 the official guide being rather limited: https://steamcommunity.com/workshop/discussions/18446744073709551615/4027970580221500367/?appid=2186680 i will post my progress there, so this will just be an unordered compilation of discorevrings i make.
 
-1. localization: the file format is wrong, in reality, for an english localization:
+1. localization: the file format is wrong, in reality, for an english localization, create a new enGB.json file with:
 ```json
 
 {
@@ -43,6 +43,7 @@ the official guide being rather limited: https://steamcommunity.com/workshop/dis
         "another_id": {
             "Text": ""
         }
+        //rest
     }
 }
 
