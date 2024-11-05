@@ -63,9 +63,9 @@ This wiki page contains a compilation of resources and tools shared in the [mod-
 
 ### Unity and Wwise versions (ADDB)
 - Unity Version:
-  - Kingmaker: `2018.4.10f1`
-  - Wrath: `2020.3.48f1`
-  - RT: `2022.3.7f1`
+  - Kingmaker: `2018.4.10f1` - https://unity.com/releases/editor/whats-new/2018.4.10#installs
+  - Wrath: `2020.3.48f1` - https://unity.com/releases/editor/whats-new/2020.3.48#installs
+  - RT: `2022.3.7f1` - https://unity.com/releases/editor/whats-new/2022.3.7#installs
 - Wwise Version:
   - Kingmaker: `2016.2`
   - Wrath: `2019.2`
