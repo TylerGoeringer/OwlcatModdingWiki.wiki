@@ -162,6 +162,7 @@ If you fill it with white, it will cause a weird subtle shine all over your text
 ### Unity Modding Template Adjustments/Fixes
 <Details>
 <summary>Edit Bundle Creation Script (microsoftenator2022)</summary>
+
 Open `\Assets\Editor\Build\Tasks\PrepareBundles.cs` and change
 
 ```
@@ -187,7 +188,9 @@ to
 </Details>
 <Details>
 <summary>Replace RT Template's Blueprint Patch Editor Script (microsoftenator2022)</summary>
+
 [Download the edited script](https://gist.github.com/DarthParametric/f44d2063706c5199a1583071e6132a69) and replace the original in `\Assets\Code\GameCore\Editor\Blueprints\`.
+
 </Details>
 </Details>
 
