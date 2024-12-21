@@ -192,7 +192,43 @@ to
 [Download the edited script](https://gist.github.com/DarthParametric/f44d2063706c5199a1583071e6132a69) and replace the original in `\Assets\Code\GameCore\Editor\Blueprints\`.
 
 </Details>
+
+<Details>
+<summary>Fix the editor's FileNotFound exception for references.xml on startup (microsoftenator2022)</summary>
+
+Open `\Assets\Code\GameCore\Editor\Validation\ReferenceGraph.cs` and change
+
+```
+        static ReferenceGraph()
+        {
+	        BlueprintsDatabase.OnPreSave += Graph.CleanReferencesInBlueprintWithId;
+	        BlueprintsDatabase.OnSavedId += Graph.ParseFileWithId;
+        }
+```
+
+to
+
+```
+        static ReferenceGraph()
+        {
+	        BlueprintsDatabase.OnPreSave += id => Graph?.CleanReferencesInBlueprintWithId(id);
+	        BlueprintsDatabase.OnSavedId += id => Graph?.ParseFileWithId(id);
+        }
+
+        [InitializeOnLoadMethod]
+        static void InitGraph()
+        {
+            if (!File.Exists("references.xml"))
+            {
+                Debug.LogWarning("references.xml does not exist. Creating reference graph.");
+                CollectMenu();
+            }
+        }
+```
+
 </Details>
+</Details>
+
 
 ## Dumps
 <Details>
