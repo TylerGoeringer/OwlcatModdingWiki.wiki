@@ -194,7 +194,7 @@ to
 </Details>
 
 <Details>
-<summary>Fix the editor's FileNotFound exception for references.xml on startup (microsoftenator2022)</summary>
+<summary>Fix the RT template's FileNotFound exception for references.xml on startup (microsoftenator2022)</summary>
 
 Open `\Assets\Code\GameCore\Editor\Validation\ReferenceGraph.cs` and change
 
