@@ -165,7 +165,7 @@ If you fill it with white, it will cause a weird subtle shine all over your text
 
 Open `\Assets\Editor\Build\Tasks\PrepareBundles.cs` and change
 
-```
+```cs
 	string assetPath = AssetDatabase.GUIDToAssetPath(assetGuid);
 	string bundleName = m_LayoutManager.GetBundleForAssetPath(assetPath, m_ModificationParameters.TargetFolderName);
 	if (bundleName == null)
@@ -176,7 +176,7 @@ Open `\Assets\Editor\Build\Tasks\PrepareBundles.cs` and change
 
 to
 
-```
+```cs
 	string assetPath = AssetDatabase.GUIDToAssetPath(assetGuid);
 	string bundleName = m_LayoutManager.GetBundleForAssetPath(assetPath, m_ModificationParameters.TargetFolderName);
 	if (bundleName == null || bundleName.EndsWith("_content"))
@@ -194,11 +194,12 @@ to
 </Details>
 
 <Details>
-<summary>Fix the RT template's FileNotFound exception for references.xml on startup (microsoftenator2022)</summary>
+
+<summary>Fix the RT Template's FileNotFound Exception for references.xml on Startup (microsoftenator2022)</summary>
 
 Open `\Assets\Code\GameCore\Editor\Validation\ReferenceGraph.cs` and change
 
-```
+```cs
         static ReferenceGraph()
         {
 	        BlueprintsDatabase.OnPreSave += Graph.CleanReferencesInBlueprintWithId;
@@ -208,7 +209,7 @@ Open `\Assets\Code\GameCore\Editor\Validation\ReferenceGraph.cs` and change
 
 to
 
-```
+```cs
         static ReferenceGraph()
         {
 	        BlueprintsDatabase.OnPreSave += id => Graph?.CleanReferencesInBlueprintWithId(id);
@@ -227,6 +228,67 @@ to
 ```
 
 </Details>
+
+<Details>
+
+<summary>Create a Bundle Assets Mapping File on Build (microsoftenator2022)</summary>
+
+Open `Assets\Editor\Build\Tasks\PrepareArtifacts.cs`, find:
+
+```cs
+			return ReturnCode.Success;
+		}
+	}
+}
+```
+
+and replace with:
+
+```cs
+            const string bundlesLayoutFileName = "BundlesLayout.json";
+
+            File.Copy(
+                Path.Combine(intermediateFolderPath, bundlesLayoutFileName),
+                Path.Combine(targetFolderPath, bundlesLayoutFileName));
+
+			return ReturnCode.Success;
+		}
+	}
+}
+```
+
+Open `Assets\Editor\Build\Tasks\CreateManifestAndSettings.cs`, find:
+
+```cs
+			return ReturnCode.Success;
+		}
+	}
+}
+```
+
+and replace with:
+
+```cs
+            var values = m_ModificationSettings.Settings.BundlesLayout.GuidToBundle.Values.ToArray();
+
+            File.WriteAllText(Path.Combine(buildFolderPath, "BundlesLayout.json"),
+                JsonConvert.SerializeObject(values.Distinct()
+                    .ToDictionary(
+                        value => value,
+                        value => m_ModificationSettings.Settings.BundlesLayout.GuidToBundle.Keys
+                            .Where(key => m_ModificationSettings.Settings.BundlesLayout.GuidToBundle[key] == value)
+                            .Select(guid => new { AssetPath = AssetDatabase.GUIDToAssetPath(guid), AssetGuid = guid }))));
+			
+			return ReturnCode.Success;
+		}
+	}
+}
+```
+
+Add `using Newtonsoft.Json;` to the list at the top of the file.
+
+</Details>
+
 </Details>
 
 
