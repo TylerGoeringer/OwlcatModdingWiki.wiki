@@ -231,7 +231,7 @@ to
 
 <Details>
 
-<summary>Create a Bundle Assets Mapping File on Build (microsoftenator2022)</summary>
+<summary>Create a Bundle Assets Mapping File on Build for the Wrath Template (microsoftenator2022)</summary>
 
 Open `Assets\Editor\Build\Tasks\PrepareArtifacts.cs`, find:
 
