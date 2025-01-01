@@ -54,7 +54,18 @@ Replace it with the following:
 What we're doing is creating a custom, empty component in this blueprint called `NoChantCasts`. This will be unique to units that are using our soundset. Now we have a way to identify said units when the `SilentCaster` check is run.
 
 ### Patching SilentCaster
-Scroll right down to the bottom of the file, and select this section:
+Scroll right down to the bottom of the file, select this line:
+```csharp
+                ResourcesLibrary.BlueprintsCache.AddCachedBlueprint(blueprint.AssetGuid, blueprint);
+```
+
+and replace it with this:
+```csharp
+                ResourcesLibrary.BlueprintsCache.AddCachedBlueprint(blueprint.AssetGuid, blueprint);
+                blueprint.OnEnable();
+```
+
+Then select this section below it:
 ```csharp
                     .Append(blueprint.ToReference<BlueprintUnitAsksListReference>())
                     .ToArray();
@@ -62,7 +73,7 @@ Scroll right down to the bottom of the file, and select this section:
     }
 ```
 
-Replace it with this:
+and replace it with this:
 ```csharp
                     .Append(blueprint.ToReference<BlueprintUnitAsksListReference>())
                     .ToArray();
