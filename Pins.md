@@ -291,7 +291,7 @@ Add `using Newtonsoft.Json;` to the list at the top of the file.
 
 <Details>
 
-<summary>Add labelled drop-down drawers for enum-based fields (Kurufinve)</summary>
+<summary>Add labelled drop-down drawers for enum-based fields for Wrath template (Kurufinve)</summary>
 
 Go the template's `Assets\Editor\` folder and create a new script named `LongAsEnumAttributePropertyDrawer.cs`. Edit it and paste in the following:
 
