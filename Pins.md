@@ -161,6 +161,9 @@ If you fill it with white, it will cause a weird subtle shine all over your text
 
 ### Unity Modding Template Adjustments/Fixes
 <Details>
+<summary>Open</summary>
+
+<Details>
 <summary>Edit Bundle Creation Script (microsoftenator2022)</summary>
 
 Open `\Assets\Editor\Build\Tasks\PrepareBundles.cs` and change
@@ -410,4 +413,5 @@ namespace Kingmaker.Utility
 - **Link**: [CAB to Bundle Mapping File](https://gist.github.com/xADDBx/62c9f4e9fcd311501fbcd10c3828e7ee)
 
 
+</details>
 </details>
