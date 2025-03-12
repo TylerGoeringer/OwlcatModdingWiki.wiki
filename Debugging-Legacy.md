@@ -1,3 +1,5 @@
+### This page has been persevered due legacy purposes but is considered outdated and obsolete.
+
 # Enable line numbers in stack traces
 
 Line numbers in mod assemblies for kingmaker can be enabled with the following steps:
