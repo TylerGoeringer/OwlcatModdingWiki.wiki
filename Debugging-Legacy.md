@@ -1,4 +1,4 @@
-### This page has been persevered due legacy purposes but is considered outdated and obsolete.
+# This page has been persevered due legacy purposes but is considered outdated and obsolete.
 
 # Enable line numbers in stack traces
 
