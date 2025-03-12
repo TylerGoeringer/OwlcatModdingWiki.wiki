@@ -2,7 +2,7 @@
 <summary><b>Getting Started</b></summary>
 
 * [[Beginner Guide]]
-* [[Debugging]]
+* [[Debugging-Legacy]]
 * [[Editing Blueprints]]
 * [Modifying the UI](https://github.com/WittleWolfie/OwlcatModdingWiki/wiki/Guide-to-creating-custom-UI's)
 * [Extracting Assets (Icons, Textures, Etc.)](https://github.com/WittleWolfie/OwlcatModdingWiki/wiki/Extracting-Assets-(Icons,-Textures,-Etc.))
