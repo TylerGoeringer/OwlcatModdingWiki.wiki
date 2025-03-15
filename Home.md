@@ -8,6 +8,9 @@ Start with the [**Beginner Mod Tutorial**](https://github.com/WittleWolfie/Owlca
 
 ### Pathfinder: Wrath of the Righteous
 
+> [!TIP]
+> Whichever solution you choose, you can use [OwlcatNuGetTemplates](https://github.com/xADDBx/OwlcatNuGetTemplates) to set up your project.
+
 You have a few choices:
 
 1. (Recommended) [**Getting Started with BlueprintCore**](https://wittlewolfie.github.io/WW-Blueprint-Core/articles/intro.html)
