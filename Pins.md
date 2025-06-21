@@ -22,13 +22,17 @@ This wiki page contains a compilation of resources and tools shared in the [mod-
 - **Description**: Tool to browse Blueprints for KM, Wrath and RT
 - **Link**: [BubblePrints Releases](https://github.com/factubsio/BubblePrints/releases)
 
-### UnityExplorerLoader (Microsoftenator)
+### CinematicUnityExplorer v1.2.0 for WOTR, RT, and KM (hambeard)
 - **Description**: Compatible version of UnityExplorer with untested improvements for KM, Wrath and RT.
-- **Link**: [UnityExplorer Loader](https://github.com/microsoftenator2022/UnityExplorerLoader/releases/tag/v2-test)
+- **Link**: [GitHub Releases](https://github.com/thehambeard/CinematicUnityExplorer-Owlcat/releases/latest)
 
 ### SpriteGallery.Avalonia (Microsoftenator)
 - **Description**: A completed version of SpriteGallery with all features of the original.
 - **Link**: [SpriteGallery.Avalonia](https://github.com/microsoftenator2022/SpriteGallery.Avalonia/)
+
+### AssetStudio (Kurufinve)
+- **Description**: Working fork of AssetStudio, a tool that lets you inspect and dump Unity Bundle contents
+- **Link**: [GitHub](https://github.com/aelurum/AssetStudio)
 
 ### Unity2Debug (hambeard)
 - **Description**: Tool for debugging
@@ -146,6 +150,17 @@ Leave it black for anything except skin. For skin you have to bake a thickness m
 If you fill it with white, it will cause a weird subtle shine all over your texture.
 </Details>
 
+### How to turn a model into a KingmakerEquipmentEntity via Unity Editor (Kurufinve)
+<Details>
+<summary>Open</summary>
+
+1) drag'n'drop the model into the project. Create a GameObject for it and add a MeshRenderer to it. Drag'n'drop your model model onto it. Add "Bones" as children Game Objects - those are special-named game objects that will govern the skeleton animation. You generally wanna steal it from an existing body part such as some body. Save as prefab.
+2) Create a Scriptable Object of the Color Profile type.  Import textures for coloring. Those are "ramps" - ramps are kind of Brightness thingy where n-th pixel (on the X axis) shows the visible color at n% light intensity where the intensity level is taken from the ramp mask as average luminosity or whatever it is called. Create a Scriptable Object of the Ramp Color Preset type. Each profile contains 2 indecies (primary and secondary color) pointing to one of color in the Color Profile.
+2) Create a Scriptable Object of Equipment Entity type.  Drag'n'drop your colors onto its fields. You can add more ramps specific to this single EE, but generally you want to go with presets. Expand BodyParts array and press "+" to create new entries.
+3) Drag'n'drop the prefab of a body part from step 1 onto the Body Part's RendererPrefab field. Create a Material with Owlcat/Lit shader and drag'n'drop onto the Material field. Add more TextureDescriptions to the Textures array. Fill with imported Difuse, Normal, Mask. Shadow textures and assign Diffuse as Active texture. Set up flags to use those textures. Add primary and secondary ramps if needed as well as ramp mask (). You may use ramps for all 3 channels and you may have several Texture Descriptions for layering (for example, face body parts uses one description for skin and one more for lipstick and rouges). Rinse and repeat for all body parts.
+4) Create a blueprint of Kingmaker Equipment entity type and shove EE into it. You will need 1 EE for each race you need (in case you do equipment and not base bodies) for each gender
+</Details>
+
 ### WotR Character Atlas Layout (Aberiu)
 <Details>
 <summary>Open</summary>
@@ -153,11 +168,60 @@ If you fill it with white, it will cause a weird subtle shine all over your text
 ![WotR Character Atlas Layout](https://github.com/xADDBx/FileSharing/blob/991e6b0063362d2fd6db3a6009c7e02f6423566a/PF2_character_atlas_layout_4k.png)
 </Details>
 
+### Building WotR for dummies (seamato)
+<Details>
+<summary>Open</summary>
+
+- STEP -2: Add this to Editor: https://gist.github.com/cstamford/1173cfdecf8ae7194e8ec5fcaaf2b9a1 . It will add two new menu options in the Assets top main menu thingy (apparently I can't remember how to words).
+- STEP -1: Put this file somewhere: https://gist.github.com/cstamford/95a37739c97df172ae3656df617824ba It lists all the variants used by all the shaders in the game - update the code above to load this file, since the path is hardcoded.
+- STEP 0: For any shader you wish to compile, you need to create a `ShaderVariantCollection` for it and include it in your asset bundle. This will force Unity to include all those variants. The code above will create one for you matching retail shader variants via `Assets/Create ShaderVariantCollection`.  Note that the code is hardcoded to do `Owlcat/Lit`, just look for `Lit.shader` and `OwlcatLitSVC` to know what to edit!
+```cs
+.Append("Assets/RenderPipeline/CustomShaders/OwlcatLitSVC.asset")
+.Append("Assets/RenderPipeline/OwlcatShaders/Shaders/Lit/Lit.shader")
+```
+- STEP 1: Create your asset bundle via `Assets/Build MyAssetBundle`. NOTE: If you build it any other way, it will include about 100x more variants and it will take several hours to build.
+- STEP 2: Tadaa! It works! Minimal example in game:
+```cs
+if (Button("Swap Material Test")) {
+    foreach (Renderer renderer in GameObject.FindObjectsOfType<Renderer>()) {
+        Material[] materials = renderer.sharedMaterials;
+        
+        for (int i = 0; i < materials.Length; i++) {
+            Material mat = materials[i];
+            if (mat.shader.name == "Owlcat/Lit") {
+                mat.shader = Shaders.LitReplacement; // you should load this from your asset bundle via the regular API
+                materials[i] = mat;
+            }
+        }
+
+        renderer.sharedMaterials = materials;
+    }
+}
+```
+
+</Details>
+
 ### WotR Race stuff (bubbles)
 - **Description**: Code related to race things?
 - **Link (Gist)**: [Race Nonsense](https://gist.github.com/factubsio/5fcd53f9759ca2ee76941d170b522280)
 - **Link (Project)**: [Project](https://github.com/xADDBx/FileSharing/blob/8e043545d0631a8a30369024c07c31d0ac80f08d/BubbleRaces.zip)
 - **Link (Setup Guide)** [Discord Message](https://discord.com/channels/645948717400064030/791053285657542666/1012712126621683784)
+
+### RT Template first time video guide (ADDB)
+- **Description**: Changing a value on a weapon via RT template
+- **Link**: [YouTube](https://youtu.be/C-miKZVwKuE)
+
+### RT Vertex Groups of Human Base Body (ezfi)
+- **Description**: Documents the vertex groups of the RT human base body to help rigging new equipment; bones labeled ADJ have vertex groups
+- **Link**: [Google Drive](https://drive.google.com/file/d/1VpRkemmGI3yEL6WaHzc3UayA5dUr-w6o/view?usp=drive_link)
+
+### RT Localization File guide (Fox)
+- **Description**: Notes created someone on how to do enGB.json
+- **Link**: [Pastebin](https://pastebin.com/TWPfpH25)
+
+### RT Editor Template Guide on installing MicroPatches (microsoftenator2022)
+- **Description**: MicroPatches has bugfixes and new features for RT Template; this is an installation video
+- **Link**: [YouTube](https://www.youtube.com/watch?v=XzdJmjqa7_I)
 
 ### Unity Modding Template Adjustments and Fixes
 <Details>
@@ -403,6 +467,10 @@ namespace Kingmaker.Utility
 ### Wrath AssetId to Bundle Mapping File (Microsoftenator)
 - **Description**: AssetId to bundle mapping file.
 - **Link**: [AssetId to Bundle Mapping File](https://gist.github.com/xADDBx/f3a50304f42834f9509b07b1acaaeba0)
+
+### Wrath Shaders Info (seamato)
+- **Description**: All variants per shader, and metadata per shader including all properties and paths inside bundles
+- **Link**: [Gist](https://gist.github.com/cstamford/4b0dc365a71ca132ef5643b0eeee01f8)
 
 ### RogueTrader AssetId to Bundle Mapping File (Microsoftenator)
 - **Description**: AssetId to bundle mapping file.
