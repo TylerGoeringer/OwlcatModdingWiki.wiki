@@ -298,6 +298,14 @@ to
 
 <Details>
 
+<summary>Adding custom scripts/code in RT Template (microsoftenator2022)</summary>
+
+https://github.com/WittleWolfie/OwlcatModdingWiki/wiki/%5BRT%5D-C%23-Scripts-in-the-Owlcat-Mod-Template
+
+</Details>
+
+<Details>
+
 <summary>Create a Bundle Assets Mapping File on Build for the Wrath Template (microsoftenator2022)</summary>
 
 Open `Assets\Editor\Build\Tasks\PrepareArtifacts.cs`, find:
