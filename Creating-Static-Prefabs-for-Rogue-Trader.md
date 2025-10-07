@@ -4,6 +4,8 @@ Ensure that you have set up the Unity template correctly, including install Micr
 
 From the Importers menu, select a vanilla asset that is closest in type to your custom asset. For example, `Importers` &rarr; `Weapons` &rarr; `Ranged` &rarr; `Rifles` &rarr; `Sniper Rifle`. The asset will be instantiated in the scene so that you can use it for reference. To prevent your view of the object being obscured, it is recommended to open the Gizmos menu (far right end of viewport toolbar) and uncheck `FxLocator` (you'll see these as a white square when enabled). You may need to adjust the viewport width to reveal this menu.
 
+Additionally, you can add [this script](https://gist.github.com/DarthParametric/a98f039979a1e7030dac005fe4435ddb) to your `WhRtModTemplate\Assets\Editor\` folder, which will add some utilities for creating basic weapon prefab setups to the `Modification Tools` menu. These can be used to automate many of the steps below, although will still require some manual editing.
+
 This guide is written under the assumption you will be creating a weapon prefab. You may need to make adjustments for other prefab types.
 
 ## Asset Import and Configuration
