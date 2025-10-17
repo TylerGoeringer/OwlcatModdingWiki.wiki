@@ -42,9 +42,9 @@ This wiki page contains a compilation of resources and tools shared in the [mod-
 - **Description**: Tool for removing blueprints/guids from save files. Wrath only I think...
 - **Link**: [BlueprintPurge v0.5.0](https://github.com/Truinto/BlueprintPurge/releases/tag/v0.5.0)
 
-### Kingmaker DataViewer (Spacehamster)
-- **Description**: Harmony2.0 beta compatible version of DataViewer.
-- **Link**: [DataViewer v0.9.3a-beta](https://github.com/thehambeard/KingMakerDataViewer/releases/tag/0.9.3a-beta)
+### Data Viewer (Spacehamster)
+- **Description**: Mod for all Owlcat games (even Kingmaker) to inspect Blueprints and other data from within the game, including mod patches.
+- **Link**: [DataViewer](https://github.com/thehambeard/OwlcatDataViewer/releases)
 
 ### dnSpy Debug Mono Runtime (Spacehamster)
 - **Description**: Debug mono runtime for dnSpy.
