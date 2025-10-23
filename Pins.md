@@ -69,7 +69,7 @@ This wiki page contains a compilation of resources and tools shared in the [mod-
 - Unity Version:
   - Kingmaker: `2018.4.10f1` - https://unity.com/releases/editor/whats-new/2018.4.10#installs
   - Wrath: `2020.3.48f1` - https://unity.com/releases/editor/whats-new/2020.3.48#installs
-  - RT: `2022.3.44f1` - https://unity.com/releases/editor/whats-new/2022.3.44#installs
+  - RT: `6000.0.52f1` - https://unity.com/releases/editor/whats-new/6000.0.52f1#installs
 - Wwise Version:
   - Kingmaker: `2016.2`
   - Wrath: `2019.2`
