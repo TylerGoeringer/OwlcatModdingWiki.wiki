@@ -1,4 +1,6 @@
-With official patch 1.5, Owlcat switched the game's version of Unity to 6000.0.52f1 and in the process introduced a number of issues in the modding template. Owlcat have said they won't address these until the patch for DLC3 ships in approximately mid-2026, so in the meantime follow these steps to get the template functioning correctly.
+With official patch 1.5, Owlcat switched the game's version of Unity to 6000.0.52f1 and in the process introduced a number of issues in the modding template. Owlcat have said they won't address these until the patch for DLC3 ships in approximately mid-2026, so in the meantime follow these steps to get the template functioning correctly. 
+
+Note that these instructions are for installing the template under Windows. Other operating systems haven't been tested and may encounter additional issues.
 
 1. Extract WhRtModificationTemplate.tar somewhere on your system. Due to path length issues, ideally this will be in the root of a drive.
 1. Install [Unity Hub](https://unity.com/download) if you don't already have it and choose Add -> Add Project From Disk. Browse to the template folder.
