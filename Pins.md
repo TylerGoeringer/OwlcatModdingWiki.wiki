@@ -10,6 +10,10 @@ This wiki page contains a compilation of resources and tools shared in the [mod-
 - **Description**: NuGet templates for UnityModManager mods. Allows creating modding projects in one command. For KM, Wrath and RT. 
 - **Link**: [OwlcatNuGetTemplates](https://github.com/xADDBx/OwlcatNuGetTemplates)
 
+## RT Template Setup Guide 1.5 (DathParametric)
+- **Description**: Guide for Setting up RT Template after v1.5 update
+- **Link**: [GitHub Wiki](https://github.com/WittleWolfie/OwlcatModdingWiki/wiki/Initial-Setup-of-v1.5-Rogue-Trader-Template)
+
 ## Modding Tools
 <Details>
 <summary>Open</summary>
@@ -21,6 +25,9 @@ This wiki page contains a compilation of resources and tools shared in the [mod-
 ### BubblePrints (bubbles)
 - **Description**: Tool to browse Blueprints for KM, Wrath and RT
 - **Link**: [BubblePrints Releases](https://github.com/factubsio/BubblePrints/releases)
+- **Link**: [Online Version (KM)](https://km.bubbleprints.dev/)
+- **Link**: [Online Version (Wrath)](https://wrath.bubbleprints.dev/)
+- **Link**: [Online Version (RT)](https://rt.bubbleprints.dev/)
 
 ### CinematicUnityExplorer v1.2.0 for WOTR, RT, and KM (hambeard)
 - **Description**: Compatible version of UnityExplorer with untested improvements for KM, Wrath and RT.
@@ -42,9 +49,9 @@ This wiki page contains a compilation of resources and tools shared in the [mod-
 - **Description**: Tool for removing blueprints/guids from save files. Wrath only I think...
 - **Link**: [BlueprintPurge v0.5.0](https://github.com/Truinto/BlueprintPurge/releases/tag/v0.5.0)
 
-### Data Viewer (Spacehamster)
+### Owlcat Data Viewer (hambeard)
 - **Description**: Mod for all Owlcat games (even Kingmaker) to inspect Blueprints and other data from within the game, including mod patches.
-- **Link**: [DataViewer](https://github.com/thehambeard/OwlcatDataViewer/releases)
+- **Link**: [DataViewer](https://github.com/thehambeard/OwlcatDataViewer/releases/latest)
 
 ### dnSpy Debug Mono Runtime (Spacehamster)
 - **Description**: Debug mono runtime for dnSpy.
@@ -207,9 +214,17 @@ if (Button("Swap Material Test")) {
 - **Link (Project)**: [Project](https://github.com/xADDBx/FileSharing/blob/8e043545d0631a8a30369024c07c31d0ac80f08d/BubbleRaces.zip)
 - **Link (Setup Guide)** [Discord Message](https://discord.com/channels/645948717400064030/791053285657542666/1012712126621683784)
 
+### RT Template Guide (Xrumie)
+- **Description**: Guide on how to use the (often buggy) official RT modding template.
+- **Link**: [Guide Google Doc](https://docs.google.com/document/d/1F7PUlUuwIVlBOtOPsUhmi_lzuF3Yj4f1ek0QmubQZzU/edit?usp=sharing)
+
 ### RT Template first time video guide (ADDB)
 - **Description**: Changing a value on a weapon via RT template
 - **Link**: [YouTube](https://youtu.be/C-miKZVwKuE)
+
+### RT Template adding new weapon models (DarthParametric)
+- **Description**: Guide for Weapon and the Like in RT Template
+- **Link**: [GitHub Wiki](https://github.com/WittleWolfie/OwlcatModdingWiki/wiki/Creating-Static-Prefabs-for-Rogue-Trader)
 
 ### RT Vertex Groups of Human Base Body (ezfi)
 - **Description**: Documents the vertex groups of the RT human base body to help rigging new equipment; bones labeled ADJ have vertex groups
