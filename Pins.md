@@ -471,6 +471,8 @@ namespace Kingmaker.Utility
 </Details>
 
 
+</details>
+
 ## Dumps
 <Details>
 <summary>Open</summary>
@@ -503,6 +505,4 @@ namespace Kingmaker.Utility
 - **Description**: CAB to bundle mapping file.
 - **Link**: [CAB to Bundle Mapping File](https://gist.github.com/xADDBx/62c9f4e9fcd311501fbcd10c3828e7ee)
 
-
-</details>
 </details>
