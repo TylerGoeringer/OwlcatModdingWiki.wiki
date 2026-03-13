@@ -74,6 +74,7 @@ then paste it into the item file "m_icon", then edit the "fileid" to 21300000 (f
 
 * Kingmaker
     * [Call of the Wild](https://github.com/Holic75/KingmakerRebalance)
+    * [Tweak or Treat](https://github.com/edoipi/TweakOrTreat)
 * Wrath
     * [Tabletop Tweaks - Base](https://github.com/Vek17/TabletopTweaks-Base)
     * [Character Options Plus](https://github.com/WittleWolfie/CharacterOptionsPlus)
