@@ -15,7 +15,7 @@ Note that these instructions are for installing the template under Windows. Othe
 1. Exit the editor and you'll get another compilation pop-up. Wait until it completes and then load the template again from Hub.
 1. The only error in the console should be regarding `references.xml` being not found. This is normal in a vanilla template. Exit the editor.
 1. Download `MicroPatches-Editor-Installer.exe`. At the time of writing, [v1.20](https://github.com/microsoftenator2022/MicroPatches/releases/tag/v1.20) is the latest version available.
-1. Move the exe into the template folder and run it. Once it is complete you can close and delete it.
+1. Move the exe into the template folder and run it. Once it is complete you can close and delete it. N.B.: If the screen flashes up briefly and closes, then it likely failed to find a copy of Player.log in the game's AppData folder. Make sure to run the game to generate a log file. MicroPatches uses this to locate the game's install folder.
 1. Load the template from Hub again. The editor will get stuck with the progress bar at around 20%. Open Task Manager, go to the Details tab, right click on a Unity.exe process and choose End Task. Continue until no Unity.exe process remains running.
 1. In File Explorer, go to the template's folder and in `\Library\APIUpdater\` delete `project-dependencies.graph`.
 1. Load the template from Hub again. This will take a while as it processes blueprints.
