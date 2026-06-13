@@ -10,9 +10,9 @@ This wiki page contains a compilation of resources and tools shared in the [mod-
 - **Description**: NuGet templates for UnityModManager mods. Allows creating modding projects in one command. For KM, Wrath and RT. 
 - **Link**: [OwlcatNuGetTemplates](https://github.com/xADDBx/OwlcatNuGetTemplates)
 
-## RT Template Setup Guide 1.5 (DathParametric)
-- **Description**: Guide for Setting up RT Template after v1.5 update
-- **Link**: [GitHub Wiki](https://github.com/WittleWolfie/OwlcatModdingWiki/wiki/Initial-Setup-of-v1.5-Rogue-Trader-Template)
+## RT Template Setup Guide 1.6 (DathParametric)
+- **Description**: Guide for setting up the RT Unity template after the official v1.6 update for DLC 3
+- **Link**: [GitHub Wiki](https://github.com/WittleWolfie/OwlcatModdingWiki/wiki/Initial-Setup-of-v1.6-Rogue-Trader-Template)
 
 ## Modding Tools
 <Details>
@@ -76,7 +76,7 @@ This wiki page contains a compilation of resources and tools shared in the [mod-
 - Unity Version:
   - Kingmaker: `2018.4.10f1` - https://unity.com/releases/editor/whats-new/2018.4.10#installs
   - Wrath: `2020.3.48f1` - https://unity.com/releases/editor/whats-new/2020.3.48#installs
-  - RT: `6000.0.52f1` - https://unity.com/releases/editor/whats-new/6000.0.52f1#installs
+  - RT: `6000.0.64f1` - https://unity.com/releases/editor/whats-new/6000.0.64f1#installs
 - Wwise Version:
   - Kingmaker: `2016.2`
   - Wrath: `2019.2`
