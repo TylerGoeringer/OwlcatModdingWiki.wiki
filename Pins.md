@@ -226,6 +226,13 @@ if (Button("Swap Material Test")) {
 - **Description**: Guide for Weapon and the Like in RT Template
 - **Link**: [GitHub Wiki](https://github.com/WittleWolfie/OwlcatModdingWiki/wiki/Creating-Static-Prefabs-for-Rogue-Trader)
 
+### RT Character Atlas Layout (ADDB)
+<Details>
+<summary>Open</summary>
+
+![RT Character Atlas Layout](https://raw.githubusercontent.com/DarthParametric/Misc_Files/refs/heads/master/Wiki/Rogue_Trader/Human_AtlasData_Layout.png)
+</Details>
+
 ### RT Vertex Groups of Human Base Body (ezfi)
 - **Description**: Documents the vertex groups of the RT human base body to help rigging new equipment; bones labeled ADJ have vertex groups
 - **Link**: [Google Drive](https://drive.google.com/file/d/1VpRkemmGI3yEL6WaHzc3UayA5dUr-w6o/view?usp=drive_link)
