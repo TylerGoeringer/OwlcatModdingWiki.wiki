@@ -1,0 +1,12 @@
+With official patch 1.7, Owlcat have made minimal changes to the template, although they have removed their custom Core RP Library, which makes setup much less of a hassle.
+
+Note that these instructions are for installing the template under Windows. Other operating systems haven't been tested and may encounter additional issues.
+
+1. Extract WhRtModificationTemplate.tar somewhere on your system. Due to path length issues, ideally this will be in the root of a drive.
+2. Install [Unity Hub](https://unity.com/download) if you don't already have it and choose Add -> Add Project From Disk. Browse to the template folder.
+3. Click on the template in the project list.
+4. You will be prompted to download and install the required version of Unity (6000.0.64f1) if you don't already have it. _**DO NOT USE A DIFFERENT VERSION OF UNITY!**_ Note that because this version is considered outdated, you will likely need to download it manually rather than via Hub. You can do so [here](https://unity.com/releases/editor/whats-new/6000.0.64f1).
+5. Download `MicroPatches-Editor-Installer.exe`. At the time of writing, [v1.20](https://github.com/microsoftenator2022/MicroPatches/releases/tag/v1.20) is the latest version available.
+6. Move the exe into the template folder and run it. Once it is complete you can close and delete it. N.B.: If the screen flashes up briefly and closes, then it likely failed to find a copy of Player.log in the game's AppData folder. Make sure to run the game to generate a log file. MicroPatches uses this to locate the game's install folder.
+7. Some script changes necessitate updated versions with the MicroPatches changes. These have to be manually installed until MicroPatches is updated. Julia-bee has compiled these for patch 1.7. Two versions are available. A [minimal version](https://drive.google.com/file/d/1e3wI16DmzWMkCyH9zJXhUYkYNdIGupPM/view?usp=drive_link) with the same set of changes as-in previous template updates, and an [expanded version](https://drive.google.com/file/d/1WYuPGUa7uAVPsM_IYkOE1uiTm20mnxLT/view?usp=drive_link) with additional features (e.g. game asset/prefab spawner, etc.) added via AI-generated code.
+8. If you are transferring mod folders from an older template, go to `Modification Tools` -> `Repair SharedString config`. Additionally, note that the GUID for Code.dll has changed (as it does every template update), which will break many GameObject component script references. These will need to be updated.
